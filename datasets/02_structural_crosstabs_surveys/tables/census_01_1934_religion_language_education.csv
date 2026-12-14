@@ -1,0 +1,622 @@
+year,panel,scope,age_group,language_bg,language_en,attribute_domain,attribute_bg,attribute_en,males,females,total,source_nsi_id,source_pages
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Източноправославно,Eastern Orthodox,2543938,2528670,5072608,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Католическо,Catholic,20116,20563,40679,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Протестантско,Protestant,2445,2538,4983,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Армено-григорианско,Armenian-Gregorian,957,732,1689,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Мохамеданско,Muslim,66844,67281,134125,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Израилтянско,Jewish,9806,9457,19263,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Български,Bulgarian,Religion,Друго,Other,753,754,1507,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Източноправославно,Eastern Orthodox,4,8,12,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Католическо,Catholic,29,44,73,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Протестантско,Protestant,0,3,3,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Израилтянско,Jewish,10,10,20,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Полски,Polish,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Източноправославно,Eastern Orthodox,8140,3316,11456,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Католическо,Catholic,37,48,85,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Протестантско,Protestant,50,30,80,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Армено-григорианско,Armenian-Gregorian,14,6,20,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Мохамеданско,Muslim,7,0,7,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Израилтянско,Jewish,68,83,151,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Руски,Russian,Religion,Друго,Other,87,42,129,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Източноправославно,Eastern Orthodox,34,8,42,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Украински,Ukrainian,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Източноправославно,Eastern Orthodox,6,6,12,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Католическо,Catholic,1,4,5,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Протестантско,Protestant,522,487,1009,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словашки,Slovak,Religion,Друго,Other,2,2,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Източноправославно,Eastern Orthodox,5,3,8,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Католическо,Catholic,25,33,58,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Протестантско,Protestant,72,80,152,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Словенски,Slovenian,Religion,Друго,Other,3,3,6,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Източноправославно,Eastern Orthodox,81,60,141,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Католическо,Catholic,4,5,9,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Протестантско,Protestant,4,2,6,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Мохамеданско,Muslim,7,0,7,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Израилтянско,Jewish,3,5,8,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Сръбски,Serbian,Religion,Друго,Other,0,1,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Източноправославно,Eastern Orthodox,18,4,22,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Католическо,Catholic,17,47,64,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Израилтянско,Jewish,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Хърватски,Croatian,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Източноправославно,Eastern Orthodox,30,68,98,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Католическо,Catholic,326,415,741,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Протестантско,Protestant,264,321,585,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Израилтянско,Jewish,2,3,5,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Чешки,Czech,Religion,Друго,Other,5,8,13,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Източноправославно,Eastern Orthodox,332,307,639,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Католическо,Catholic,1,4,5,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Мохамеданско,Muslim,477,62,539,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Албански,Albanian,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Източноправославно,Eastern Orthodox,1,4,5,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Католическо,Catholic,12,9,21,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Протестантско,Protestant,38,43,81,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Армено-григорианско,Armenian-Gregorian,2,2,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Израилтянско,Jewish,4,0,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Английски,English,Religion,Друго,Other,0,2,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Източноправославно,Eastern Orthodox,1,1,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Католическо,Catholic,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Мохамеданско,Muslim,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арабски,Arabic,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Източноправославно,Eastern Orthodox,752,686,1438,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Католическо,Catholic,62,59,121,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Протестантско,Protestant,59,82,141,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Армено-григорианско,Armenian-Gregorian,10487,10848,21335,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Израилтянско,Jewish,6,2,8,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Арменски,Armenian,Religion,Друго,Other,0,2,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Източноправославно,Eastern Orthodox,1,3,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Грузински,Georgian,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Източноправославно,Eastern Orthodox,4630,4948,9578,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Католическо,Catholic,2,8,10,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Протестантско,Protestant,2,6,8,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Армено-григорианско,Armenian-Gregorian,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Израилтянско,Jewish,0,1,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Гръцки,Greek,Religion,Друго,Other,1,2,3,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Източноправославно,Eastern Orthodox,1,3,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Протестантско,Protestant,0,1,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Армено-григорианско,Armenian-Gregorian,0,2,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Мохамеданско,Muslim,0,2,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Израилтянско,Jewish,13513,14489,28002,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Еврейски,Jewish (Ladino/Yiddish),Religion,Друго,Other,11,4,15,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Източноправославно,Eastern Orthodox,8,23,31,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Католическо,Catholic,306,316,622,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Протестантско,Protestant,4,3,7,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Израилтянско,Jewish,8,13,21,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Италиански,Italian,Religion,Друго,Other,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Източноправославно,Eastern Orthodox,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Протестантско,Protestant,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Калмуцки,Kalmyk,Religion,Друго,Other,34,17,51,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Източноправославно,Eastern Orthodox,16,30,46,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Католическо,Catholic,259,278,537,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Протестантско,Protestant,47,37,84,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Мохамеданско,Muslim,1,0,1,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Израилтянско,Jewish,51,53,104,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Маджарски,Hungarian,Religion,Друго,Other,4,1,5,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Източноправославно,Eastern Orthodox,101,216,317,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Католическо,Catholic,960,1225,2185,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Протестантско,Protestant,475,570,1045,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Армено-григорианско,Armenian-Gregorian,3,0,3,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Израилтянско,Jewish,256,344,600,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Немски,German,Religion,Друго,Other,12,9,21,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Източноправославно,Eastern Orthodox,8012,8293,16305,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Католическо,Catholic,11,7,18,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Протестантско,Protestant,10,6,16,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Армено-григорианско,Armenian-Gregorian,0,2,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Мохамеданско,Muslim,11,7,18,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Израилтянско,Jewish,20,26,46,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Румънски,Romanian,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Източноправославно,Eastern Orthodox,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Протестантско,Protestant,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Мохамеданско,Muslim,2242,2135,4377,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Татарски,Tatar,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Източноправославно,Eastern Orthodox,1351,1362,2713,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Католическо,Catholic,5,6,11,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Протестантско,Protestant,3,4,7,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Армено-григорианско,Armenian-Gregorian,210,206,416,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Мохамеданско,Muslim,312762,302353,615115,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Израилтянско,Jewish,3,3,6,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Турски,Turkish,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Източноправославно,Eastern Orthodox,21,53,74,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Католическо,Catholic,154,284,438,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Протестантско,Protestant,15,33,48,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Армено-григорианско,Armenian-Gregorian,0,4,4,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Израилтянско,Jewish,66,77,143,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Френски,French,Religion,Друго,Other,3,0,3,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Източноправославно,Eastern Orthodox,2,0,2,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Католическо,Catholic,12,3,15,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Протестантско,Protestant,26,1,27,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Мохамеданско,Muslim,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Холандски,Dutch,Religion,Друго,Other,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Източноправославно,Eastern Orthodox,6742,6581,13323,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Католическо,Catholic,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Протестантско,Protestant,40,29,69,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Мохамеданско,Muslim,34443,32660,67103,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Израилтянско,Jewish,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Цигански,Romani,Religion,Друго,Other,20,17,37,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Източноправославно,Eastern Orthodox,4,5,9,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Католическо,Catholic,2,4,6,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Протестантско,Protestant,10,8,18,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Армено-григорианско,Armenian-Gregorian,0,0,0,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Мохамеданско,Muslim,3,0,3,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Израилтянско,Jewish,5,10,15,NSI010000901,pp. 22-23
+1934,A_religion_x_language_national,Kingdom Total,All ages,Други неславянски езици,Other non-Slavic languages,Religion,Друго,Other,2,0,2,NSI010000901,pp. 22-23
+1934,B_literacy_x_language_settlement,Urban,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,455523,373783,829306,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,5687,3061,8748,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,15632,8878,24510,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,1385,1347,2732,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,364,230,594,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,10543,9097,19640,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,7898,6826,14724,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,2154,2653,4807,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,113561,178440,292001,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,517,460,977,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,40672,45586,86258,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,669,1116,1785,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,324,445,769,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,2598,5050,7648,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,2835,4278,7113,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,520,369,889,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,28,16,44,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,4,1,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,1412228,980000,2392228,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,3041,1081,4122,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,51419,22029,73448,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,814,340,1154,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,2036,722,2758,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,317,249,566,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,462,344,806,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,722,647,1369,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,663037,1096804,1759841,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,629,552,1181,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,250063,268829,518892,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,1768,2161,3929,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,5339,6942,12281,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,67,102,169,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,169,227,396,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,348,384,732,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,482,952,1434,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,4,1,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,31,33,64,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,1,2,3,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,3,3,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,2,3,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,163760,119021,282781,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,767,200,967,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,2894,1469,4363,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,1244,912,2156,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,45,7,52,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,822,743,1565,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,1232,962,2194,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,125,131,256,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,80730,119433,200163,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,86,57,143,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,27024,26572,53596,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,1506,2021,3527,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,516,539,1055,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,208,387,595,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,576,778,1354,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,49,33,82,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,45,43,88,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,1,0,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,5,4,9,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,247888,161953,409841,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,502,294,796,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,2978,1363,4341,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,78,14,92,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,843,345,1188,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,409,346,755,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,64,50,114,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,180,169,349,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,109481,193025,302506,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,135,135,270,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,6933,8242,15175,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,260,285,545,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,911,1768,2679,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,71,177,248,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,19,25,44,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,74,73,147,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,91,181,272,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,1,1,2,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,1,1,2,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,235805,168569,404374,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,722,173,895,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,4925,2236,7161,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,225,196,421,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,393,133,526,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,1844,1618,3462,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,2291,2056,4347,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,208,236,444,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,129366,200076,329442,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,95,42,137,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,21388,23324,44712,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,118,171,289,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,650,867,1517,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,499,956,1455,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,861,1391,2252,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,77,33,110,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,67,139,206,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,1,3,4,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,1,0,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,345834,270124,615958,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,1195,623,1818,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,5302,2598,7900,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,11,9,20,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,343,104,447,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,139,121,260,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,47,38,85,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,120,131,251,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,118660,201256,319916,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,282,243,525,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,22596,23871,46467,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,41,40,81,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,1089,1300,2389,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,30,63,93,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,31,26,57,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,44,33,77,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,68,258,326,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,4,2,6,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,3,3,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,1,3,4,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,403631,280647,684278,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,3736,2111,5847,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,1020,382,1402,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,105,82,187,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,307,205,512,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,5672,4662,10334,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,1382,1239,2621,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,1544,1954,3498,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,158601,266948,425549,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,272,246,518,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,5280,5537,10817,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,61,77,138,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,219,319,538,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,1439,2746,4185,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,256,452,708,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,326,268,594,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,121,206,327,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,218807,150051,368858,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,787,136,923,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,10236,2385,12621,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,263,164,427,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,67,9,76,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,611,575,1186,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,796,643,1439,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,195,127,322,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,94827,165453,260280,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,76,37,113,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,77227,85556,162783,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,341,490,831,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,409,505,914,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,152,328,480,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,347,529,876,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,160,178,338,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,66,87,153,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,3,0,3,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,8,1,9,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Български,Bulgarian,Literacy,Грамотни,Literate,252026,203418,455444,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други славянски,Other Slavic,Literacy,Грамотни,Literate,1019,605,1624,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,39696,20474,60170,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Гръцки,Greek,Literacy,Грамотни,Literate,273,310,583,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Румънски,Romanian,Literacy,Грамотни,Literate,402,149,551,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,1363,1281,2644,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Арменски,Armenian,Literacy,Грамотни,Literate,2548,2182,4730,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,504,552,1056,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Български,Bulgarian,Literacy,Неграмотни,Illiterate,84933,129053,213986,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,200,252,452,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,130287,141313,271600,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Гръцки,Greek,Literacy,Неграмотни,Illiterate,110,193,303,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Румънски,Romanian,Literacy,Неграмотни,Illiterate,1869,2089,3958,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,266,495,761,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Арменски,Armenian,Literacy,Неграмотни,Illiterate,914,1304,2218,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,138,135,273,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Български,Bulgarian,Literacy,Непоказани,Unspecified,52,54,106,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,16,23,39,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,All ages,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,437526,356137,793663,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,5595,2955,8550,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,14876,8235,23111,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,1343,1298,2641,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,347,216,563,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,10118,8661,18779,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,7600,6508,14108,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,2107,2588,4695,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,31494,99882,131376,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,206,149,355,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,26173,31610,57783,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,384,837,1221,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,210,320,530,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,873,3310,4183,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,1472,2932,4404,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,287,127,414,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,28,16,44,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,4,1,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Urban,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,1334867,905499,2240366,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,2989,1024,4013,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,48397,19533,67930,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,782,315,1097,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,1963,661,2624,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,303,236,539,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,454,328,782,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,689,626,1315,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,222448,672895,895343,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,267,204,471,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,163588,186563,350151,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,1158,1601,2759,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,3011,4709,7720,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,11,52,63,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,97,138,235,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,159,198,357,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,478,943,1421,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,4,1,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,31,33,64,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,1,2,3,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,3,3,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,2,3,5,NSI010000901,pp. 46-47
+1934,B_literacy_x_language_settlement,Rural,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,155015,110309,265324,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,759,189,948,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,2770,1351,4121,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,1204,870,2074,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,43,7,50,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,786,707,1493,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,1181,906,2087,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,121,125,246,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,25174,66019,91193,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,60,21,81,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,18233,18417,36650,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,951,1502,2453,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,324,361,685,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,75,259,334,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,342,532,874,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,33,12,45,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,45,43,88,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,1,0,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,5,4,9,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Burgas Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,234469,148778,383247,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,489,275,764,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,2847,1249,4096,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,75,13,88,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,813,313,1126,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,391,332,723,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,63,48,111,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,174,162,336,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,41444,127428,168872,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,45,39,84,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,4025,5423,9448,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,182,215,397,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,463,1346,1809,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,26,119,145,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,12,14,26,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,29,26,55,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,90,181,271,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,1,1,2,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,1,1,2,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Vratsa Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,223088,156297,379385,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,713,167,880,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,4691,2071,6762,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,219,191,410,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,369,115,484,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,1762,1531,3293,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,2186,1946,4132,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,207,230,437,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,48951,121616,170567,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,62,9,71,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,13788,16051,29839,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,78,140,218,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,370,593,963,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,173,611,784,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,422,951,1373,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,57,12,69,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,65,137,202,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,1,3,4,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,1,0,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Plovdiv Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,329649,254711,584360,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,1164,589,1753,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,5021,2360,7381,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,11,7,18,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,333,103,436,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,130,116,246,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,43,33,76,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,113,128,241,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,37494,124076,161570,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,94,57,151,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,15034,16352,31386,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,32,30,62,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,621,851,1472,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,6,34,40,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,17,18,35,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,28,14,42,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,68,257,325,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,4,2,6,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,3,3,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,1,3,4,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Pleven Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,382932,261089,644021,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,3676,2041,5717,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,973,349,1322,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,101,77,178,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,294,196,490,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,5457,4458,9915,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,1338,1196,2534,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,1504,1908,3412,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,47637,159646,207283,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,67,60,127,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,3154,3563,6717,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,38,59,97,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,116,218,334,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,460,1800,2260,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,104,278,382,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,141,83,224,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,120,200,320,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Sofia Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,207693,139365,347058,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,785,132,917,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,9786,2118,11904,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,251,157,408,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,66,7,73,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,584,537,1121,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,775,615,1390,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,187,122,309,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,31239,104206,135445,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,54,14,68,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,49739,59780,109519,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,190,346,536,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,213,323,536,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,58,204,262,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,191,361,552,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,89,124,213,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,66,87,153,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,3,0,3,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,8,1,9,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Stara Zagora Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Български,Bulgarian,Literacy,Грамотни,Literate,239547,191087,430634,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Грамотни,Literate,998,586,1584,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Грамотни,Literate,37185,18270,55455,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Гръцки,Greek,Literacy,Грамотни,Literate,264,298,562,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Румънски,Romanian,Literacy,Грамотни,Literate,392,136,528,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Грамотни,Literate,1311,1216,2527,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Арменски,Armenian,Literacy,Грамотни,Literate,2468,2092,4560,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Грамотни,Literate,490,539,1029,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Български,Bulgarian,Literacy,Неграмотни,Illiterate,22003,69786,91789,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Неграмотни,Illiterate,91,153,244,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Неграмотни,Illiterate,85788,98587,184375,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Гръцки,Greek,Literacy,Неграмотни,Illiterate,71,146,217,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Румънски,Romanian,Literacy,Неграмотни,Illiterate,1114,1337,2451,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Неграмотни,Illiterate,86,335,421,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Арменски,Armenian,Literacy,Неграмотни,Illiterate,481,916,1397,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Неграмотни,Illiterate,69,54,123,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Български,Bulgarian,Literacy,Непоказани,Unspecified,52,54,106,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други славянски,Other Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,"Турски, татарски и цигански","Turkish, Tatar and Romani",Literacy,Непоказани,Unspecified,16,23,39,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Гръцки,Greek,Literacy,Непоказани,Unspecified,0,1,1,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Румънски,Romanian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Еврейски,Jewish (Ladino/Yiddish),Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Арменски,Armenian,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47
+1934,C_literacy_x_language_oblast,Shumen Oblast,Age 10+,Други неславянски,Other non-Slavic,Literacy,Непоказани,Unspecified,0,0,0,NSI010000901,pp. 46-47

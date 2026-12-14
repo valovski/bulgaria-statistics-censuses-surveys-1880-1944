@@ -1,0 +1,133 @@
+foundation_cohort,sector_en,settlement_type,coops_founded,coops_active_1942,survival_rate_1942_pct
+1890-1900,Production cooperatives,Urban,0,0,
+1901-1905,Production cooperatives,Urban,7,3,42.86
+1906-1910,Production cooperatives,Urban,27,1,3.7
+1911-1915,Production cooperatives,Urban,50,5,10.0
+1916-1920,Production cooperatives,Urban,159,28,17.61
+1921-1925,Production cooperatives,Urban,288,59,20.49
+1926-1930,Production cooperatives,Urban,151,36,23.84
+1931-1935,Production cooperatives,Urban,197,58,29.44
+1936-1940,Production cooperatives,Urban,176,68,38.64
+1941,Production cooperatives,Urban,14,12,85.71
+1942,Production cooperatives,Urban,16,7,43.75
+1890-1900,Production cooperatives,Rural,0,0,
+1901-1905,Production cooperatives,Rural,2,0,0.0
+1906-1910,Production cooperatives,Rural,14,3,21.43
+1911-1915,Production cooperatives,Rural,26,13,50.0
+1916-1920,Production cooperatives,Rural,67,20,29.85
+1921-1925,Production cooperatives,Rural,198,93,46.97
+1926-1930,Production cooperatives,Rural,191,101,52.88
+1931-1935,Production cooperatives,Rural,235,157,66.81
+1936-1940,Production cooperatives,Rural,354,229,64.69
+1941,Production cooperatives,Rural,31,16,51.61
+1942,Production cooperatives,Rural,25,10,40.0
+1890-1900,Commerce and consumer cooperatives,Urban,8,3,37.5
+1901-1905,Commerce and consumer cooperatives,Urban,12,3,25.0
+1906-1910,Commerce and consumer cooperatives,Urban,20,3,15.0
+1911-1915,Commerce and consumer cooperatives,Urban,26,8,30.77
+1916-1920,Commerce and consumer cooperatives,Urban,297,49,16.5
+1921-1925,Commerce and consumer cooperatives,Urban,111,16,14.41
+1926-1930,Commerce and consumer cooperatives,Urban,81,22,27.16
+1931-1935,Commerce and consumer cooperatives,Urban,169,67,39.64
+1936-1940,Commerce and consumer cooperatives,Urban,90,53,58.89
+1941,Commerce and consumer cooperatives,Urban,18,17,94.44
+1942,Commerce and consumer cooperatives,Urban,16,10,62.5
+1890-1900,Commerce and consumer cooperatives,Rural,1,0,0.0
+1901-1905,Commerce and consumer cooperatives,Rural,16,0,0.0
+1906-1910,Commerce and consumer cooperatives,Rural,61,0,0.0
+1911-1915,Commerce and consumer cooperatives,Rural,33,0,0.0
+1916-1920,Commerce and consumer cooperatives,Rural,315,15,4.76
+1921-1925,Commerce and consumer cooperatives,Rural,41,0,0.0
+1926-1930,Commerce and consumer cooperatives,Rural,20,2,10.0
+1931-1935,Commerce and consumer cooperatives,Rural,33,14,42.42
+1936-1940,Commerce and consumer cooperatives,Rural,26,13,50.0
+1941,Commerce and consumer cooperatives,Rural,2,2,100.0
+1942,Commerce and consumer cooperatives,Rural,2,0,0.0
+1890-1900,Credit cooperatives (incl. popular banks),Urban,2,0,0.0
+1901-1905,Credit cooperatives (incl. popular banks),Urban,10,4,40.0
+1906-1910,Credit cooperatives (incl. popular banks),Urban,44,24,54.55
+1911-1915,Credit cooperatives (incl. popular banks),Urban,45,24,53.33
+1916-1920,Credit cooperatives (incl. popular banks),Urban,45,27,60.0
+1921-1925,Credit cooperatives (incl. popular banks),Urban,67,38,56.72
+1926-1930,Credit cooperatives (incl. popular banks),Urban,77,35,45.45
+1931-1935,Credit cooperatives (incl. popular banks),Urban,88,51,57.95
+1936-1940,Credit cooperatives (incl. popular banks),Urban,45,35,77.78
+1941,Credit cooperatives (incl. popular banks),Urban,5,5,100.0
+1942,Credit cooperatives (incl. popular banks),Urban,4,2,50.0
+1890-1900,Credit cooperatives (incl. popular banks),Rural,12,10,83.33
+1901-1905,Credit cooperatives (incl. popular banks),Rural,126,107,84.92
+1906-1910,Credit cooperatives (incl. popular banks),Rural,532,436,81.95
+1911-1915,Credit cooperatives (incl. popular banks),Rural,193,158,81.87
+1916-1920,Credit cooperatives (incl. popular banks),Rural,380,272,71.58
+1921-1925,Credit cooperatives (incl. popular banks),Rural,460,388,84.35
+1926-1930,Credit cooperatives (incl. popular banks),Rural,380,338,88.95
+1931-1935,Credit cooperatives (incl. popular banks),Rural,248,228,91.94
+1936-1940,Credit cooperatives (incl. popular banks),Rural,338,312,92.31
+1941,Credit cooperatives (incl. popular banks),Rural,118,104,88.14
+1942,Credit cooperatives (incl. popular banks),Rural,96,71,73.96
+1890-1900,Insurance cooperatives,Urban,0,0,
+1901-1905,Insurance cooperatives,Urban,2,2,100.0
+1906-1910,Insurance cooperatives,Urban,0,0,
+1911-1915,Insurance cooperatives,Urban,5,0,0.0
+1916-1920,Insurance cooperatives,Urban,2,0,0.0
+1921-1925,Insurance cooperatives,Urban,5,2,40.0
+1926-1930,Insurance cooperatives,Urban,2,0,0.0
+1931-1935,Insurance cooperatives,Urban,30,14,46.67
+1936-1940,Insurance cooperatives,Urban,71,62,87.32
+1941,Insurance cooperatives,Urban,6,2,33.33
+1942,Insurance cooperatives,Urban,5,2,40.0
+1890-1900,Insurance cooperatives,Rural,0,0,
+1901-1905,Insurance cooperatives,Rural,0,0,
+1906-1910,Insurance cooperatives,Rural,0,0,
+1911-1915,Insurance cooperatives,Rural,0,0,
+1916-1920,Insurance cooperatives,Rural,0,0,
+1921-1925,Insurance cooperatives,Rural,0,0,
+1926-1930,Insurance cooperatives,Rural,0,0,
+1931-1935,Insurance cooperatives,Rural,1,0,0.0
+1936-1940,Insurance cooperatives,Rural,14,13,92.86
+1941,Insurance cooperatives,Rural,2,2,100.0
+1942,Insurance cooperatives,Rural,2,1,50.0
+1890-1900,"Public works, health and culture cooperatives",Urban,0,0,
+1901-1905,"Public works, health and culture cooperatives",Urban,0,0,
+1906-1910,"Public works, health and culture cooperatives",Urban,0,0,
+1911-1915,"Public works, health and culture cooperatives",Urban,1,0,0.0
+1916-1920,"Public works, health and culture cooperatives",Urban,4,1,25.0
+1921-1925,"Public works, health and culture cooperatives",Urban,15,5,33.33
+1926-1930,"Public works, health and culture cooperatives",Urban,12,7,58.33
+1931-1935,"Public works, health and culture cooperatives",Urban,19,9,47.37
+1936-1940,"Public works, health and culture cooperatives",Urban,10,7,70.0
+1941,"Public works, health and culture cooperatives",Urban,0,0,
+1942,"Public works, health and culture cooperatives",Urban,0,1,
+1890-1900,"Public works, health and culture cooperatives",Rural,0,0,
+1901-1905,"Public works, health and culture cooperatives",Rural,0,0,
+1906-1910,"Public works, health and culture cooperatives",Rural,0,0,
+1911-1915,"Public works, health and culture cooperatives",Rural,0,0,
+1916-1920,"Public works, health and culture cooperatives",Rural,1,0,0.0
+1921-1925,"Public works, health and culture cooperatives",Rural,6,2,33.33
+1926-1930,"Public works, health and culture cooperatives",Rural,3,2,66.67
+1931-1935,"Public works, health and culture cooperatives",Rural,8,4,50.0
+1936-1940,"Public works, health and culture cooperatives",Rural,6,4,66.67
+1941,"Public works, health and culture cooperatives",Rural,1,0,0.0
+1942,"Public works, health and culture cooperatives",Rural,3,1,33.33
+1890-1900,Cooperative unions and centrals,Urban,0,0,
+1901-1905,Cooperative unions and centrals,Urban,1,0,0.0
+1906-1910,Cooperative unions and centrals,Urban,16,2,12.5
+1911-1915,Cooperative unions and centrals,Urban,5,1,20.0
+1916-1920,Cooperative unions and centrals,Urban,56,12,21.43
+1921-1925,Cooperative unions and centrals,Urban,20,14,70.0
+1926-1930,Cooperative unions and centrals,Urban,9,8,88.89
+1931-1935,Cooperative unions and centrals,Urban,14,9,64.29
+1936-1940,Cooperative unions and centrals,Urban,18,16,88.89
+1941,Cooperative unions and centrals,Urban,2,1,50.0
+1942,Cooperative unions and centrals,Urban,1,0,0.0
+1890-1900,Cooperative unions and centrals,Rural,0,0,
+1901-1905,Cooperative unions and centrals,Rural,1,0,0.0
+1906-1910,Cooperative unions and centrals,Rural,2,0,0.0
+1911-1915,Cooperative unions and centrals,Rural,2,1,50.0
+1916-1920,Cooperative unions and centrals,Rural,22,1,4.55
+1921-1925,Cooperative unions and centrals,Rural,4,1,25.0
+1926-1930,Cooperative unions and centrals,Rural,0,0,
+1931-1935,Cooperative unions and centrals,Rural,1,1,100.0
+1936-1940,Cooperative unions and centrals,Rural,2,2,100.0
+1941,Cooperative unions and centrals,Rural,0,0,
+1942,Cooperative unions and centrals,Rural,0,0,

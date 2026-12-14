@@ -1,0 +1,22 @@
+name: Verify Datasets
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run deterministic verification suite
+        run: python datasets/verify_all.py
+      - name: Re-run OWID/Gapminder derived indicator builder
+        run: python exports/owid_gapminder/build_indicators.py
+      - name: Verify SHA256SUMS.txt
+        run: sha256sum -c SHA256SUMS.txt

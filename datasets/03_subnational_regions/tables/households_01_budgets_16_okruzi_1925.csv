@@ -1,0 +1,1233 @@
+year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,monthly_leva_per_household,region_total_hh_leva,region_total_per_cu_leva,region_food_share_pct,source_nsi_id,source_page
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Хляб,Bread,778,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Брашно,Flour,27,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",18,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Месо,Meat,285,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,33,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Домашни птици,Poultry,25,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Риба,Fish,24,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),25,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Свинска мас,Lard,104,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",48,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,72,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),97,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),46,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Мляко,Milk,230,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,5,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Яйца,Eggs,60,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Ориз,Rice,46,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Гриз,Semolina,5,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",10,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Фасул,Dry beans,45,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Картофи,Potatoes,24,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Зеле,Cabbage,14,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Лук,Onions,24,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,10,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,37,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Орехи,Walnuts,11,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Сливи,Plums / prunes,26,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Стафиди,Raisins,1,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Маслини,Olives,42,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,6,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",8,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Сол,Salt,7,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,17,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Оцет,Vinegar,7,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Други подправки,Other spices,7,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Захар,Sugar,115,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Мед,Honey,17,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Мармалад,Marmalade / jam,10,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Чай,Tea,15,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Кафе,Coffee,35,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,10,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Други храни,Other foods,24,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Вино,Wine,23,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Бира,Beer,1,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Ракия,Rakia (spirits),12,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,8,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Food_Drink_Tobacco,Тютюн,Tobacco,71,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,152,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,109,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,64,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,80,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,68,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,42,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Манифактура,Textiles / yard goods,202,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Шапки,Hats,68,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Обуща,Footwear,187,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,72,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Наем,Rent,320,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),366,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Осветление,Lighting,62,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Мебели,Furniture,16,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Кухненски прибори,Kitchenware,4,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Лекуване,Medical care and medicines,109,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Баня,Public baths / bathing,40,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,34,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,85,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Прислуга,Domestic servants,24,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,151,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Данъци,Taxes,152,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Религия,Religion,10,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Благотворителност,Charity,8,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",35,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,11,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,35,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,33,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Превоз,Transport,55,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Други нужди,Other needs,37,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Хляб,Bread,727,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Брашно,Flour,16,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",15,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Месо,Meat,214,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,36,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Домашни птици,Poultry,17,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Риба,Fish,37,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),14,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Свинска мас,Lard,65,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",24,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,81,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),76,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),18,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Мляко,Milk,115,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,15,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Яйца,Eggs,40,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Ориз,Rice,44,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Гриз,Semolina,3,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",2,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Фасул,Dry beans,41,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Картофи,Potatoes,16,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Зеле,Cabbage,15,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Лук,Onions,20,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,12,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,26,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Орехи,Walnuts,9,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Сливи,Plums / prunes,13,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Стафиди,Raisins,0,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Маслини,Olives,45,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,0,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",3,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Сол,Salt,7,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,16,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Оцет,Vinegar,10,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Други подправки,Other spices,7,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Захар,Sugar,76,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Мед,Honey,9,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Мармалад,Marmalade / jam,11,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Чай,Tea,12,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Кафе,Coffee,33,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,8,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Други храни,Other foods,19,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Вино,Wine,52,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Бира,Beer,0,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Ракия,Rakia (spirits),14,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,9,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Food_Drink_Tobacco,Тютюн,Tobacco,65,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,158,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,105,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,113,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,74,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,62,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,43,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Манифактура,Textiles / yard goods,130,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Шапки,Hats,65,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Обуща,Footwear,169,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,75,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Наем,Rent,241,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),251,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Осветление,Lighting,65,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Мебели,Furniture,61,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Кухненски прибори,Kitchenware,11,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Лекуване,Medical care and medicines,88,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Баня,Public baths / bathing,32,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,34,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,92,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Прислуга,Domestic servants,3,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,140,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Данъци,Taxes,100,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Религия,Religion,6,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Благотворителност,Charity,7,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",34,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,13,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,34,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,20,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Превоз,Transport,36,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Други нужди,Other needs,52,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Хляб,Bread,750,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Брашно,Flour,15,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",9,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Месо,Meat,142,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,28,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Домашни птици,Poultry,38,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Риба,Fish,31,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),6,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Свинска мас,Lard,112,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",5,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,67,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),61,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),13,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Мляко,Milk,104,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,9,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Яйца,Eggs,58,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Ориз,Rice,43,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Гриз,Semolina,1,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Фасул,Dry beans,39,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Картофи,Potatoes,20,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Зеле,Cabbage,10,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Лук,Onions,26,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,9,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,17,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Орехи,Walnuts,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Сливи,Plums / prunes,14,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Стафиди,Raisins,1,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Маслини,Olives,41,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,3,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Сол,Salt,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,14,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Оцет,Vinegar,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Други подправки,Other spices,5,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Захар,Sugar,81,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Мед,Honey,5,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Мармалад,Marmalade / jam,11,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Чай,Tea,10,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Кафе,Coffee,30,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Други храни,Other foods,22,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Вино,Wine,23,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Бира,Beer,0,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Ракия,Rakia (spirits),12,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Food_Drink_Tobacco,Тютюн,Tobacco,75,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,116,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,148,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,61,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,89,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,77,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,35,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Манифактура,Textiles / yard goods,190,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Шапки,Hats,77,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Обуща,Footwear,266,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,72,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Наем,Rent,127,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),241,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Осветление,Lighting,50,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Мебели,Furniture,13,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Лекуване,Medical care and medicines,36,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Баня,Public baths / bathing,23,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,29,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,69,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Прислуга,Domestic servants,12,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,132,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Данъци,Taxes,83,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Религия,Religion,9,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Благотворителност,Charity,6,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",20,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,7,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,19,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,17,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Превоз,Transport,35,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Други нужди,Other needs,67,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Хляб,Bread,747,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Брашно,Flour,18,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Месо,Meat,232,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,20,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Домашни птици,Poultry,28,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Риба,Fish,39,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),6,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Свинска мас,Lard,108,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",8,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,49,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),48,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),1,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Мляко,Milk,110,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,2,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Яйца,Eggs,39,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Ориз,Rice,41,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Гриз,Semolina,2,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",8,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Фасул,Dry beans,43,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Картофи,Potatoes,24,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Зеле,Cabbage,17,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Лук,Onions,33,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,9,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,14,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Орехи,Walnuts,9,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Сливи,Plums / prunes,7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Стафиди,Raisins,1,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Маслини,Olives,25,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,4,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",5,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Сол,Salt,8,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,16,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Оцет,Vinegar,7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Други подправки,Other spices,5,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Захар,Sugar,65,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Мед,Honey,7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Мармалад,Marmalade / jam,7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Чай,Tea,6,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Кафе,Coffee,23,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,3,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Други храни,Other foods,34,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Вино,Wine,61,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Бира,Beer,3,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Ракия,Rakia (spirits),15,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,10,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Food_Drink_Tobacco,Тютюн,Tobacco,61,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,146,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,110,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,43,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,107,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,75,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,43,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Манифактура,Textiles / yard goods,179,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Шапки,Hats,59,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Обуща,Footwear,211,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,52,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Наем,Rent,113,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),431,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Осветление,Lighting,69,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Мебели,Furniture,94,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Кухненски прибори,Kitchenware,1,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Лекуване,Medical care and medicines,61,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Баня,Public baths / bathing,25,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,33,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,71,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Прислуга,Domestic servants,37,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,123,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Данъци,Taxes,127,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Религия,Religion,5,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Благотворителност,Charity,4,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",20,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,7,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,33,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,14,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Превоз,Transport,45,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Други нужди,Other needs,15,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Хляб,Bread,827,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Брашно,Flour,6,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",8,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Месо,Meat,194,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,50,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Домашни птици,Poultry,36,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Риба,Fish,31,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),16,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Свинска мас,Lard,100,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",12,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,49,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),55,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),6,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Мляко,Milk,122,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,4,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Яйца,Eggs,44,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Ориз,Rice,42,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Гриз,Semolina,2,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",7,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Фасул,Dry beans,62,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Картофи,Potatoes,22,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Зеле,Cabbage,10,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Лук,Onions,33,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,10,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,3,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Орехи,Walnuts,11,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Сливи,Plums / prunes,18,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Стафиди,Raisins,3,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Маслини,Olives,18,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,4,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",5,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Сол,Salt,8,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,10,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Оцет,Vinegar,6,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Други подправки,Other spices,4,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Захар,Sugar,65,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Мед,Honey,12,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Мармалад,Marmalade / jam,2,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Чай,Tea,4,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Кафе,Coffee,23,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,8,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Други храни,Other foods,28,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Вино,Wine,86,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Бира,Beer,0,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Ракия,Rakia (spirits),16,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,10,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Food_Drink_Tobacco,Тютюн,Tobacco,94,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,166,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,130,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,37,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,85,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,78,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,29,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Манифактура,Textiles / yard goods,150,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Шапки,Hats,32,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Обуща,Footwear,162,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,61,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Наем,Rent,83,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),234,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Осветление,Lighting,55,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Мебели,Furniture,71,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Лекуване,Medical care and medicines,103,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Баня,Public baths / bathing,21,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,37,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,88,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Прислуга,Domestic servants,29,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,88,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Данъци,Taxes,80,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Религия,Religion,15,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Благотворителност,Charity,2,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",36,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,11,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,12,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,24,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Превоз,Transport,33,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Други нужди,Other needs,22,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Хляб,Bread,761,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Брашно,Flour,10,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",5,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Месо,Meat,171,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,12,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Домашни птици,Poultry,15,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Риба,Fish,32,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),9,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Свинска мас,Lard,102,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",33,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,70,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),58,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),5,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Мляко,Milk,141,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,3,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Яйца,Eggs,44,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Ориз,Rice,39,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Гриз,Semolina,2,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",4,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Фасул,Dry beans,44,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Картофи,Potatoes,22,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Зеле,Cabbage,6,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Лук,Onions,12,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,11,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,31,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Орехи,Walnuts,9,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Сливи,Plums / prunes,18,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Стафиди,Raisins,1,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Маслини,Olives,36,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,0,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Сол,Salt,9,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,12,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Оцет,Vinegar,5,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Други подправки,Other spices,4,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Захар,Sugar,80,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Мед,Honey,7,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Мармалад,Marmalade / jam,6,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Чай,Tea,11,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Кафе,Coffee,32,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,9,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Други храни,Other foods,11,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Вино,Wine,43,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Бира,Beer,0,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Ракия,Rakia (spirits),29,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,21,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Food_Drink_Tobacco,Тютюн,Tobacco,68,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,170,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,120,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,28,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,75,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,69,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,26,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Манифактура,Textiles / yard goods,115,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Шапки,Hats,60,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Обуща,Footwear,150,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,80,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Наем,Rent,162,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),238,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Осветление,Lighting,58,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Мебели,Furniture,103,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Кухненски прибори,Kitchenware,2,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Лекуване,Medical care and medicines,31,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Баня,Public baths / bathing,29,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,43,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,75,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Прислуга,Domestic servants,31,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,119,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Данъци,Taxes,136,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Религия,Religion,7,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Благотворителност,Charity,13,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",30,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,11,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,30,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,13,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Превоз,Transport,28,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Други нужди,Other needs,62,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Хляб,Bread,807,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Брашно,Flour,15,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",13,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Месо,Meat,280,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,38,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Домашни птици,Poultry,21,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Риба,Fish,35,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),35,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Свинска мас,Lard,70,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",65,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,88,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),86,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),22,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Мляко,Milk,219,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,11,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Яйца,Eggs,63,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Ориз,Rice,50,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Гриз,Semolina,3,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",5,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Фасул,Dry beans,43,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Картофи,Potatoes,25,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Зеле,Cabbage,16,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Лук,Onions,23,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,12,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,31,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Орехи,Walnuts,8,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Сливи,Plums / prunes,18,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Стафиди,Raisins,0,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Маслини,Olives,42,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,6,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Сол,Salt,7,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,14,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Оцет,Vinegar,7,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Други подправки,Other spices,4,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Захар,Sugar,98,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Мед,Honey,14,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Мармалад,Marmalade / jam,14,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Чай,Tea,10,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Кафе,Coffee,27,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,9,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Други храни,Other foods,6,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Вино,Wine,28,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Бира,Beer,1,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Ракия,Rakia (spirits),14,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,15,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Food_Drink_Tobacco,Тютюн,Tobacco,83,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,162,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,118,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,56,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,77,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,73,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,44,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Манифактура,Textiles / yard goods,177,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Шапки,Hats,62,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Обуща,Footwear,167,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,91,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Наем,Rent,215,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),367,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Осветление,Lighting,64,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Мебели,Furniture,61,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Кухненски прибори,Kitchenware,1,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Лекуване,Medical care and medicines,75,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Баня,Public baths / bathing,43,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,30,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,105,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Прислуга,Domestic servants,12,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,162,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Данъци,Taxes,129,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Религия,Religion,34,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Благотворителност,Charity,16,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",41,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,18,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,63,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,17,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Превоз,Transport,25,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Други нужди,Other needs,112,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Хляб,Bread,698,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Брашно,Flour,59,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",5,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Месо,Meat,182,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,29,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Домашни птици,Poultry,42,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Риба,Fish,32,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),6,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Свинска мас,Lard,137,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",2,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,42,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),65,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),2,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Мляко,Milk,86,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,1,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Яйца,Eggs,31,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Ориз,Rice,39,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Гриз,Semolina,1,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",65,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Фасул,Dry beans,42,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Картофи,Potatoes,12,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Зеле,Cabbage,5,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Лук,Onions,17,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,7,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,13,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Орехи,Walnuts,5,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Сливи,Plums / prunes,13,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Стафиди,Raisins,0,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Маслини,Olives,26,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,0,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Сол,Salt,8,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,16,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Оцет,Vinegar,7,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Други подправки,Other spices,9,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Захар,Sugar,57,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Мед,Honey,2,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Мармалад,Marmalade / jam,4,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Чай,Tea,4,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Кафе,Coffee,19,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,8,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Други храни,Other foods,9,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Вино,Wine,27,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Бира,Beer,1,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Ракия,Rakia (spirits),18,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,8,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Food_Drink_Tobacco,Тютюн,Tobacco,74,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,162,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,102,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,62,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,64,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,48,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,31,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Манифактура,Textiles / yard goods,111,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Шапки,Hats,53,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Обуща,Footwear,154,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,69,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Наем,Rent,109,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),252,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Осветление,Lighting,62,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Мебели,Furniture,9,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Лекуване,Medical care and medicines,75,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Баня,Public baths / bathing,22,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,32,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,59,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Прислуга,Domestic servants,8,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,80,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Данъци,Taxes,188,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Религия,Religion,7,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Благотворителност,Charity,6,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",20,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,6,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,35,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,27,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Превоз,Transport,25,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Други нужди,Other needs,16,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Хляб,Bread,703,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Брашно,Flour,25,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",12,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Месо,Meat,214,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,33,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Домашни птици,Poultry,51,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Риба,Fish,47,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),14,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Свинска мас,Lard,129,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",14,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,54,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),61,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),13,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Мляко,Milk,139,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,9,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Яйца,Eggs,70,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Ориз,Rice,44,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Гриз,Semolina,2,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",10,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Фасул,Dry beans,42,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Картофи,Potatoes,21,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Зеле,Cabbage,11,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Лук,Onions,26,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,9,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,20,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Орехи,Walnuts,10,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Сливи,Plums / prunes,23,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Стафиди,Raisins,0,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Маслини,Olives,37,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,4,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",6,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Сол,Salt,7,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,13,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Оцет,Vinegar,7,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Други подправки,Other spices,10,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Захар,Sugar,89,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Мед,Honey,10,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Мармалад,Marmalade / jam,12,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Чай,Tea,7,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Кафе,Coffee,35,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,9,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Други храни,Other foods,20,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Вино,Wine,32,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Бира,Beer,0,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Ракия,Rakia (spirits),9,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,7,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Food_Drink_Tobacco,Тютюн,Tobacco,65,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,153,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,108,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,55,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,95,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,84,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,53,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Манифактура,Textiles / yard goods,194,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Шапки,Hats,92,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Обуща,Footwear,235,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,53,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Наем,Rent,189,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),304,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Осветление,Lighting,75,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Мебели,Furniture,17,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Кухненски прибори,Kitchenware,10,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Лекуване,Medical care and medicines,46,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Баня,Public baths / bathing,28,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,36,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,95,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Прислуга,Domestic servants,45,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,155,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Данъци,Taxes,130,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Религия,Religion,6,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Благотворителност,Charity,11,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",33,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,13,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,22,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,30,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Превоз,Transport,51,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Други нужди,Other needs,72,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Хляб,Bread,933,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Брашно,Flour,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Месо,Meat,228,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Месни консерви,Canned and cured meat,22,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Домашни птици,Poultry,31,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Риба,Fish,11,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),28,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Свинска мас,Lard,84,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",6,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,78,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Сирене,White brined cheese (sirene),49,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),15,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Мляко,Milk,66,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Хайвер,Caviar / fish roe,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Яйца,Eggs,31,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Ориз,Rice,39,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Гриз,Semolina,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",29,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Фасул,Dry beans,36,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Картофи,Potatoes,32,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Зеле,Cabbage,12,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Лук,Onions,19,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,11,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,8,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Орехи,Walnuts,9,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Сливи,Plums / prunes,11,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Стафиди,Raisins,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Маслини,Olives,16,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Пресни плодове,Fresh fruit,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Сол,Salt,7,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,13,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Оцет,Vinegar,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Други подправки,Other spices,1,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Захар,Sugar,78,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Мед,Honey,10,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Мармалад,Marmalade / jam,3,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Чай,Tea,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Кафе,Coffee,24,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Други храни,Other foods,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Вино,Wine,36,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Бира,Beer,0,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Ракия,Rakia (spirits),34,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,3,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Food_Drink_Tobacco,Тютюн,Tobacco,61,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,119,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,76,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Горно детско облекло,Children's outerwear,33,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,53,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,55,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,26,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Манифактура,Textiles / yard goods,122,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Шапки,Hats,48,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Обуща,Footwear,113,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Поправки на обуща,Shoe repairs,84,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Наем,Rent,26,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Гориво,Fuel (heating/cooking),141,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Осветление,Lighting,28,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Мебели,Furniture,48,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Кухненски прибори,Kitchenware,10,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Лекуване,Medical care and medicines,45,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Баня,Public baths / bathing,11,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,19,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,34,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Прислуга,Domestic servants,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,78,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Данъци,Taxes,105,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Религия,Religion,5,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Благотворителност,Charity,4,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",8,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,2,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,12,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,5,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Превоз,Transport,21,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Други нужди,Other needs,59,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Хляб,Bread,716,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Брашно,Flour,14,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",8,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Месо,Meat,192,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,33,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Домашни птици,Poultry,19,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Риба,Fish,44,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),20,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Свинска мас,Lard,88,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",24,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,70,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),69,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),9,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Мляко,Milk,122,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,15,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Яйца,Eggs,44,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Ориз,Rice,45,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Гриз,Semolina,3,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",2,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Фасул,Dry beans,41,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Картофи,Potatoes,15,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Зеле,Cabbage,6,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Лук,Onions,21,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,6,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,15,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Орехи,Walnuts,9,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Сливи,Plums / prunes,20,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Стафиди,Raisins,0,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Маслини,Olives,50,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,5,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",0,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Сол,Salt,8,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,13,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Оцет,Vinegar,2,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Други подправки,Other spices,2,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Захар,Sugar,83,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Мед,Honey,8,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Мармалад,Marmalade / jam,17,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Чай,Tea,9,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Кафе,Coffee,36,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,10,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Други храни,Other foods,8,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Вино,Wine,36,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Бира,Beer,0,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Ракия,Rakia (spirits),4,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,11,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Food_Drink_Tobacco,Тютюн,Tobacco,105,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,127,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,100,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,37,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,75,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,68,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,41,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Манифактура,Textiles / yard goods,102,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Шапки,Hats,61,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Обуща,Footwear,128,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,63,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Наем,Rent,95,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),308,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Осветление,Lighting,59,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Мебели,Furniture,90,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Лекуване,Medical care and medicines,124,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Баня,Public baths / bathing,27,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,38,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,77,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Прислуга,Domestic servants,23,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,133,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Данъци,Taxes,96,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Религия,Religion,13,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Благотворителност,Charity,7,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",28,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,15,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,15,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,21,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Превоз,Transport,19,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Други нужди,Other needs,158,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Хляб,Bread,828,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Брашно,Flour,20,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",12,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Месо,Meat,160,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,32,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Домашни птици,Poultry,39,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Риба,Fish,44,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),20,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Свинска мас,Lard,94,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,68,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),64,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),6,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Мляко,Milk,113,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,13,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Яйца,Eggs,40,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Ориз,Rice,40,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Гриз,Semolina,8,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",17,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Фасул,Dry beans,44,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Картофи,Potatoes,17,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Зеле,Cabbage,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Лук,Onions,25,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,24,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Орехи,Walnuts,8,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Сливи,Plums / prunes,21,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Стафиди,Raisins,0,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Маслини,Olives,45,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,3,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Сол,Salt,7,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,13,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Оцет,Vinegar,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Други подправки,Other spices,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Захар,Sugar,85,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Мед,Honey,8,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Мармалад,Marmalade / jam,13,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Чай,Tea,10,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Кафе,Coffee,21,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Други храни,Other foods,6,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Вино,Wine,23,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Бира,Beer,1,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Ракия,Rakia (spirits),7,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,6,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Food_Drink_Tobacco,Тютюн,Tobacco,77,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,121,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,85,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,42,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,63,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,60,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,40,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Манифактура,Textiles / yard goods,116,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Шапки,Hats,51,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Обуща,Footwear,126,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,80,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Наем,Rent,125,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),336,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Осветление,Lighting,69,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Мебели,Furniture,34,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Кухненски прибори,Kitchenware,12,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Лекуване,Medical care and medicines,67,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Баня,Public baths / bathing,26,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,29,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,66,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Прислуга,Domestic servants,7,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,125,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Данъци,Taxes,119,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Религия,Religion,14,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Благотворителност,Charity,7,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",26,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,9,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,17,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,19,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Превоз,Transport,25,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Други нужди,Other needs,93,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Хляб,Bread,775,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Брашно,Flour,6,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",7,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Месо,Meat,212,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,38,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Домашни птици,Poultry,39,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Риба,Fish,34,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),11,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Свинска мас,Lard,63,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",93,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,68,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),57,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),16,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Мляко,Milk,77,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,3,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Яйца,Eggs,66,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Ориз,Rice,43,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Гриз,Semolina,2,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",4,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Фасул,Dry beans,37,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Картофи,Potatoes,12,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Зеле,Cabbage,12,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Лук,Onions,19,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,16,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,13,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Орехи,Walnuts,5,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Сливи,Plums / prunes,20,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Стафиди,Raisins,1,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Маслини,Olives,47,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,4,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",2,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Сол,Salt,8,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,12,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Оцет,Vinegar,9,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Други подправки,Other spices,1,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Захар,Sugar,70,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Мед,Honey,9,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Мармалад,Marmalade / jam,4,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Чай,Tea,8,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Кафе,Coffee,25,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,6,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Други храни,Other foods,9,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Вино,Wine,37,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Бира,Beer,0,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Ракия,Rakia (spirits),24,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,3,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Food_Drink_Tobacco,Тютюн,Tobacco,92,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,180,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,135,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,28,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,63,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,73,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,31,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Манифактура,Textiles / yard goods,136,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Шапки,Hats,51,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Обуща,Footwear,135,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,47,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Наем,Rent,105,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),331,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Осветление,Lighting,54,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Мебели,Furniture,35,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Лекуване,Medical care and medicines,53,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Баня,Public baths / bathing,13,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,31,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,65,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Прислуга,Domestic servants,27,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,122,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Данъци,Taxes,111,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Религия,Religion,6,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Благотворителност,Charity,7,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",27,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,5,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,4,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,16,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Превоз,Transport,8,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Други нужди,Other needs,101,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Хляб,Bread,759,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Брашно,Flour,21,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",8,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Месо,Meat,126,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,39,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Домашни птици,Poultry,34,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Риба,Fish,27,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),5,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Свинска мас,Lard,102,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",5,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,52,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),53,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),8,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Мляко,Milk,82,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,7,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Яйца,Eggs,34,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Ориз,Rice,47,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Гриз,Semolina,0,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",37,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Фасул,Dry beans,48,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Картофи,Potatoes,19,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Зеле,Cabbage,14,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Лук,Onions,28,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,12,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,10,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Орехи,Walnuts,6,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Сливи,Plums / prunes,10,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Стафиди,Raisins,0,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Маслини,Olives,49,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,2,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",0,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Сол,Salt,7,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,17,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Оцет,Vinegar,8,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Други подправки,Other spices,5,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Захар,Sugar,74,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Мед,Honey,3,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Мармалад,Marmalade / jam,12,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Чай,Tea,8,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Кафе,Coffee,32,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,6,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Други храни,Other foods,13,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Вино,Wine,47,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Бира,Beer,1,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Ракия,Rakia (spirits),13,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,3,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Food_Drink_Tobacco,Тютюн,Tobacco,89,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,143,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,82,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,43,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,69,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,67,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,45,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Манифактура,Textiles / yard goods,169,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Шапки,Hats,56,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Обуща,Footwear,212,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,50,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Наем,Rent,92,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),234,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Осветление,Lighting,44,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Мебели,Furniture,15,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Кухненски прибори,Kitchenware,0,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Лекуване,Medical care and medicines,35,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Баня,Public baths / bathing,37,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,32,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,89,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Прислуга,Domestic servants,6,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,113,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Данъци,Taxes,112,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Религия,Religion,7,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Благотворителност,Charity,3,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",20,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,8,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,12,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,15,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Превоз,Transport,22,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Други нужди,Other needs,39,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Хляб,Bread,775,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Брашно,Flour,7,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",10,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Месо,Meat,255,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Месни консерви,Canned and cured meat,26,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Домашни птици,Poultry,26,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Риба,Fish,42,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),25,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Свинска мас,Lard,52,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",86,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,106,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Сирене,White brined cheese (sirene),54,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),12,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Мляко,Milk,102,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Хайвер,Caviar / fish roe,6,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Яйца,Eggs,65,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Ориз,Rice,53,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Гриз,Semolina,1,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",15,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Фасул,Dry beans,43,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Картофи,Potatoes,16,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Зеле,Cabbage,4,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Лук,Onions,23,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,25,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,25,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Орехи,Walnuts,8,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Сливи,Plums / prunes,13,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Стафиди,Raisins,0,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Маслини,Olives,54,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Пресни плодове,Fresh fruit,3,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",3,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Сол,Salt,13,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,16,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Оцет,Vinegar,12,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Други подправки,Other spices,5,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Захар,Sugar,91,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Мед,Honey,11,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Мармалад,Marmalade / jam,5,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Чай,Tea,11,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Кафе,Coffee,46,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,6,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Други храни,Other foods,16,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Вино,Wine,28,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Бира,Beer,0,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Ракия,Rakia (spirits),38,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,12,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Food_Drink_Tobacco,Тютюн,Tobacco,118,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,156,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,140,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Горно детско облекло,Children's outerwear,54,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,67,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,75,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,36,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Манифактура,Textiles / yard goods,163,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Шапки,Hats,71,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Обуща,Footwear,132,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Поправки на обуща,Shoe repairs,78,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Наем,Rent,155,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Гориво,Fuel (heating/cooking),312,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Осветление,Lighting,57,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Мебели,Furniture,50,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Лекуване,Medical care and medicines,70,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Баня,Public baths / bathing,12,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,37,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,80,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Прислуга,Domestic servants,7,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,101,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Данъци,Taxes,161,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Религия,Religion,13,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Благотворителност,Charity,14,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",30,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,11,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,7,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,27,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Превоз,Transport,52,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Други нужди,Other needs,23,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Хляб,Bread,768,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Брашно,Flour,19,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,"Макарони, фиде и др.","Macaroni, vermicelli, etc.",11,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Месо,Meat,218,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Месни консерви,Canned and cured meat,32,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Домашни птици,Poultry,31,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Риба,Fish,35,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Сланина,Bacon / fatback (slanina),17,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Свинска мас,Lard,96,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,"Масло краве, биволско, овчо","Butter (cow, buffalo, sheep)",32,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Дървено масло (маслиново и др.),Vegetable / olive oil,68,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Сирене,White brined cheese (sirene),70,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Кашкавал,Yellow cheese (kashkaval),18,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Мляко,Milk,145,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Хайвер,Caviar / fish roe,8,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Яйца,Eggs,53,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Ориз,Rice,44,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Гриз,Semolina,3,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,"Жито, болгур, царевица","Wheat, bulgur, maize",12,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Фасул,Dry beans,44,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Картофи,Potatoes,20,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Зеле,Cabbage,12,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Лук,Onions,24,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Праз и чесън,Leeks and garlic,11,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Спанак и др. зеленчуци,Spinach and other vegetables,23,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Орехи,Walnuts,9,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Сливи,Plums / prunes,18,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Стафиди,Raisins,1,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Маслини,Olives,40,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Пресни плодове,Fresh fruit,4,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,"Пресни плодове (лимони, портокали)","Citrus fruit (lemons, oranges)",4,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Сол,Salt,8,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Червен и черен пипер,Paprika and black pepper,15,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Оцет,Vinegar,8,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Други подправки,Other spices,5,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Захар,Sugar,88,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Мед,Honey,10,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Мармалад,Marmalade / jam,10,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Чай,Tea,10,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Кафе,Coffee,30,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Подправки за кафе,Coffee substitutes,8,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Други храни,Other foods,17,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Вино,Wine,34,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Бира,Beer,1,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Ракия,Rakia (spirits),14,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Безалкохолни питиета,Non-alcoholic beverages,9,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Food_Drink_Tobacco,Тютюн,Tobacco,77,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Горно мъжко облекло,Men's outerwear,147,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Горно дамско облекло,Women's outerwear,114,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Горно детско облекло,Children's outerwear,54,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Долно мъжко облекло,Men's underwear / linen,79,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Долно дамско облекло,Women's underwear / linen,70,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Долно детско облекло,Children's underwear / linen,40,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Манифактура,Textiles / yard goods,164,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Шапки,Hats,64,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Обуща,Footwear,181,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,69,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Наем,Rent,180,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),318,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Осветление,Lighting,62,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Мебели,Furniture,40,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Лекуване,Medical care and medicines,73,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Баня,Public baths / bathing,29,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Фризиране и бръснене,Haircut and shaving,33,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Почистване и пране,Cleaning and laundry,80,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Прислуга,Domestic servants,20,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Предвидливост,Insurance / savings / provident,133,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Данъци,Taxes,126,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Религия,Religion,12,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Благотворителност,Charity,8,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,"Книги, вестници и списания","Books, newspapers and magazines",29,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Професионални и политически организации,Professional and political organizations,11,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Училищни такси и пособия,School fees and supplies,27,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Театри и други развлечения,Theaters and other entertainment,22,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Превоз,Transport,37,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Други нужди,Other needs,62,4524,1371.57,49.37,NSI010014065,p. 257

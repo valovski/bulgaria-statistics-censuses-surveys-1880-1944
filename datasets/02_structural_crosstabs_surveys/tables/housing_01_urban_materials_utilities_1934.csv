@@ -1,0 +1,133 @@
+year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,unit,source_nsi_id,source_pages
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Жилищни — обикновени къщи,Residential only — ordinary houses,211255,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Жилищни — други сгради за живеене,Residential only — other dwellings,2327,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Жилищни — обслужващи домакинството,Residential only — household service buildings,18720,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Смесени — учреждения и обществени,Mixed residential — public/institutional,889,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Смесени — промишлени и търговски,Mixed residential — industrial and commercial,20384,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Смесени — селскостопански,Mixed residential — agricultural,15477,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Смесени — други,Mixed residential — other,836,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни с жилищни помещения — обществени,Non-residential w/ rooms — public,1132,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни с жилищни помещения — пром./търг.,Non-residential w/ rooms — industrial/commercial,1571,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни с жилищни помещения — селскостоп.,Non-residential w/ rooms — agricultural,1830,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни с жилищни помещения — други,Non-residential w/ rooms — other,438,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни без жил. пом. — обществени,Non-residential w/o rooms — public,3884,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни без жил. пом. — пром./търг.,Non-residential w/o rooms — industrial/commercial,25256,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни без жил. пом. — селскостоп.,Non-residential w/o rooms — agricultural,39388,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Urban,All stories,Building_Use,Нежилищни без жил. пом. — други,Non-residential w/o rooms — other,2096,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Жилищни — обикновени къщи,Residential only — ordinary houses,573608,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Жилищни — други сгради за живеене,Residential only — other dwellings,2299,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Жилищни — обслужващи домакинството,Residential only — household service buildings,27192,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Смесени — учреждения и обществени,Mixed residential — public/institutional,1168,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Смесени — промишлени и търговски,Mixed residential — industrial and commercial,28440,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Смесени — селскостопански,Mixed residential — agricultural,291606,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Смесени — други,Mixed residential — other,5354,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни с жилищни помещения — обществени,Non-residential w/ rooms — public,1731,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни с жилищни помещения — пром./търг.,Non-residential w/ rooms — industrial/commercial,3812,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни с жилищни помещения — селскостоп.,Non-residential w/ rooms — agricultural,19039,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни с жилищни помещения — други,Non-residential w/ rooms — other,845,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни без жил. пом. — обществени,Non-residential w/o rooms — public,13560,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни без жил. пом. — пром./търг.,Non-residential w/o rooms — industrial/commercial,32135,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни без жил. пом. — селскостоп.,Non-residential w/o rooms — agricultural,684113,buildings,NSI010007969,pp. 8-9
+1934,A_kingdom_buildings_by_use,Rural,All stories,Building_Use,Нежилищни без жил. пом. — други,Non-residential w/o rooms — other,12737,buildings,NSI010007969,pp. 8-9
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,Построени до 1900 г.,Built up to 1900,87213,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1901-1910,1901-1910,27237,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1911-1920,1911-1920,32587,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1921-1926,1921-1926,52465,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1927-1930,1927-1930,42129,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1931,1931,7767,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1932,1932,9271,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1933,1933,8536,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,1 story,Construction_Era,1934,1934,9828,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,Построени до 1900 г.,Built up to 1900,23649,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1901-1910,1901-1910,6578,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1911-1920,1911-1920,5979,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1921-1926,1921-1926,12419,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1927-1930,1927-1930,7569,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1931,1931,1409,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1932,1932,1824,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1933,1933,1535,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,2 stories,Construction_Era,1934,1934,1457,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,Построени до 1900 г.,Built up to 1900,587,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1901-1910,1901-1910,642,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1911-1920,1911-1920,992,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1921-1926,1921-1926,1658,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1927-1930,1927-1930,979,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1931,1931,206,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1932,1932,356,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1933,1933,306,buildings,NSI010007969,p. 63
+1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1934,1934,305,buildings,NSI010007969,p. 63
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",79192,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),2493,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),57454,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От дървен материал,Wood,11310,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",129077,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",29523,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),4743,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),15116,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От дървен материал,Wood,1775,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",16005,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",5554,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),2917,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),408,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От дървен материал,Wood,7,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",62,buildings,NSI010007969,p. 147
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Без инсталации,No utility installations,192402,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Само електрическа инсталация,Electricity only,50632,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Само водопроводна инсталация,Running water only,4510,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Само канализационна инсталация,Sewer only,471,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Водопроводна и канализационна,Water and sewer,610,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Електрическа и водопроводна,Electricity and running water,18136,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,Електрическа и канализационна,Electricity and sewer,962,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",9310,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Memo,С централно отопление (memo),With central heating (memo),303,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Memo,С асансьор (memo),With elevator (memo),6,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Без инсталации,No utility installations,28460,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Само електрическа инсталация,Electricity only,13978,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Само водопроводна инсталация,Running water only,1083,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Само канализационна инсталация,Sewer only,315,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Водопроводна и канализационна,Water and sewer,149,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Електрическа и водопроводна,Electricity and running water,8270,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Електрическа и канализационна,Electricity and sewer,877,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",9287,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С централно отопление (memo),With central heating (memo),489,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С асансьор (memo),With elevator (memo),11,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Без инсталации,No utility installations,337,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Само електрическа инсталация,Electricity only,671,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Само водопроводна инсталация,Running water only,36,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Само канализационна инсталация,Sewer only,19,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Водопроводна и канализационна,Water and sewer,35,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Електрическа и водопроводна,Electricity and running water,791,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Електрическа и канализационна,Electricity and sewer,112,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",4030,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С централно отопление (memo),With central heating (memo),586,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С асансьор (memo),With elevator (memo),85,buildings,NSI010007969,p. 175
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Жилищни сгради (Табл. 7),Residential buildings (Tabl. 7),195388,buildings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Жилища в жилищни сгради (Табл. 7),Dwellings in residential buildings (Tabl. 7),219175,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Помещения в жилищни сгради (Табл. 7),Rooms in residential buildings (Tabl. 7),580613,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Всичко жилища във всички сгради (Табл. 8),Total dwellings in all urban buildings (Tabl. 8),221462,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Празни жилища (Табл. 8),Vacant dwellings (Tabl. 8),13207,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Заети жилищни помещения (Табл. 8),Occupied rooms (Tabl. 8),552791,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Празни жилищни помещения (Табл. 8),Vacant rooms (Tabl. 8),31710,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Всичко жилищни помещения (Табл. 8),Total rooms (Tabl. 8),584501,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Домакинства в жилищата (Табл. 8),Households living in dwellings (Tabl. 8),235540,households,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,"Лица, живущи в жилищата (Табл. 8)",Residents living in dwellings (Tabl. 8),873435,persons,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Жилищни сгради (Табл. 7),Residential buildings (Tabl. 7),48922,buildings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Жилища в жилищни сгради (Табл. 7),Dwellings in residential buildings (Tabl. 7),77977,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Помещения в жилищни сгради (Табл. 7),Rooms in residential buildings (Tabl. 7),280346,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Всичко жилища във всички сгради (Табл. 8),Total dwellings in all urban buildings (Tabl. 8),79927,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Празни жилища (Табл. 8),Vacant dwellings (Tabl. 8),5588,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Заети жилищни помещения (Табл. 8),Occupied rooms (Tabl. 8),262939,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Празни жилищни помещения (Табл. 8),Vacant rooms (Tabl. 8),22127,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Всичко жилищни помещения (Табл. 8),Total rooms (Tabl. 8),285066,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,Домакинства в жилищата (Табл. 8),Households living in dwellings (Tabl. 8),93161,households,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,2 stories,Dwellings_Occupancy,"Лица, живущи в жилищата (Табл. 8)",Residents living in dwellings (Tabl. 8),321600,persons,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Жилищни сгради (Табл. 7),Residential buildings (Tabl. 7),4651,buildings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Жилища в жилищни сгради (Табл. 7),Dwellings in residential buildings (Tabl. 7),20997,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Помещения в жилищни сгради (Табл. 7),Rooms in residential buildings (Tabl. 7),92263,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Всичко жилища във всички сгради (Табл. 8),Total dwellings in all urban buildings (Tabl. 8),22255,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Празни жилища (Табл. 8),Vacant dwellings (Tabl. 8),1804,dwellings,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Заети жилищни помещения (Табл. 8),Occupied rooms (Tabl. 8),86628,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Празни жилищни помещения (Табл. 8),Vacant rooms (Tabl. 8),8369,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Всичко жилищни помещения (Табл. 8),Total rooms (Tabl. 8),94997,rooms,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,Домакинства в жилищата (Табл. 8),Households living in dwellings (Tabl. 8),27598,households,NSI010007969,"pp. 203, 245"
+1934,E_urban_dwellings_crowding,Urban,3+ stories,Dwellings_Occupancy,"Лица, живущи в жилищата (Табл. 8)",Residents living in dwellings (Tabl. 8),87827,persons,NSI010007969,"pp. 203, 245"

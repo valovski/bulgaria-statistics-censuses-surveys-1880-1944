@@ -1,0 +1,11 @@
+year,families_n,emigrants_male,emigrants_female,emigrants_total,rel_orthodox,rel_muslim,rel_jewish,rel_armenian_gregorian,rel_catholic,rel_protestant,dest_turkey_male,dest_turkey_female,dest_serbia_male,dest_serbia_female,dest_romania_male,dest_romania_female,dest_austria_hungary_male,dest_austria_hungary_female,dest_other_male,dest_other_female,source_note,source_ref
+1893,2509,5861,5758,11619,191,11412,1,0,6,9,5771,5689,59,47,23,16,6,4,2,2,,NSI010000247_pIV-V_pdf004-005
+1894,1925,4487,4445,8932,145,8747,30,2,8,0,4422,4415,18,17,23,13,6,0,18,0,,NSI010000247_pIV-V_pdf004-005
+1895,1195,2586,2658,5244,185,5006,24,0,29,0,2492,2603,46,23,23,24,13,3,12,5,,NSI010000247_pIV-V_pdf004-005
+1896,492,1019,1025,2044,73,1910,33,0,28,0,958,988,11,12,23,10,17,14,10,1,,NSI010000247_pIV-V_pdf004-005
+1897,658,1438,1470,2908,118,2759,8,9,11,3,1388,1413,22,23,18,27,1,2,9,5,,NSI010000247_pIV-V_pdf004-005
+1898,2031,3790,3165,6955,843,5991,50,0,67,4,3572,3068,90,36,65,29,35,23,28,9,,NSI010000247_pIV-V_pdf004-005
+1899,1949,4031,3541,7572,544,6903,111,5,103,6,3818,3536,77,38,38,29,45,28,53,10,"Original 1905 print quirk on p.IV: 1899 female total printed as 3,541 (total 7,572), whereas religion and destination components sum to 3,641 (total 7,672; p.VIII age table prints 3,641); preserved diplomatically as printed on p.IV.",NSI010000247_pIV-V_pdf004-005
+1900,1813,3936,3854,7790,441,7202,43,11,88,5,3704,3713,111,78,47,28,35,17,39,18,,NSI010000247_pIV-V_pdf004-005
+1901,2029,4655,4840,9495,201,9234,18,6,29,7,4564,4775,34,28,28,15,12,18,17,4,,NSI010000247_pIV-V_pdf004-005
+1902,1997,4817,5048,9865,147,9631,27,21,38,1,4729,4985,34,24,26,11,6,11,22,17,,NSI010000247_pIV-V_pdf004-005

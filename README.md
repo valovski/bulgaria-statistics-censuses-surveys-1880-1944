@@ -1,0 +1,103 @@
+# Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)
+
+> **Documentation Status Note:** Core architecture, verification rules, and data curation were directed by the curator (Vladimir Valovski, Sofia University "St. Kliment Ohridski"), with AI-assisted visual transcription and initial documentation drafting (Google Gemini multimodal vision, December 2026). Per-table prose in `datasets/CODEBOOK.md` and `datasets/METHODOLOGY_EN.md` is undergoing final manual historical audit ahead of formal Zenodo release and data paper submission.
+
+A curated, deterministically verified historical statistics archive extracted visually (**0% raw OCR for numeric cells**) from **48 original thematic monographs, micro-censuses, and social surveys** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
+
+Designed as **DOI #2** of the three-part *Bulgarian Historical Statistics Archive (`1880–1991`)*, complementing the Statistical Yearbooks archive (**DOI #1**, `valovski/bulgaria-statistics-1880-1942`, Concept DOI `10.5281/zenodo.24783494`) with rich multi-dimensional micro-censuses, household budget surveys, cooperative demographics, electoral geographies, and pre-Unification Eastern Rumelia & Ottoman Macedonia/Thrace records that were never tabulated in the annual Yearbooks.
+
+---
+
+## Archive at a Glance
+
+| Metric | Value |
+| :--- | :--- |
+| **Time Span** | `1880–1944` (Principality of Bulgaria, Eastern Rumelia, Ottoman Macedonia & Thrace, Kingdom of Bulgaria) |
+| **Canonical CSV Tables** | **27** UTF-8 (no BOM, LF) CSVs across **3 Unit-of-Analysis layers** |
+| **Total Structured Data** | **5,829** data rows · **91,257** cells |
+| **Primary Source Monographs** | **48** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
+| **Deterministic Verification** | **`3,207` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
+| **Confirmed Source Quirks** | **15** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
+| **Distribution Formats** | Canonical CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v1.0.0`) |
+| **License** | **CC BY 4.0** (curated datasets, schemas, scripts & docs; original NSI volumes remain public domain under Bulgarian Copyright Act Art. 4) |
+
+---
+
+## Repository Architecture (3 Unit-of-Analysis Layers)
+
+Rather than forcing incompatible statistical universes (e.g., 1934 household-size matrices, 1925 77-item budgets, and 1880 Eastern Rumelia okolii) into a sparse synthetic panel, tables are strictly separated by **Unit of Analysis**:
+
+### Layer 01 — National Time Series (`datasets/01_national_time_series/tables/`, 7 CSVs)
+1. `demography_01_orthodox_divorces_1886_1900.csv` — Orthodox Christian divorces by urban/rural, prior marital status & children (`1886–1900`, `N = 4,719`)
+2. `demography_02_emigration_religion_dest_1893_1902.csv` — Emigration by sex, 6 religions & 5 destination regions (`1893–1902`)
+3. `economy_01_trade_partners_1886_1905.csv` — Bilateral foreign trade (imports & exports across 19 partner countries in Gold Leva, `1886–1905`)
+4. `economy_02_industry_output_1939_1944.csv` — Wartime mining & manufacturing establishments, employment, workdays, wages, horsepower, output & sales (`1939–1944`)
+5. `health_01_urban_causes_of_death_1927_1944.csv` — Urban causes of death harmonized across ICD-3, ICD-4, and ICD-5 (`1927–1944`, 16 NSI volumes)
+6. `military_01_conscription_cohorts_1897_1911.csv` — Annual age-20 conscription cohorts by ethnicity, literacy & military fitness (`1897–1911`)
+7. `politics_01_elections_national_parties_1908_1923.csv` — National parliamentary election votes, candidates & seats across 8 Assemblies (`XIV 1908`–`XXI Nov 1923`)
+
+### Layer 02 — Structural Cross-Tabs & Thematic Surveys (`datasets/02_structural_crosstabs_surveys/tables/`, 13 CSVs)
+1. `census_01_1934_religion_language_education.csv` — 1934 Census: 27 mother tongues × 7 religions (`N = 6,077,939`) + literacy by language, sex, urban/rural & 7 Oblasti (All ages & Age `10+`)
+2. `census_02_active_pop_class_1910_1934.csv` — Active & dependent population by economic sector and social class position (`1910, 1920, 1926, 1934`, `N = 6,077,939`)
+3. `census_03_households_religion_marital_1934.csv` — 1934 Households (`N = 1,284,993`) by urban/rural × 7 religions × 5 marital statuses × exact household sizes (`1..30, 31+`)
+4. `economy_01_industry_encouraged_1904.csv` — First Census of State-Encouraged Industry (`1904`: 166 firms, capital, staff, 431 motors/HP, output)
+5. `economy_02_establishments_census_1926.csv` — Full Census of Industrial & Commercial Establishments (`1926`: `197,784` firms, `368,022` employed across 23 branches & 7 employment statuses)
+6. `economy_03_land_ownership_1897_1908.csv` — Agricultural land ownership by 18 holding size classes, 12 ownership categories & 8 land-use types (`1897` & `1908`)
+7. `economy_04_farm_tenure_machinery_1926_1934.csv` — Farm size × urban/rural × tenure, land acquisition & 19 agricultural machinery types (`1926`: `750,613` farms; `1934`: `884,869` farms)
+8. `economy_05_cooperatives_1890_1942.csv` — 52-year cohort demography & survival of Bulgarian cooperative societies (`7,353` founded `1890–1942`; `4,097` active in `1942`) across 6 sectors × urban/rural
+9. `households_01_budgets_3_classes_1925.csv` — March 1925 Household Budget Survey (`1,617` rows: Civil Servants, Artisans, Workers × 7 expenditure brackets × 77 items — Engel's Law)
+10. `housing_01_urban_materials_utilities_1934.csv` — 1934 Buildings & Housing Census (`2,043,122` national / `345,483` urban buildings by stories, era, wall material, water/sewer/electricity, rooms & residents)
+11. `justice_01_convicted_comparative_1910_1929.csv` — Comparative Criminal Statistics (`1910, 1911, 1920–1929`: offenses, education, religion, nationality & sentences incl. 1925 death sentences)
+12. `labor_01_industrial_workers_wages_1904_1909.csv` — 1909 Industrial Workers Survey (`12,918` workers: daily wage bills, M/F pay gap, literacy, working hours, child labor `≤15`, strikes)
+13. `military_02_conscript_height_exemptions_1911.csv` — 1911 Conscript anthropometric height distribution (`cm`) & medical exemption causes
+
+### Layer 03 — Subnational Regions & Crosswalk (`datasets/03_subnational_regions/tables/`, 7 CSVs)
+1. `region_crosswalk_1880_1934.csv` — Administrative boundary crosswalk harmonizing Eastern Rumelia (`1880–1885`), 22 early Okruzi, 12 Okruzi (`1901–1912`), 16 Interwar Okruzi (`1920–1934`), and 7 Oblasti (`1934`)
+2. `demography_01_eastern_rumelia_okruzi_1880_1885.csv` — Eastern Rumelia Censuses by Okoliya (`1880`: 29 okolii, `N = 815,951` incl. Bulgarian/Greek refugees; `1885`: 28 okolii, `N = 975,030` across 11 nationalities)
+3. `census_01_okruzi_1888_1900_comparative.csv` — Boundary-harmonized 12-Okruzi panel (`1887, 1892, 1900`; `96,345.5 km²`): urban/rural population, density, 6 religions & literacy by sex
+4. `education_01_ottoman_macedonia_thrace_1893_1896.csv` — Bulgarian Exarchate Primary & Secondary Schools across 5 Ottoman Vilayets (`1893/94–1895/96`: Salonica, Bitola, Skopje, Adrianople, Constantinople)
+5. `households_01_budgets_16_okruzi_1925.csv` — March 1925 Household Budgets across 15 geographic Okruzi + Kingdom Total × 77 expenditure items, per-CU totals & Engel food shares
+6. `economy_01_farms_machinery_16_okruzi_1926.csv` — 1926 Farm tenure, land acquisition (Urban/Rural/Total) & all 19 agricultural machinery types across all 16 Okruzi (verified to Layer 02 Kingdom totals)
+7. `politics_01_elections_okrug_votes_1914_1923.csv` — Okrug-level Proportional Representation votes, vote shares & seats by party across 5 Assemblies (`XVII 1914`, `XVIII 1919`, `XIX 1920`, `XX Apr 1923`, `XXI Nov 1923`; `547` rows verified to Layer 01 national totals)
+
+---
+
+## Derived OWID / Gapminder Exports (`exports/owid_gapminder/`)
+
+To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-play normalized indicators for visualization and cross-regional comparison, [`exports/owid_gapminder/build_indicators.py`](exports/owid_gapminder/build_indicators.py) deterministically computes:
+- `indicators_national_owid.csv` — `44` years × `28` inflation- and denominator-safe indicators (`Bulgaria`, `BGR`)
+- `indicators_subnational_gapminder.csv` — `112` `(region, year)` subnational bubble-chart rows (`1887–1926`)
+- `indicators_cooperatives_survival_1890_1942.csv` — `132` 52-year cooperative survival rows by sector & foundation cohort
+- `indicators_metadata.csv` — exact formulas, denominators, units & boundary/regime caveats
+
+---
+
+## Quick Start
+
+```bash
+# Verify all 27 canonical CSVs (3,207 deterministic checks, 0 errors)
+python datasets/verify_all.py
+
+# Regenerate OWID / Gapminder derived indicators
+python exports/owid_gapminder/build_indicators.py
+```
+
+**Python:**
+```python
+from load_datasets import load_table, load_owid_national, load_gapminder_subnational
+farms_1926 = load_table("economy_01_farms_machinery_16_okruzi_1926")
+owid = load_owid_national()
+```
+
+**R:**
+```r
+source("load_datasets.R")
+farms_1926 <- load_table("economy_01_farms_machinery_16_okruzi_1926")
+gap <- load_gapminder_subnational()
+```
+
+---
+
+## Citation
+
+> Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 1.0.0) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.

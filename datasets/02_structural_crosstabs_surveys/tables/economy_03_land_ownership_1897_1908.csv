@@ -1,0 +1,77 @@
+panel,year,category_bg,category_en,holdings_total,holdings_local,holdings_non_local,parcels,area_decares,source_nsi_id,source_pages
+A_private_holdings_by_size,1897,5 и по-малко декари,Up to 5 decares,166765,65870,100895,248129,416514.5,NSI010000441,p. 4
+A_private_holdings_by_size,1908,5 и по-малко декари,Up to 5 decares,180304,73609,106695,265626,462317.4,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 5 до 10 декари,5 to 10 decares,90508,37256,53252,247229,672997.5,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 5 до 10 декари,5 to 10 decares,113446,47337,66109,285682,837482.1,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 10 до 20 декари,10 to 20 decares,106373,59735,46638,547747,1567017.5,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 10 до 20 декари,10 to 20 decares,131148,72471,58677,605779,1915877.8,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 20 до 30 декари,20 to 30 decares,75100,54841,20259,653469,1873035.0,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 20 до 30 декари,20 to 30 decares,86500,62178,24322,712327,2149450.4,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 30 до 40 декари,30 to 40 decares,60061,49637,10424,693286,2097420.9,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 30 до 40 декари,30 to 40 decares,68346,56026,12320,786705,2385067.2,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 40 до 50 декари,40 to 50 decares,50222,44093,6129,684696,2257456.5,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 40 до 50 декари,40 to 50 decares,57772,50763,7009,821613,2595848.8,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 50 до 75 декари,50 to 75 decares,92515,85177,7338,1491535,5700041.4,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 50 до 75 декари,50 to 75 decares,106598,98142,8456,1845748,6573162.1,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 75 до 100 декари,75 to 100 decares,56486,53418,3068,1050814,4883237.0,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 75 до 100 декари,75 to 100 decares,67512,64129,3383,1394259,5845011.5,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 100 до 150 декари,100 to 150 decares,55503,53018,2485,1174368,6720529.4,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 100 до 150 декари,100 to 150 decares,67610,65021,2589,1595903,8186693.6,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 150 до 200 декари,150 to 200 decares,22095,21108,987,524970,3791726.6,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 150 до 200 декари,150 to 200 decares,26718,25658,1060,710933,4583088.5,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 200 до 300 декари,200 to 300 decares,14911,14112,799,394377,3586640.7,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 200 до 300 декари,200 to 300 decares,17304,16467,837,507007,4123931.6,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 300 до 400 декари,300 to 400 decares,4338,4017,321,124593,1484694.0,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 300 до 400 декари,300 to 400 decares,5017,4611,406,163618,1715590.1,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 400 до 500 декари,400 to 500 decares,1770,1593,177,54391,787859.9,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 400 до 500 декари,400 to 500 decares,1933,1728,205,65223,862008.4,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 500 до 1000 декари,"500 to 1,000 decares",1993,1591,402,61798,1338862.2,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 500 до 1000 декари,"500 to 1,000 decares",2223,1769,454,77891,1478922.6,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 1000 до 2000 декари,"1,000 to 2,000 decares",606,428,178,19001,826002.6,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 1000 до 2000 декари,"1,000 to 2,000 decares",592,421,171,22507,797444.3,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 2000 до 3000 декари,"2,000 to 3,000 decares",155,96,59,5900,377793.1,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 2000 до 3000 декари,"2,000 to 3,000 decares",154,99,55,7031,375434.8,NSI010000441,p. 4
+A_private_holdings_by_size,1897,От 3000 до 5000 декари,"3,000 to 5,000 decares",100,56,44,3575,427304.2,NSI010000441,p. 4
+A_private_holdings_by_size,1908,От 3000 до 5000 декари,"3,000 to 5,000 decares",99,46,53,4502,372919.0,NSI010000441,p. 4
+A_private_holdings_by_size,1897,Повече от 5000 декари,"Over 5,000 decares",87,38,49,2413,966444.2,NSI010000441,p. 4
+A_private_holdings_by_size,1908,Повече от 5000 декари,"Over 5,000 decares",91,36,55,4165,997618.8,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Държавни,State-owned,,,,,10159032.3,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Държавни,State-owned,,,,,7605297.8,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Окръжни,Okrug-owned (departmental),,,,,4414.2,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Окръжни,Okrug-owned (departmental),,,,,12754.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Общински,Municipal / communal,,,,,22911565.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Общински,Municipal / communal,,,,,24174883.1,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Училищни,School funds,,,,,677960.9,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Училищни,School funds,,,,,692100.4,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Църковни,Church-owned,,,,,131218.8,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Църковни,Church-owned,,,,,144136.5,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Монастирски,Monastery-owned,,,,,441945.6,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Монастирски,Monastery-owned,,,,,563278.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Джамийски и вакъфски,Mosque and Vakf (waqf),,,,,32543.3,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Джамийски и вакъфски,Mosque and Vakf (waqf),,,,,41374.3,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,На Б. Н. Банка,Bulgarian National Bank (BNB),,,,,230.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,На Б. Н. Банка,Bulgarian National Bank (BNB),,,,,24333.4,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,На Б. З. Банка,Bulgarian Agricultural Bank (BZB),,,,,1879.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,На Б. З. Банка,Bulgarian Agricultural Bank (BZB),,,,,265522.1,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Дружествени,Corporate / society-owned,,,,,1123.2,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Дружествени,Corporate / society-owned,,,,,42961.2,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,На частни лица,Private individuals,,,,,39775577.2,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,На частни лица,Private individuals,,,,,46257869.0,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1897,Неексплоатируема земя,Unexploited / non-agricultural land,,,,,22208010.5,NSI010000441,p. 4
+B_kingdom_surface_by_ownership,1908,Неексплоатируема земя,Unexploited / non-agricultural land,,,,,16520990.2,NSI010000441,p. 4
+C_exploited_land_by_use,1897,Ниви (вкл. зеленчукови градини),Arable fields (incl. vegetable gardens),,,,5478807,29753862.1,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Ниви (вкл. зеленчукови градини),Arable fields (incl. vegetable gardens),,,,6916104,36280167.9,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Ливади,Meadows,,,,901600,3524043.6,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Ливади,Meadows,,,,1178125,3994124.6,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Овощни и черничови градини,Orchards and mulberry gardens,,,,38832,50201.7,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Овощни и черничови градини,Orchards and mulberry gardens,,,,71010,92306.9,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Розови градини (гюлища),Rose gardens,,,,35207,48442.5,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Розови градини (гюлища),Rose gardens,,,,44577,78627.8,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Лозя,Vineyards,,,,760585,1148156.6,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Лозя,Vineyards,,,,630252,949875.1,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Пасища и мери,Pastures and commons,,,,62850,9701998.7,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Пасища и мери,Pastures and commons,,,,103522,9130818.3,NSI010000441,p. 3
+C_exploited_land_by_use,1897,Гори,Forests,,,,683593,28678707.9,NSI010000441,p. 3
+C_exploited_land_by_use,1908,Гори,Forests,,,,914760,28344932.1,NSI010000441,p. 3
+C_exploited_land_by_use,1897,"Други (сазлъци, острови, блата, солници и др.)","Other (marshes, islands, saltworks, etc.)",,,,60332,1232076.4,NSI010000441,p. 3
+C_exploited_land_by_use,1908,"Други (сазлъци, острови, блата, солници и др.)","Other (marshes, islands, saltworks, etc.)",,,,102182,953657.1,NSI010000441,p. 3

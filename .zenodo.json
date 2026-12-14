@@ -1,0 +1,34 @@
+{
+  "title": "Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)",
+  "upload_type": "dataset",
+  "description": "Curated, deterministically verified historical statistics archive extracted visually (0% raw OCR for numbers) from 48 original monographs, micro-censuses, and thematic surveys published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (1880–1944; NSI Digital Library). Comprises 27 canonical UTF-8 CSV tables (5,829 data rows, 91,257 cells) across three Unit-of-Analysis layers — (1) National Time Series (Orthodox divorces 1886–1900, emigration 1893–1902, trade partners 1886–1905, conscription cohorts 1897–1911, national parliamentary elections 1908–1923, urban causes of death 1927–1944, wartime industrial output 1939–1944), (2) Structural Cross-Tabs & Surveys (1934 language × religion × literacy N=6.08M, 1910–1934 active population & social class, 1934 households × religion × marital status × size, 1904 encouraged industry, 1904–1909 industrial workers/wages/child labor/strikes, 1911 conscript height & medical exemptions, 1925 household budgets across 3 social classes × 77 items, 1926 establishments census, 1897/1908 land ownership, 1926/1934 farm tenure & machinery, 1890–1942 cooperatives cohort demography, 1934 urban housing/utilities, 1910–1929 convicted criminals), and (3) Subnational Regions (Eastern Rumelia 1880/1885 by okoliya, harmonized 12-Okruzi census 1887–1900, Ottoman Macedonia & Thrace schools 1893–1896, 1914–1923 Okrug parliamentary elections, 1925 16-Okruzi household budgets, 1926 16-Okruzi farms & 19 machinery types, plus 1880–1934 administrative crosswalk) — verified by 3,207 deterministic checks in verify_all.py (0 errors; 15 confirmed original source quirks preserved diplomatically). Provided in CSV, 3 multi-sheet Excel workbooks, 27 DDI-labeled SPSS .sav files, OWID/Gapminder derived indicators, and Frictionless Data Package 1.0.",
+  "creators": [
+    {
+      "name": "Valovski, Vladimir",
+      "affiliation": "Sofia University \"St. Kliment Ohridski\"",
+      "orcid": "0009-0000-6215-0707"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "Bulgaria",
+    "Kingdom of Bulgaria",
+    "Eastern Rumelia",
+    "Ottoman Macedonia",
+    "1880-1944",
+    "Historical Statistics",
+    "Historical Sociology",
+    "Economic History",
+    "Historical Demography",
+    "Micro-Censuses",
+    "Household Budgets",
+    "Elections",
+    "Agricultural Mechanization",
+    "Cooperatives",
+    "Open Research Data"
+  ],
+  "notes": "CC BY 4.0 applies exclusively to the curated datasets, schemas, code, and documentation. Original scanned source volumes remain official public-domain publications of the National Statistical Institute of Bulgaria (https://statlib.nsi.bg/bg; Bulgarian Copyright Act Art. 4). Companion archive to valovski/bulgaria-statistics-1880-1942 (DOI 10.5281/zenodo.24783494)."
+}

@@ -1,0 +1,4210 @@
+{
+  "profile": "tabular-data-package",
+  "name": "bulgaria-statistics-monographs-1880-1944",
+  "title": "Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880-1944)",
+  "description": "Curated, deterministically verified historical micro-census and thematic monograph archive (27 canonical CSV tables, 5,829 rows, 91,257 cells across 3 unit-of-analysis layers) extracted visually (0% raw OCR for numbers) from original NSI Digital Library monographs (1880-1944).",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Vladimir Valovski",
+      "role": "author",
+      "organization": "Sofia University 'St. Kliment Ohridski'",
+      "path": "https://orcid.org/0009-0000-6215-0707"
+    }
+  ],
+  "keywords": [
+    "Bulgaria",
+    "Kingdom of Bulgaria",
+    "Eastern Rumelia",
+    "Ottoman Macedonia",
+    "1880-1944",
+    "Historical Statistics",
+    "Micro-Censuses",
+    "Household Budgets",
+    "Agrarian History",
+    "Elections",
+    "Cooperatives",
+    "FAIR Data"
+  ],
+  "resources": [
+    {
+      "name": "01_national_time_series_demography_01_orthodox_divorces_1886_1900",
+      "path": "datasets/01_national_time_series/tables/demography_01_orthodox_divorces_1886_1900.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "divorces_urban",
+            "type": "integer",
+            "title": "Divorces urban"
+          },
+          {
+            "name": "divorces_rural",
+            "type": "integer",
+            "title": "Divorces rural"
+          },
+          {
+            "name": "divorces_total",
+            "type": "integer",
+            "title": "Divorces total"
+          },
+          {
+            "name": "prior_bachelor_maiden",
+            "type": "integer",
+            "title": "Prior bachelor maiden"
+          },
+          {
+            "name": "prior_bachelor_widow",
+            "type": "integer",
+            "title": "Prior bachelor widow"
+          },
+          {
+            "name": "prior_widower_maiden",
+            "type": "integer",
+            "title": "Prior widower maiden"
+          },
+          {
+            "name": "prior_widower_widow",
+            "type": "integer",
+            "title": "Prior widower widow"
+          },
+          {
+            "name": "children_0",
+            "type": "integer",
+            "title": "Children 0"
+          },
+          {
+            "name": "children_1",
+            "type": "integer",
+            "title": "Children 1"
+          },
+          {
+            "name": "children_2",
+            "type": "integer",
+            "title": "Children 2"
+          },
+          {
+            "name": "children_3",
+            "type": "integer",
+            "title": "Children 3"
+          },
+          {
+            "name": "children_4",
+            "type": "integer",
+            "title": "Children 4"
+          },
+          {
+            "name": "children_5",
+            "type": "integer",
+            "title": "Children 5"
+          },
+          {
+            "name": "children_over5",
+            "type": "integer",
+            "title": "Children over5"
+          },
+          {
+            "name": "children_unknown",
+            "type": "integer",
+            "title": "Children unknown"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "title": "Source ref"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 15
+    },
+    {
+      "name": "01_national_time_series_demography_02_emigration_religion_dest_1893_1902",
+      "path": "datasets/01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "families_n",
+            "type": "integer",
+            "title": "Families n"
+          },
+          {
+            "name": "emigrants_male",
+            "type": "integer",
+            "title": "Emigrants male"
+          },
+          {
+            "name": "emigrants_female",
+            "type": "integer",
+            "title": "Emigrants female"
+          },
+          {
+            "name": "emigrants_total",
+            "type": "integer",
+            "title": "Emigrants total"
+          },
+          {
+            "name": "rel_orthodox",
+            "type": "integer",
+            "title": "Rel orthodox"
+          },
+          {
+            "name": "rel_muslim",
+            "type": "integer",
+            "title": "Rel muslim"
+          },
+          {
+            "name": "rel_jewish",
+            "type": "integer",
+            "title": "Rel jewish"
+          },
+          {
+            "name": "rel_armenian_gregorian",
+            "type": "integer",
+            "title": "Rel armenian gregorian"
+          },
+          {
+            "name": "rel_catholic",
+            "type": "integer",
+            "title": "Rel catholic"
+          },
+          {
+            "name": "rel_protestant",
+            "type": "integer",
+            "title": "Rel protestant"
+          },
+          {
+            "name": "dest_turkey_male",
+            "type": "integer",
+            "title": "Dest turkey male"
+          },
+          {
+            "name": "dest_turkey_female",
+            "type": "integer",
+            "title": "Dest turkey female"
+          },
+          {
+            "name": "dest_serbia_male",
+            "type": "integer",
+            "title": "Dest serbia male"
+          },
+          {
+            "name": "dest_serbia_female",
+            "type": "integer",
+            "title": "Dest serbia female"
+          },
+          {
+            "name": "dest_romania_male",
+            "type": "integer",
+            "title": "Dest romania male"
+          },
+          {
+            "name": "dest_romania_female",
+            "type": "integer",
+            "title": "Dest romania female"
+          },
+          {
+            "name": "dest_austria_hungary_male",
+            "type": "integer",
+            "title": "Dest austria hungary male"
+          },
+          {
+            "name": "dest_austria_hungary_female",
+            "type": "integer",
+            "title": "Dest austria hungary female"
+          },
+          {
+            "name": "dest_other_male",
+            "type": "integer",
+            "title": "Dest other male"
+          },
+          {
+            "name": "dest_other_female",
+            "type": "integer",
+            "title": "Dest other female"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "title": "Source ref"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 10
+    },
+    {
+      "name": "01_national_time_series_economy_01_trade_partners_1886_1905",
+      "path": "datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "imports_total_leva",
+            "type": "integer",
+            "title": "Imports total leva"
+          },
+          {
+            "name": "exports_total_leva",
+            "type": "integer",
+            "title": "Exports total leva"
+          },
+          {
+            "name": "trade_balance_leva",
+            "type": "integer",
+            "title": "Trade balance leva"
+          },
+          {
+            "name": "imports_austria_hungary_leva",
+            "type": "integer",
+            "title": "Imports austria hungary leva"
+          },
+          {
+            "name": "imports_uk_leva",
+            "type": "integer",
+            "title": "Imports uk leva"
+          },
+          {
+            "name": "imports_germany_leva",
+            "type": "integer",
+            "title": "Imports germany leva"
+          },
+          {
+            "name": "imports_turkey_leva",
+            "type": "integer",
+            "title": "Imports turkey leva"
+          },
+          {
+            "name": "imports_france_leva",
+            "type": "integer",
+            "title": "Imports france leva"
+          },
+          {
+            "name": "imports_italy_leva",
+            "type": "integer",
+            "title": "Imports italy leva"
+          },
+          {
+            "name": "imports_russia_leva",
+            "type": "integer",
+            "title": "Imports russia leva"
+          },
+          {
+            "name": "imports_romania_leva",
+            "type": "integer",
+            "title": "Imports romania leva"
+          },
+          {
+            "name": "imports_belgium_leva",
+            "type": "integer",
+            "title": "Imports belgium leva"
+          },
+          {
+            "name": "imports_serbia_leva",
+            "type": "integer",
+            "title": "Imports serbia leva"
+          },
+          {
+            "name": "imports_switzerland_leva",
+            "type": "integer",
+            "title": "Imports switzerland leva"
+          },
+          {
+            "name": "imports_greece_leva",
+            "type": "integer",
+            "title": "Imports greece leva"
+          },
+          {
+            "name": "imports_usa_leva",
+            "type": "integer",
+            "title": "Imports usa leva"
+          },
+          {
+            "name": "imports_netherlands_leva",
+            "type": "integer",
+            "title": "Imports netherlands leva"
+          },
+          {
+            "name": "imports_sweden_norway_leva",
+            "type": "integer",
+            "title": "Imports sweden norway leva"
+          },
+          {
+            "name": "imports_spain_leva",
+            "type": "integer",
+            "title": "Imports spain leva"
+          },
+          {
+            "name": "imports_egypt_leva",
+            "type": "integer",
+            "title": "Imports egypt leva"
+          },
+          {
+            "name": "imports_crete_leva",
+            "type": "integer",
+            "title": "Imports crete leva"
+          },
+          {
+            "name": "imports_other_countries_leva",
+            "type": "integer",
+            "title": "Imports other countries leva"
+          },
+          {
+            "name": "exports_austria_hungary_leva",
+            "type": "integer",
+            "title": "Exports austria hungary leva"
+          },
+          {
+            "name": "exports_uk_leva",
+            "type": "integer",
+            "title": "Exports uk leva"
+          },
+          {
+            "name": "exports_germany_leva",
+            "type": "integer",
+            "title": "Exports germany leva"
+          },
+          {
+            "name": "exports_turkey_leva",
+            "type": "integer",
+            "title": "Exports turkey leva"
+          },
+          {
+            "name": "exports_france_leva",
+            "type": "integer",
+            "title": "Exports france leva"
+          },
+          {
+            "name": "exports_italy_leva",
+            "type": "integer",
+            "title": "Exports italy leva"
+          },
+          {
+            "name": "exports_russia_leva",
+            "type": "integer",
+            "title": "Exports russia leva"
+          },
+          {
+            "name": "exports_romania_leva",
+            "type": "integer",
+            "title": "Exports romania leva"
+          },
+          {
+            "name": "exports_belgium_leva",
+            "type": "integer",
+            "title": "Exports belgium leva"
+          },
+          {
+            "name": "exports_serbia_leva",
+            "type": "integer",
+            "title": "Exports serbia leva"
+          },
+          {
+            "name": "exports_switzerland_leva",
+            "type": "integer",
+            "title": "Exports switzerland leva"
+          },
+          {
+            "name": "exports_greece_leva",
+            "type": "integer",
+            "title": "Exports greece leva"
+          },
+          {
+            "name": "exports_usa_leva",
+            "type": "integer",
+            "title": "Exports usa leva"
+          },
+          {
+            "name": "exports_netherlands_leva",
+            "type": "integer",
+            "title": "Exports netherlands leva"
+          },
+          {
+            "name": "exports_sweden_norway_leva",
+            "type": "integer",
+            "title": "Exports sweden norway leva"
+          },
+          {
+            "name": "exports_spain_leva",
+            "type": "integer",
+            "title": "Exports spain leva"
+          },
+          {
+            "name": "exports_egypt_leva",
+            "type": "integer",
+            "title": "Exports egypt leva"
+          },
+          {
+            "name": "exports_crete_leva",
+            "type": "integer",
+            "title": "Exports crete leva"
+          },
+          {
+            "name": "exports_other_countries_leva",
+            "type": "integer",
+            "title": "Exports other countries leva"
+          },
+          {
+            "name": "exports_indeterminate_leva",
+            "type": "integer",
+            "title": "Exports indeterminate leva"
+          },
+          {
+            "name": "source_volume",
+            "type": "string",
+            "title": "Source volume"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 20
+    },
+    {
+      "name": "01_national_time_series_economy_02_industry_output_1939_1944",
+      "path": "datasets/01_national_time_series/tables/economy_02_industry_output_1939_1944.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "mining_estab_total",
+            "type": "integer",
+            "title": "Mining estab total"
+          },
+          {
+            "name": "mining_estab_reporting",
+            "type": "integer",
+            "title": "Mining estab reporting"
+          },
+          {
+            "name": "mining_employed_total",
+            "type": "integer",
+            "title": "Mining employed total"
+          },
+          {
+            "name": "mining_employed_paid",
+            "type": "integer",
+            "title": "Mining employed paid"
+          },
+          {
+            "name": "mining_workers_n",
+            "type": "integer",
+            "title": "Mining workers n"
+          },
+          {
+            "name": "mining_workdays",
+            "type": "integer",
+            "title": "Mining workdays"
+          },
+          {
+            "name": "mining_payroll_total_1000_lv",
+            "type": "integer",
+            "title": "Mining payroll total 1000 lv"
+          },
+          {
+            "name": "mining_payroll_workers_1000_lv",
+            "type": "integer",
+            "title": "Mining payroll workers 1000 lv"
+          },
+          {
+            "name": "mining_hp_primary",
+            "type": "integer",
+            "title": "Mining hp primary"
+          },
+          {
+            "name": "mining_hp_electric",
+            "type": "integer",
+            "title": "Mining hp electric"
+          },
+          {
+            "name": "mining_materials_1000_lv",
+            "type": "integer",
+            "title": "Mining materials 1000 lv"
+          },
+          {
+            "name": "mining_fuel_1000_lv",
+            "type": "integer",
+            "title": "Mining fuel 1000 lv"
+          },
+          {
+            "name": "mining_elec_bought_1000_lv",
+            "type": "integer",
+            "title": "Mining elec bought 1000 lv"
+          },
+          {
+            "name": "mining_output_1000_lv",
+            "type": "integer",
+            "title": "Mining output 1000 lv"
+          },
+          {
+            "name": "mining_sales_1000_lv",
+            "type": "integer",
+            "title": "Mining sales 1000 lv"
+          },
+          {
+            "name": "manuf_estab_total",
+            "type": "integer",
+            "title": "Manuf estab total"
+          },
+          {
+            "name": "manuf_estab_reporting",
+            "type": "integer",
+            "title": "Manuf estab reporting"
+          },
+          {
+            "name": "manuf_employed_total",
+            "type": "integer",
+            "title": "Manuf employed total"
+          },
+          {
+            "name": "manuf_employed_paid",
+            "type": "integer",
+            "title": "Manuf employed paid"
+          },
+          {
+            "name": "manuf_workers_n",
+            "type": "integer",
+            "title": "Manuf workers n"
+          },
+          {
+            "name": "manuf_workdays",
+            "type": "integer",
+            "title": "Manuf workdays"
+          },
+          {
+            "name": "manuf_payroll_total_1000_lv",
+            "type": "integer",
+            "title": "Manuf payroll total 1000 lv"
+          },
+          {
+            "name": "manuf_payroll_workers_1000_lv",
+            "type": "integer",
+            "title": "Manuf payroll workers 1000 lv"
+          },
+          {
+            "name": "manuf_hp_primary",
+            "type": "integer",
+            "title": "Manuf hp primary"
+          },
+          {
+            "name": "manuf_hp_electric",
+            "type": "integer",
+            "title": "Manuf hp electric"
+          },
+          {
+            "name": "manuf_materials_1000_lv",
+            "type": "integer",
+            "title": "Manuf materials 1000 lv"
+          },
+          {
+            "name": "manuf_fuel_1000_lv",
+            "type": "integer",
+            "title": "Manuf fuel 1000 lv"
+          },
+          {
+            "name": "manuf_elec_bought_1000_lv",
+            "type": "integer",
+            "title": "Manuf elec bought 1000 lv"
+          },
+          {
+            "name": "manuf_output_1000_lv",
+            "type": "integer",
+            "title": "Manuf output 1000 lv"
+          },
+          {
+            "name": "manuf_sales_1000_lv",
+            "type": "integer",
+            "title": "Manuf sales 1000 lv"
+          },
+          {
+            "name": "total_estab_calc",
+            "type": "integer",
+            "title": "Total estab calc"
+          },
+          {
+            "name": "total_estab_reporting_calc",
+            "type": "integer",
+            "title": "Total estab reporting calc"
+          },
+          {
+            "name": "total_employed_calc",
+            "type": "integer",
+            "title": "Total employed calc"
+          },
+          {
+            "name": "total_employed_paid_calc",
+            "type": "integer",
+            "title": "Total employed paid calc"
+          },
+          {
+            "name": "total_workers_calc",
+            "type": "integer",
+            "title": "Total workers calc"
+          },
+          {
+            "name": "total_workdays_calc",
+            "type": "integer",
+            "title": "Total workdays calc"
+          },
+          {
+            "name": "total_payroll_1000_lv_calc",
+            "type": "integer",
+            "title": "Total payroll 1000 lv calc"
+          },
+          {
+            "name": "total_payroll_workers_1000_lv_calc",
+            "type": "integer",
+            "title": "Total payroll workers 1000 lv calc"
+          },
+          {
+            "name": "total_hp_primary_calc",
+            "type": "integer",
+            "title": "Total hp primary calc"
+          },
+          {
+            "name": "total_hp_electric_calc",
+            "type": "integer",
+            "title": "Total hp electric calc"
+          },
+          {
+            "name": "total_materials_1000_lv_calc",
+            "type": "integer",
+            "title": "Total materials 1000 lv calc"
+          },
+          {
+            "name": "total_fuel_1000_lv_calc",
+            "type": "integer",
+            "title": "Total fuel 1000 lv calc"
+          },
+          {
+            "name": "total_elec_bought_1000_lv_calc",
+            "type": "integer",
+            "title": "Total elec bought 1000 lv calc"
+          },
+          {
+            "name": "total_output_1000_lv_calc",
+            "type": "integer",
+            "title": "Total output 1000 lv calc"
+          },
+          {
+            "name": "total_sales_1000_lv_calc",
+            "type": "integer",
+            "title": "Total sales 1000 lv calc"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "title": "Source ref"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 6
+    },
+    {
+      "name": "01_national_time_series_health_01_urban_causes_of_death_1927_1944",
+      "path": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "icd_revision",
+            "type": "string",
+            "title": "Icd revision"
+          },
+          {
+            "name": "cities_covered",
+            "type": "integer",
+            "title": "Cities covered"
+          },
+          {
+            "name": "deaths_total",
+            "type": "integer",
+            "title": "Deaths total"
+          },
+          {
+            "name": "deaths_male",
+            "type": "integer",
+            "title": "Deaths male"
+          },
+          {
+            "name": "deaths_female",
+            "type": "integer",
+            "title": "Deaths female"
+          },
+          {
+            "name": "deaths_typhoid_paratyphoid",
+            "type": "integer",
+            "title": "Deaths typhoid paratyphoid"
+          },
+          {
+            "name": "deaths_typhus_exanthematic",
+            "type": "integer",
+            "title": "Deaths typhus exanthematic"
+          },
+          {
+            "name": "deaths_malaria",
+            "type": "integer",
+            "title": "Deaths malaria"
+          },
+          {
+            "name": "deaths_measles",
+            "type": "integer",
+            "title": "Deaths measles"
+          },
+          {
+            "name": "deaths_scarlet_fever",
+            "type": "integer",
+            "title": "Deaths scarlet fever"
+          },
+          {
+            "name": "deaths_whooping_cough",
+            "type": "integer",
+            "title": "Deaths whooping cough"
+          },
+          {
+            "name": "deaths_diphtheria",
+            "type": "integer",
+            "title": "Deaths diphtheria"
+          },
+          {
+            "name": "deaths_influenza",
+            "type": "integer",
+            "title": "Deaths influenza"
+          },
+          {
+            "name": "deaths_other_infectious_parasitic",
+            "type": "integer",
+            "title": "Deaths other infectious parasitic"
+          },
+          {
+            "name": "deaths_tb_respiratory",
+            "type": "integer",
+            "title": "Deaths tb respiratory"
+          },
+          {
+            "name": "deaths_tb_other",
+            "type": "integer",
+            "title": "Deaths tb other"
+          },
+          {
+            "name": "deaths_cancer_malignant",
+            "type": "integer",
+            "title": "Deaths cancer malignant"
+          },
+          {
+            "name": "deaths_stroke_cerebral",
+            "type": "integer",
+            "title": "Deaths stroke cerebral"
+          },
+          {
+            "name": "deaths_heart_diseases",
+            "type": "integer",
+            "title": "Deaths heart diseases"
+          },
+          {
+            "name": "deaths_bronchitis",
+            "type": "integer",
+            "title": "Deaths bronchitis"
+          },
+          {
+            "name": "deaths_pneumonia",
+            "type": "integer",
+            "title": "Deaths pneumonia"
+          },
+          {
+            "name": "deaths_other_respiratory",
+            "type": "integer",
+            "title": "Deaths other respiratory"
+          },
+          {
+            "name": "deaths_diarrhea_enteritis",
+            "type": "integer",
+            "title": "Deaths diarrhea enteritis"
+          },
+          {
+            "name": "deaths_appendicitis",
+            "type": "integer",
+            "title": "Deaths appendicitis"
+          },
+          {
+            "name": "deaths_nephritis",
+            "type": "integer",
+            "title": "Deaths nephritis"
+          },
+          {
+            "name": "deaths_maternal_puerperal",
+            "type": "integer",
+            "title": "Deaths maternal puerperal"
+          },
+          {
+            "name": "deaths_congenital_prematurity",
+            "type": "integer",
+            "title": "Deaths congenital prematurity"
+          },
+          {
+            "name": "deaths_senility",
+            "type": "integer",
+            "title": "Deaths senility"
+          },
+          {
+            "name": "deaths_suicides",
+            "type": "integer",
+            "title": "Deaths suicides"
+          },
+          {
+            "name": "deaths_violent_homicide_accidental",
+            "type": "integer",
+            "title": "Deaths violent homicide accidental"
+          },
+          {
+            "name": "deaths_other_defined_diseases",
+            "type": "integer",
+            "title": "Deaths other defined diseases"
+          },
+          {
+            "name": "deaths_ill_defined_unspecified",
+            "type": "integer",
+            "title": "Deaths ill defined unspecified"
+          },
+          {
+            "name": "tb_respiratory_male",
+            "type": "integer",
+            "title": "Tb respiratory male"
+          },
+          {
+            "name": "tb_respiratory_female",
+            "type": "integer",
+            "title": "Tb respiratory female"
+          },
+          {
+            "name": "cancer_malignant_male",
+            "type": "integer",
+            "title": "Cancer malignant male"
+          },
+          {
+            "name": "cancer_malignant_female",
+            "type": "integer",
+            "title": "Cancer malignant female"
+          },
+          {
+            "name": "heart_diseases_male",
+            "type": "integer",
+            "title": "Heart diseases male"
+          },
+          {
+            "name": "heart_diseases_female",
+            "type": "integer",
+            "title": "Heart diseases female"
+          },
+          {
+            "name": "suicides_male",
+            "type": "integer",
+            "title": "Suicides male"
+          },
+          {
+            "name": "suicides_female",
+            "type": "integer",
+            "title": "Suicides female"
+          },
+          {
+            "name": "violent_homicide_accidental_male",
+            "type": "integer",
+            "title": "Violent homicide accidental male"
+          },
+          {
+            "name": "violent_homicide_accidental_female",
+            "type": "integer",
+            "title": "Violent homicide accidental female"
+          },
+          {
+            "name": "memo_syphilis",
+            "type": "integer",
+            "title": "Memo syphilis"
+          },
+          {
+            "name": "memo_homicides",
+            "type": "integer",
+            "title": "Memo homicides"
+          },
+          {
+            "name": "memo_auto_accidents",
+            "type": "integer",
+            "title": "Memo auto accidents"
+          },
+          {
+            "name": "source_volume",
+            "type": "string",
+            "title": "Source volume"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 18
+    },
+    {
+      "name": "01_national_time_series_military_01_conscription_cohorts_1897_1911",
+      "path": "datasets/01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "cohort_roman",
+            "type": "string",
+            "title": "Cohort roman"
+          },
+          {
+            "name": "conscripts_presented_total",
+            "type": "integer",
+            "title": "Conscripts presented total"
+          },
+          {
+            "name": "nat_bulgarians",
+            "type": "integer",
+            "title": "Nat bulgarians"
+          },
+          {
+            "name": "nat_turks",
+            "type": "integer",
+            "title": "Nat turks"
+          },
+          {
+            "name": "nat_greeks",
+            "type": "integer",
+            "title": "Nat greeks"
+          },
+          {
+            "name": "nat_jews",
+            "type": "integer",
+            "title": "Nat jews"
+          },
+          {
+            "name": "nat_armenians",
+            "type": "integer",
+            "title": "Nat armenians"
+          },
+          {
+            "name": "nat_roma",
+            "type": "integer",
+            "title": "Nat roma"
+          },
+          {
+            "name": "nat_other_unknown",
+            "type": "integer",
+            "title": "Nat other unknown"
+          },
+          {
+            "name": "bg_illiterate",
+            "type": "integer",
+            "title": "Bg illiterate"
+          },
+          {
+            "name": "bg_literate",
+            "type": "integer",
+            "title": "Bg literate"
+          },
+          {
+            "name": "turk_illiterate",
+            "type": "integer",
+            "title": "Turk illiterate"
+          },
+          {
+            "name": "turk_literate",
+            "type": "integer",
+            "title": "Turk literate"
+          },
+          {
+            "name": "greek_illiterate",
+            "type": "integer",
+            "title": "Greek illiterate"
+          },
+          {
+            "name": "greek_literate",
+            "type": "integer",
+            "title": "Greek literate"
+          },
+          {
+            "name": "jew_illiterate",
+            "type": "integer",
+            "title": "Jew illiterate"
+          },
+          {
+            "name": "jew_literate",
+            "type": "integer",
+            "title": "Jew literate"
+          },
+          {
+            "name": "armenian_illiterate",
+            "type": "integer",
+            "title": "Armenian illiterate"
+          },
+          {
+            "name": "armenian_literate",
+            "type": "integer",
+            "title": "Armenian literate"
+          },
+          {
+            "name": "roma_illiterate",
+            "type": "integer",
+            "title": "Roma illiterate"
+          },
+          {
+            "name": "roma_literate",
+            "type": "integer",
+            "title": "Roma literate"
+          },
+          {
+            "name": "other_illiterate",
+            "type": "integer",
+            "title": "Other illiterate"
+          },
+          {
+            "name": "other_literate",
+            "type": "integer",
+            "title": "Other literate"
+          },
+          {
+            "name": "literacy_unknown",
+            "type": "integer",
+            "title": "Literacy unknown"
+          },
+          {
+            "name": "total_illiterate",
+            "type": "integer",
+            "title": "Total illiterate"
+          },
+          {
+            "name": "total_literate",
+            "type": "integer",
+            "title": "Total literate"
+          },
+          {
+            "name": "fit_regular",
+            "type": "integer",
+            "title": "Fit regular"
+          },
+          {
+            "name": "fit_with_dispensation",
+            "type": "integer",
+            "title": "Fit with dispensation"
+          },
+          {
+            "name": "fit_total",
+            "type": "integer",
+            "title": "Fit total"
+          },
+          {
+            "name": "deferred_next_year",
+            "type": "integer",
+            "title": "Deferred next year"
+          },
+          {
+            "name": "exempt_permanent",
+            "type": "integer",
+            "title": "Exempt permanent"
+          },
+          {
+            "name": "result_unknown",
+            "type": "integer",
+            "title": "Result unknown"
+          },
+          {
+            "name": "bg_literacy_pct_calc",
+            "type": "number",
+            "title": "Bg literacy pct calc"
+          },
+          {
+            "name": "total_literacy_pct_calc",
+            "type": "number",
+            "title": "Total literacy pct calc"
+          },
+          {
+            "name": "fit_pct_calc",
+            "type": "number",
+            "title": "Fit pct calc"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "title": "Source ref"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 15
+    },
+    {
+      "name": "01_national_time_series_politics_01_elections_national_parties_1908_1923",
+      "path": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "election_year",
+            "type": "integer",
+            "title": "Election year"
+          },
+          {
+            "name": "election_date",
+            "type": "string",
+            "title": "Election date"
+          },
+          {
+            "name": "assembly",
+            "type": "string",
+            "title": "Assembly"
+          },
+          {
+            "name": "candidacy_type",
+            "type": "string",
+            "title": "Candidacy type"
+          },
+          {
+            "name": "party_bg",
+            "type": "string",
+            "title": "Party bg"
+          },
+          {
+            "name": "party_en",
+            "type": "string",
+            "title": "Party en"
+          },
+          {
+            "name": "candidates_elected",
+            "type": "integer",
+            "title": "Candidates elected"
+          },
+          {
+            "name": "candidates_supplementary",
+            "type": "integer",
+            "title": "Candidates supplementary"
+          },
+          {
+            "name": "candidates_not_elected",
+            "type": "integer",
+            "title": "Candidates not elected"
+          },
+          {
+            "name": "candidates_total",
+            "type": "integer",
+            "title": "Candidates total"
+          },
+          {
+            "name": "votes_with_mandates",
+            "type": "integer",
+            "title": "Votes with mandates"
+          },
+          {
+            "name": "votes_without_mandates",
+            "type": "integer",
+            "title": "Votes without mandates"
+          },
+          {
+            "name": "votes_total",
+            "type": "integer",
+            "title": "Votes total"
+          },
+          {
+            "name": "source_volume",
+            "type": "string",
+            "title": "Source volume"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 168
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_census_01_1934_religion_language_education",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/census_01_1934_religion_language_education.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "title": "Scope"
+          },
+          {
+            "name": "age_group",
+            "type": "string",
+            "title": "Age group"
+          },
+          {
+            "name": "language_bg",
+            "type": "string",
+            "title": "Language bg"
+          },
+          {
+            "name": "language_en",
+            "type": "string",
+            "title": "Language en"
+          },
+          {
+            "name": "attribute_domain",
+            "type": "string",
+            "title": "Attribute domain"
+          },
+          {
+            "name": "attribute_bg",
+            "type": "string",
+            "title": "Attribute bg"
+          },
+          {
+            "name": "attribute_en",
+            "type": "string",
+            "title": "Attribute en"
+          },
+          {
+            "name": "males",
+            "type": "integer",
+            "title": "Males"
+          },
+          {
+            "name": "females",
+            "type": "integer",
+            "title": "Females"
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "title": "Total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 621
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_census_02_active_pop_class_1910_1934",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/census_02_active_pop_class_1910_1934.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "activity_status",
+            "type": "string",
+            "title": "Activity status"
+          },
+          {
+            "name": "sector_bg",
+            "type": "string",
+            "title": "Sector bg"
+          },
+          {
+            "name": "sector_en",
+            "type": "string",
+            "title": "Sector en"
+          },
+          {
+            "name": "social_position_code",
+            "type": "string",
+            "title": "Social position code"
+          },
+          {
+            "name": "social_position_bg",
+            "type": "string",
+            "title": "Social position bg"
+          },
+          {
+            "name": "social_position_en",
+            "type": "string",
+            "title": "Social position en"
+          },
+          {
+            "name": "males",
+            "type": "integer",
+            "title": "Males"
+          },
+          {
+            "name": "females",
+            "type": "integer",
+            "title": "Females"
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "title": "Total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 181
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_census_03_households_religion_marital_1934",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/census_03_households_religion_marital_1934.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "settlement_type",
+            "type": "string",
+            "title": "Settlement type"
+          },
+          {
+            "name": "religion_bg",
+            "type": "string",
+            "title": "Religion bg"
+          },
+          {
+            "name": "religion_en",
+            "type": "string",
+            "title": "Religion en"
+          },
+          {
+            "name": "marital_status_bg",
+            "type": "string",
+            "title": "Marital status bg"
+          },
+          {
+            "name": "marital_status_en",
+            "type": "string",
+            "title": "Marital status en"
+          },
+          {
+            "name": "households_total",
+            "type": "integer",
+            "title": "Households total"
+          },
+          {
+            "name": "hh_size_1",
+            "type": "integer",
+            "title": "Hh size 1"
+          },
+          {
+            "name": "hh_size_2",
+            "type": "integer",
+            "title": "Hh size 2"
+          },
+          {
+            "name": "hh_size_3",
+            "type": "integer",
+            "title": "Hh size 3"
+          },
+          {
+            "name": "hh_size_4",
+            "type": "integer",
+            "title": "Hh size 4"
+          },
+          {
+            "name": "hh_size_5",
+            "type": "integer",
+            "title": "Hh size 5"
+          },
+          {
+            "name": "hh_size_6",
+            "type": "integer",
+            "title": "Hh size 6"
+          },
+          {
+            "name": "hh_size_7",
+            "type": "integer",
+            "title": "Hh size 7"
+          },
+          {
+            "name": "hh_size_8",
+            "type": "integer",
+            "title": "Hh size 8"
+          },
+          {
+            "name": "hh_size_9",
+            "type": "integer",
+            "title": "Hh size 9"
+          },
+          {
+            "name": "hh_size_10",
+            "type": "integer",
+            "title": "Hh size 10"
+          },
+          {
+            "name": "hh_size_11",
+            "type": "integer",
+            "title": "Hh size 11"
+          },
+          {
+            "name": "hh_size_12",
+            "type": "integer",
+            "title": "Hh size 12"
+          },
+          {
+            "name": "hh_size_13",
+            "type": "integer",
+            "title": "Hh size 13"
+          },
+          {
+            "name": "hh_size_14",
+            "type": "integer",
+            "title": "Hh size 14"
+          },
+          {
+            "name": "hh_size_15",
+            "type": "integer",
+            "title": "Hh size 15"
+          },
+          {
+            "name": "hh_size_16",
+            "type": "integer",
+            "title": "Hh size 16"
+          },
+          {
+            "name": "hh_size_17",
+            "type": "integer",
+            "title": "Hh size 17"
+          },
+          {
+            "name": "hh_size_18",
+            "type": "integer",
+            "title": "Hh size 18"
+          },
+          {
+            "name": "hh_size_19",
+            "type": "integer",
+            "title": "Hh size 19"
+          },
+          {
+            "name": "hh_size_20",
+            "type": "integer",
+            "title": "Hh size 20"
+          },
+          {
+            "name": "hh_size_21",
+            "type": "integer",
+            "title": "Hh size 21"
+          },
+          {
+            "name": "hh_size_22",
+            "type": "integer",
+            "title": "Hh size 22"
+          },
+          {
+            "name": "hh_size_23",
+            "type": "integer",
+            "title": "Hh size 23"
+          },
+          {
+            "name": "hh_size_24",
+            "type": "integer",
+            "title": "Hh size 24"
+          },
+          {
+            "name": "hh_size_25",
+            "type": "integer",
+            "title": "Hh size 25"
+          },
+          {
+            "name": "hh_size_26",
+            "type": "integer",
+            "title": "Hh size 26"
+          },
+          {
+            "name": "hh_size_27",
+            "type": "integer",
+            "title": "Hh size 27"
+          },
+          {
+            "name": "hh_size_28",
+            "type": "integer",
+            "title": "Hh size 28"
+          },
+          {
+            "name": "hh_size_29",
+            "type": "integer",
+            "title": "Hh size 29"
+          },
+          {
+            "name": "hh_size_30",
+            "type": "integer",
+            "title": "Hh size 30"
+          },
+          {
+            "name": "hh_size_31_plus",
+            "type": "integer",
+            "title": "Hh size 31 plus"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 70
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_economy_01_industry_encouraged_1904",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_01_industry_encouraged_1904.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "industry_code",
+            "type": "string",
+            "title": "Industry code"
+          },
+          {
+            "name": "industry_bg",
+            "type": "string",
+            "title": "Industry bg"
+          },
+          {
+            "name": "industry_en",
+            "type": "string",
+            "title": "Industry en"
+          },
+          {
+            "name": "establishments",
+            "type": "integer",
+            "title": "Establishments"
+          },
+          {
+            "name": "initial_capital_leva",
+            "type": "number",
+            "title": "Initial capital leva"
+          },
+          {
+            "name": "placed_capital_1904_leva",
+            "type": "number",
+            "title": "Placed capital 1904 leva"
+          },
+          {
+            "name": "inventory_value_1904_leva",
+            "type": "number",
+            "title": "Inventory value 1904 leva"
+          },
+          {
+            "name": "admin_tech_male",
+            "type": "integer",
+            "title": "Admin tech male"
+          },
+          {
+            "name": "admin_tech_female",
+            "type": "integer",
+            "title": "Admin tech female"
+          },
+          {
+            "name": "admin_tech_total",
+            "type": "integer",
+            "title": "Admin tech total"
+          },
+          {
+            "name": "workers_male",
+            "type": "integer",
+            "title": "Workers male"
+          },
+          {
+            "name": "workers_female",
+            "type": "integer",
+            "title": "Workers female"
+          },
+          {
+            "name": "workers_total",
+            "type": "integer",
+            "title": "Workers total"
+          },
+          {
+            "name": "personnel_total",
+            "type": "integer",
+            "title": "Personnel total"
+          },
+          {
+            "name": "establishments_with_motors",
+            "type": "integer",
+            "title": "Establishments with motors"
+          },
+          {
+            "name": "motors_steam_stationary_n",
+            "type": "integer",
+            "title": "Motors steam stationary n"
+          },
+          {
+            "name": "motors_steam_stationary_hp",
+            "type": "number",
+            "title": "Motors steam stationary hp"
+          },
+          {
+            "name": "motors_locomobiles_n",
+            "type": "integer",
+            "title": "Motors locomobiles n"
+          },
+          {
+            "name": "motors_locomobiles_hp",
+            "type": "number",
+            "title": "Motors locomobiles hp"
+          },
+          {
+            "name": "motors_turbines_n",
+            "type": "integer",
+            "title": "Motors turbines n"
+          },
+          {
+            "name": "motors_turbines_hp",
+            "type": "number",
+            "title": "Motors turbines hp"
+          },
+          {
+            "name": "motors_waterwheels_n",
+            "type": "integer",
+            "title": "Motors waterwheels n"
+          },
+          {
+            "name": "motors_waterwheels_hp",
+            "type": "number",
+            "title": "Motors waterwheels hp"
+          },
+          {
+            "name": "motors_oil_benzine_n",
+            "type": "integer",
+            "title": "Motors oil benzine n"
+          },
+          {
+            "name": "motors_oil_benzine_hp",
+            "type": "number",
+            "title": "Motors oil benzine hp"
+          },
+          {
+            "name": "motors_electric_n",
+            "type": "integer",
+            "title": "Motors electric n"
+          },
+          {
+            "name": "motors_electric_hp",
+            "type": "number",
+            "title": "Motors electric hp"
+          },
+          {
+            "name": "motors_other_n",
+            "type": "integer",
+            "title": "Motors other n"
+          },
+          {
+            "name": "motors_other_hp",
+            "type": "number",
+            "title": "Motors other hp"
+          },
+          {
+            "name": "motors_total_n",
+            "type": "integer",
+            "title": "Motors total n"
+          },
+          {
+            "name": "motors_total_hp",
+            "type": "number",
+            "title": "Motors total hp"
+          },
+          {
+            "name": "annual_production_value_1904_leva",
+            "type": "number",
+            "title": "Annual production value 1904 leva"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 10
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_economy_02_establishments_census_1926",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_02_establishments_census_1926.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "division_code",
+            "type": "string",
+            "title": "Division code"
+          },
+          {
+            "name": "division_en",
+            "type": "string",
+            "title": "Division en"
+          },
+          {
+            "name": "class_code",
+            "type": "string",
+            "title": "Class code"
+          },
+          {
+            "name": "branch_bg",
+            "type": "string",
+            "title": "Branch bg"
+          },
+          {
+            "name": "branch_en",
+            "type": "string",
+            "title": "Branch en"
+          },
+          {
+            "name": "establishments_total",
+            "type": "integer",
+            "title": "Establishments total"
+          },
+          {
+            "name": "employed_male",
+            "type": "integer",
+            "title": "Employed male"
+          },
+          {
+            "name": "employed_female",
+            "type": "integer",
+            "title": "Employed female"
+          },
+          {
+            "name": "employed_total",
+            "type": "integer",
+            "title": "Employed total"
+          },
+          {
+            "name": "owners_male",
+            "type": "integer",
+            "title": "Owners male"
+          },
+          {
+            "name": "owners_female",
+            "type": "integer",
+            "title": "Owners female"
+          },
+          {
+            "name": "coop_members_male",
+            "type": "integer",
+            "title": "Coop members male"
+          },
+          {
+            "name": "coop_members_female",
+            "type": "integer",
+            "title": "Coop members female"
+          },
+          {
+            "name": "directors_male",
+            "type": "integer",
+            "title": "Directors male"
+          },
+          {
+            "name": "directors_female",
+            "type": "integer",
+            "title": "Directors female"
+          },
+          {
+            "name": "clerical_male",
+            "type": "integer",
+            "title": "Clerical male"
+          },
+          {
+            "name": "clerical_female",
+            "type": "integer",
+            "title": "Clerical female"
+          },
+          {
+            "name": "technical_male",
+            "type": "integer",
+            "title": "Technical male"
+          },
+          {
+            "name": "technical_female",
+            "type": "integer",
+            "title": "Technical female"
+          },
+          {
+            "name": "workers_male",
+            "type": "integer",
+            "title": "Workers male"
+          },
+          {
+            "name": "workers_female",
+            "type": "integer",
+            "title": "Workers female"
+          },
+          {
+            "name": "family_members_male",
+            "type": "integer",
+            "title": "Family members male"
+          },
+          {
+            "name": "family_members_female",
+            "type": "integer",
+            "title": "Family members female"
+          },
+          {
+            "name": "rural_establishments",
+            "type": "integer",
+            "title": "Rural establishments"
+          },
+          {
+            "name": "rural_employed_male",
+            "type": "integer",
+            "title": "Rural employed male"
+          },
+          {
+            "name": "rural_employed_female",
+            "type": "integer",
+            "title": "Rural employed female"
+          },
+          {
+            "name": "rural_employed_total",
+            "type": "integer",
+            "title": "Rural employed total"
+          },
+          {
+            "name": "urban_establishments",
+            "type": "integer",
+            "title": "Urban establishments"
+          },
+          {
+            "name": "urban_employed_total",
+            "type": "integer",
+            "title": "Urban employed total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 23
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_economy_03_land_ownership_1897_1908",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_03_land_ownership_1897_1908.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "title": "Category bg"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "title": "Category en"
+          },
+          {
+            "name": "holdings_total",
+            "type": "integer",
+            "title": "Holdings total"
+          },
+          {
+            "name": "holdings_local",
+            "type": "integer",
+            "title": "Holdings local"
+          },
+          {
+            "name": "holdings_non_local",
+            "type": "integer",
+            "title": "Holdings non local"
+          },
+          {
+            "name": "parcels",
+            "type": "integer",
+            "title": "Parcels"
+          },
+          {
+            "name": "area_decares",
+            "type": "number",
+            "title": "Area decares"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 76
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_economy_04_farm_tenure_machinery_1926_1934",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "settlement_type",
+            "type": "string",
+            "title": "Settlement type"
+          },
+          {
+            "name": "size_bracket_bg",
+            "type": "string",
+            "title": "Size bracket bg"
+          },
+          {
+            "name": "size_bracket_en",
+            "type": "string",
+            "title": "Size bracket en"
+          },
+          {
+            "name": "farms_total",
+            "type": "integer",
+            "title": "Farms total"
+          },
+          {
+            "name": "parcels_total",
+            "type": "integer",
+            "title": "Parcels total"
+          },
+          {
+            "name": "exploited_area_decares",
+            "type": "number",
+            "title": "Exploited area decares"
+          },
+          {
+            "name": "cultivated_area_decares",
+            "type": "number",
+            "title": "Cultivated area decares"
+          },
+          {
+            "name": "arable_decares",
+            "type": "number",
+            "title": "Arable decares"
+          },
+          {
+            "name": "vegetable_gardens_decares",
+            "type": "number",
+            "title": "Vegetable gardens decares"
+          },
+          {
+            "name": "vineyards_decares",
+            "type": "number",
+            "title": "Vineyards decares"
+          },
+          {
+            "name": "orchards_decares",
+            "type": "number",
+            "title": "Orchards decares"
+          },
+          {
+            "name": "mulberry_decares",
+            "type": "number",
+            "title": "Mulberry decares"
+          },
+          {
+            "name": "rose_gardens_decares",
+            "type": "number",
+            "title": "Rose gardens decares"
+          },
+          {
+            "name": "meadows_decares",
+            "type": "number",
+            "title": "Meadows decares"
+          },
+          {
+            "name": "uncultivated_area_decares",
+            "type": "number",
+            "title": "Uncultivated area decares"
+          },
+          {
+            "name": "pastures_decares",
+            "type": "number",
+            "title": "Pastures decares"
+          },
+          {
+            "name": "forests_decares",
+            "type": "number",
+            "title": "Forests decares"
+          },
+          {
+            "name": "wasteland_decares",
+            "type": "number",
+            "title": "Wasteland decares"
+          },
+          {
+            "name": "other_uncultivated_decares",
+            "type": "number",
+            "title": "Other uncultivated decares"
+          },
+          {
+            "name": "farms_own_only",
+            "type": "integer",
+            "title": "Farms own only"
+          },
+          {
+            "name": "farms_own_ge50pct",
+            "type": "integer",
+            "title": "Farms own ge50pct"
+          },
+          {
+            "name": "farms_own_lt50pct",
+            "type": "integer",
+            "title": "Farms own lt50pct"
+          },
+          {
+            "name": "farms_rented_only",
+            "type": "integer",
+            "title": "Farms rented only"
+          },
+          {
+            "name": "own_land_decares",
+            "type": "number",
+            "title": "Own land decares"
+          },
+          {
+            "name": "rented_land_decares",
+            "type": "number",
+            "title": "Rented land decares"
+          },
+          {
+            "name": "own_acquired_inheritance_decares",
+            "type": "number",
+            "title": "Own acquired inheritance decares"
+          },
+          {
+            "name": "own_acquired_purchase_decares",
+            "type": "number",
+            "title": "Own acquired purchase decares"
+          },
+          {
+            "name": "own_acquired_other_decares",
+            "type": "number",
+            "title": "Own acquired other decares"
+          },
+          {
+            "name": "farms_leasing_out",
+            "type": "integer",
+            "title": "Farms leasing out"
+          },
+          {
+            "name": "leased_out_decares",
+            "type": "number",
+            "title": "Leased out decares"
+          },
+          {
+            "name": "mach_wooden_ards",
+            "type": "integer",
+            "title": "Mach wooden ards"
+          },
+          {
+            "name": "mach_wooden_plows_trupitsi",
+            "type": "integer",
+            "title": "Mach wooden plows trupitsi"
+          },
+          {
+            "name": "mach_iron_plows",
+            "type": "integer",
+            "title": "Mach iron plows"
+          },
+          {
+            "name": "mach_tractors",
+            "type": "integer",
+            "title": "Mach tractors"
+          },
+          {
+            "name": "mach_cultivators",
+            "type": "integer",
+            "title": "Mach cultivators"
+          },
+          {
+            "name": "mach_harrows",
+            "type": "integer",
+            "title": "Mach harrows"
+          },
+          {
+            "name": "mach_rollers",
+            "type": "integer",
+            "title": "Mach rollers"
+          },
+          {
+            "name": "mach_seeders",
+            "type": "integer",
+            "title": "Mach seeders"
+          },
+          {
+            "name": "mach_mowers",
+            "type": "integer",
+            "title": "Mach mowers"
+          },
+          {
+            "name": "mach_hay_rakes",
+            "type": "integer",
+            "title": "Mach hay rakes"
+          },
+          {
+            "name": "mach_harvesters",
+            "type": "integer",
+            "title": "Mach harvesters"
+          },
+          {
+            "name": "mach_threshers",
+            "type": "integer",
+            "title": "Mach threshers"
+          },
+          {
+            "name": "mach_threshing_sledges_dikani",
+            "type": "integer",
+            "title": "Mach threshing sledges dikani"
+          },
+          {
+            "name": "mach_winnowers",
+            "type": "integer",
+            "title": "Mach winnowers"
+          },
+          {
+            "name": "mach_trieurs",
+            "type": "integer",
+            "title": "Mach trieurs"
+          },
+          {
+            "name": "mach_corn_shellers",
+            "type": "integer",
+            "title": "Mach corn shellers"
+          },
+          {
+            "name": "mach_cream_separators",
+            "type": "integer",
+            "title": "Mach cream separators"
+          },
+          {
+            "name": "mach_sprayers",
+            "type": "integer",
+            "title": "Mach sprayers"
+          },
+          {
+            "name": "mach_other",
+            "type": "integer",
+            "title": "Mach other"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 66
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_economy_05_cooperatives_1890_1942",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_05_cooperatives_1890_1942.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "sector_code",
+            "type": "string",
+            "title": "Sector code"
+          },
+          {
+            "name": "sector_bg",
+            "type": "string",
+            "title": "Sector bg"
+          },
+          {
+            "name": "sector_en",
+            "type": "string",
+            "title": "Sector en"
+          },
+          {
+            "name": "settlement_type",
+            "type": "string",
+            "title": "Settlement type"
+          },
+          {
+            "name": "coops_active",
+            "type": "integer",
+            "title": "Coops active"
+          },
+          {
+            "name": "coops_inactive",
+            "type": "integer",
+            "title": "Coops inactive"
+          },
+          {
+            "name": "coops_merged",
+            "type": "integer",
+            "title": "Coops merged"
+          },
+          {
+            "name": "coops_permanently_closed",
+            "type": "integer",
+            "title": "Coops permanently closed"
+          },
+          {
+            "name": "coops_total_registered",
+            "type": "integer",
+            "title": "Coops total registered"
+          },
+          {
+            "name": "coops_transferred_from_other",
+            "type": "integer",
+            "title": "Coops transferred from other"
+          },
+          {
+            "name": "coops_transferred_to_other",
+            "type": "integer",
+            "title": "Coops transferred to other"
+          },
+          {
+            "name": "founded_1890_1900",
+            "type": "integer",
+            "title": "Founded 1890 1900"
+          },
+          {
+            "name": "founded_1901_1905",
+            "type": "integer",
+            "title": "Founded 1901 1905"
+          },
+          {
+            "name": "founded_1906_1910",
+            "type": "integer",
+            "title": "Founded 1906 1910"
+          },
+          {
+            "name": "founded_1911_1915",
+            "type": "integer",
+            "title": "Founded 1911 1915"
+          },
+          {
+            "name": "founded_1916_1920",
+            "type": "integer",
+            "title": "Founded 1916 1920"
+          },
+          {
+            "name": "founded_1921_1925",
+            "type": "integer",
+            "title": "Founded 1921 1925"
+          },
+          {
+            "name": "founded_1926_1930",
+            "type": "integer",
+            "title": "Founded 1926 1930"
+          },
+          {
+            "name": "founded_1931_1935",
+            "type": "integer",
+            "title": "Founded 1931 1935"
+          },
+          {
+            "name": "founded_1936_1940",
+            "type": "integer",
+            "title": "Founded 1936 1940"
+          },
+          {
+            "name": "founded_1941",
+            "type": "integer",
+            "title": "Founded 1941"
+          },
+          {
+            "name": "founded_1942",
+            "type": "integer",
+            "title": "Founded 1942"
+          },
+          {
+            "name": "founded_total",
+            "type": "integer",
+            "title": "Founded total"
+          },
+          {
+            "name": "active_founded_1890_1900",
+            "type": "integer",
+            "title": "Active founded 1890 1900"
+          },
+          {
+            "name": "active_founded_1901_1905",
+            "type": "integer",
+            "title": "Active founded 1901 1905"
+          },
+          {
+            "name": "active_founded_1906_1910",
+            "type": "integer",
+            "title": "Active founded 1906 1910"
+          },
+          {
+            "name": "active_founded_1911_1915",
+            "type": "integer",
+            "title": "Active founded 1911 1915"
+          },
+          {
+            "name": "active_founded_1916_1920",
+            "type": "integer",
+            "title": "Active founded 1916 1920"
+          },
+          {
+            "name": "active_founded_1921_1925",
+            "type": "integer",
+            "title": "Active founded 1921 1925"
+          },
+          {
+            "name": "active_founded_1926_1930",
+            "type": "integer",
+            "title": "Active founded 1926 1930"
+          },
+          {
+            "name": "active_founded_1931_1935",
+            "type": "integer",
+            "title": "Active founded 1931 1935"
+          },
+          {
+            "name": "active_founded_1936_1940",
+            "type": "integer",
+            "title": "Active founded 1936 1940"
+          },
+          {
+            "name": "active_founded_1941",
+            "type": "integer",
+            "title": "Active founded 1941"
+          },
+          {
+            "name": "active_founded_1942",
+            "type": "integer",
+            "title": "Active founded 1942"
+          },
+          {
+            "name": "active_cohorts_total",
+            "type": "integer",
+            "title": "Active cohorts total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 24
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_households_01_budgets_3_classes_1925",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/households_01_budgets_3_classes_1925.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "month",
+            "type": "string",
+            "title": "Month"
+          },
+          {
+            "name": "social_class_bg",
+            "type": "string",
+            "title": "Social class bg"
+          },
+          {
+            "name": "social_class_en",
+            "type": "string",
+            "title": "Social class en"
+          },
+          {
+            "name": "expenditure_bracket_bg",
+            "type": "string",
+            "title": "Expenditure bracket bg"
+          },
+          {
+            "name": "expenditure_bracket_en",
+            "type": "string",
+            "title": "Expenditure bracket en"
+          },
+          {
+            "name": "category_group",
+            "type": "string",
+            "title": "Category group"
+          },
+          {
+            "name": "item_bg",
+            "type": "string",
+            "title": "Item bg"
+          },
+          {
+            "name": "item_en",
+            "type": "string",
+            "title": "Item en"
+          },
+          {
+            "name": "monthly_leva_per_household",
+            "type": "integer",
+            "title": "Monthly leva per household"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_page",
+            "type": "string",
+            "title": "Source page"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 1617
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_housing_01_urban_materials_utilities_1934",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/housing_01_urban_materials_utilities_1934.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "scope",
+            "type": "string",
+            "title": "Scope"
+          },
+          {
+            "name": "stories_group",
+            "type": "string",
+            "title": "Stories group"
+          },
+          {
+            "name": "attribute_domain",
+            "type": "string",
+            "title": "Attribute domain"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "title": "Category bg"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "title": "Category en"
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "title": "Value"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "title": "Unit"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 132
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_justice_01_convicted_comparative_1910_1929",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/justice_01_convicted_comparative_1910_1929.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "legal_basis",
+            "type": "string",
+            "title": "Legal basis"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "title": "Unit"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "title": "Category bg"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "title": "Category en"
+          },
+          {
+            "name": "males",
+            "type": "integer",
+            "title": "Males"
+          },
+          {
+            "name": "females",
+            "type": "integer",
+            "title": "Females"
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "title": "Total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 636
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_labor_01_industrial_workers_wages_1904_1909",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "panel",
+            "type": "string",
+            "title": "Panel"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "ownership_sector",
+            "type": "string",
+            "title": "Ownership sector"
+          },
+          {
+            "name": "category_code",
+            "type": "string",
+            "title": "Category code"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "title": "Category bg"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "title": "Category en"
+          },
+          {
+            "name": "establishments",
+            "type": "integer",
+            "title": "Establishments"
+          },
+          {
+            "name": "workshops",
+            "type": "integer",
+            "title": "Workshops"
+          },
+          {
+            "name": "worker_housing_units",
+            "type": "integer",
+            "title": "Worker housing units"
+          },
+          {
+            "name": "workers_male",
+            "type": "integer",
+            "title": "Workers male"
+          },
+          {
+            "name": "workers_female",
+            "type": "integer",
+            "title": "Workers female"
+          },
+          {
+            "name": "workers_total",
+            "type": "integer",
+            "title": "Workers total"
+          },
+          {
+            "name": "workers_u15_male",
+            "type": "integer",
+            "title": "Workers u15 male"
+          },
+          {
+            "name": "workers_u15_female",
+            "type": "integer",
+            "title": "Workers u15 female"
+          },
+          {
+            "name": "workers_15p_male",
+            "type": "integer",
+            "title": "Workers 15p male"
+          },
+          {
+            "name": "workers_15p_female",
+            "type": "integer",
+            "title": "Workers 15p female"
+          },
+          {
+            "name": "literate_male",
+            "type": "integer",
+            "title": "Literate male"
+          },
+          {
+            "name": "literate_female",
+            "type": "integer",
+            "title": "Literate female"
+          },
+          {
+            "name": "illiterate_male",
+            "type": "integer",
+            "title": "Illiterate male"
+          },
+          {
+            "name": "illiterate_female",
+            "type": "integer",
+            "title": "Illiterate female"
+          },
+          {
+            "name": "lit_unspec_male",
+            "type": "integer",
+            "title": "Lit unspec male"
+          },
+          {
+            "name": "lit_unspec_female",
+            "type": "integer",
+            "title": "Lit unspec female"
+          },
+          {
+            "name": "admin_staff_unpaid",
+            "type": "integer",
+            "title": "Admin staff unpaid"
+          },
+          {
+            "name": "admin_staff_paid",
+            "type": "integer",
+            "title": "Admin staff paid"
+          },
+          {
+            "name": "daily_wage_bill_male_leva",
+            "type": "number",
+            "title": "Daily wage bill male leva"
+          },
+          {
+            "name": "daily_wage_bill_female_leva",
+            "type": "number",
+            "title": "Daily wage bill female leva"
+          },
+          {
+            "name": "mean_daily_wage_male_leva",
+            "type": "number",
+            "title": "Mean daily wage male leva"
+          },
+          {
+            "name": "mean_daily_wage_female_leva",
+            "type": "number",
+            "title": "Mean daily wage female leva"
+          },
+          {
+            "name": "mean_daily_wage_all_leva",
+            "type": "number",
+            "title": "Mean daily wage all leva"
+          },
+          {
+            "name": "annual_admin_salary_bill_leva",
+            "type": "integer",
+            "title": "Annual admin salary bill leva"
+          },
+          {
+            "name": "mean_annual_admin_salary_leva",
+            "type": "number",
+            "title": "Mean annual admin salary leva"
+          },
+          {
+            "name": "strikes_total",
+            "type": "integer",
+            "title": "Strikes total"
+          },
+          {
+            "name": "strike_days",
+            "type": "number",
+            "title": "Strike days"
+          },
+          {
+            "name": "strikers_total",
+            "type": "integer",
+            "title": "Strikers total"
+          },
+          {
+            "name": "strikes_won_full",
+            "type": "integer",
+            "title": "Strikes won full"
+          },
+          {
+            "name": "strikes_won_partial",
+            "type": "integer",
+            "title": "Strikes won partial"
+          },
+          {
+            "name": "strikes_failed",
+            "type": "integer",
+            "title": "Strikes failed"
+          },
+          {
+            "name": "lost_worker_days",
+            "type": "integer",
+            "title": "Lost worker days"
+          },
+          {
+            "name": "lost_wages_leva",
+            "type": "integer",
+            "title": "Lost wages leva"
+          },
+          {
+            "name": "firm_loss_leva",
+            "type": "integer",
+            "title": "Firm loss leva"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 74
+    },
+    {
+      "name": "02_structural_crosstabs_surveys_military_02_conscript_height_exemptions_1911",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/military_02_conscript_height_exemptions_1911.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "panel_section",
+            "type": "string",
+            "title": "Panel section"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "title": "Category bg"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "title": "Category en"
+          },
+          {
+            "name": "height_cm",
+            "type": "integer",
+            "title": "Height cm"
+          },
+          {
+            "name": "conscripts_count",
+            "type": "integer",
+            "title": "Conscripts count"
+          },
+          {
+            "name": "pct_of_panel",
+            "type": "number",
+            "title": "Pct of panel"
+          },
+          {
+            "name": "source_volume",
+            "type": "string",
+            "title": "Source volume"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 71
+    },
+    {
+      "name": "03_subnational_regions_census_01_okruzi_1888_1900_comparative",
+      "path": "datasets/03_subnational_regions/tables/census_01_okruzi_1888_1900_comparative.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "okrug_bg",
+            "type": "string",
+            "title": "Okrug bg"
+          },
+          {
+            "name": "okrug_en",
+            "type": "string",
+            "title": "Okrug en"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "title": "Area km2"
+          },
+          {
+            "name": "pop_urban_male",
+            "type": "integer",
+            "title": "Pop urban male"
+          },
+          {
+            "name": "pop_urban_female",
+            "type": "integer",
+            "title": "Pop urban female"
+          },
+          {
+            "name": "pop_urban_total",
+            "type": "integer",
+            "title": "Pop urban total"
+          },
+          {
+            "name": "pop_rural_male",
+            "type": "integer",
+            "title": "Pop rural male"
+          },
+          {
+            "name": "pop_rural_female",
+            "type": "integer",
+            "title": "Pop rural female"
+          },
+          {
+            "name": "pop_rural_total",
+            "type": "integer",
+            "title": "Pop rural total"
+          },
+          {
+            "name": "pop_male",
+            "type": "integer",
+            "title": "Pop male"
+          },
+          {
+            "name": "pop_female",
+            "type": "integer",
+            "title": "Pop female"
+          },
+          {
+            "name": "pop_total",
+            "type": "integer",
+            "title": "Pop total"
+          },
+          {
+            "name": "pop_density_per_km2",
+            "type": "number",
+            "title": "Pop density per km2"
+          },
+          {
+            "name": "orthodox_male",
+            "type": "integer",
+            "title": "Orthodox male"
+          },
+          {
+            "name": "orthodox_female",
+            "type": "integer",
+            "title": "Orthodox female"
+          },
+          {
+            "name": "muslim_male",
+            "type": "integer",
+            "title": "Muslim male"
+          },
+          {
+            "name": "muslim_female",
+            "type": "integer",
+            "title": "Muslim female"
+          },
+          {
+            "name": "jewish_male",
+            "type": "integer",
+            "title": "Jewish male"
+          },
+          {
+            "name": "jewish_female",
+            "type": "integer",
+            "title": "Jewish female"
+          },
+          {
+            "name": "catholic_male",
+            "type": "integer",
+            "title": "Catholic male"
+          },
+          {
+            "name": "catholic_female",
+            "type": "integer",
+            "title": "Catholic female"
+          },
+          {
+            "name": "protestant_male",
+            "type": "integer",
+            "title": "Protestant male"
+          },
+          {
+            "name": "protestant_female",
+            "type": "integer",
+            "title": "Protestant female"
+          },
+          {
+            "name": "other_religion_male",
+            "type": "integer",
+            "title": "Other religion male"
+          },
+          {
+            "name": "other_religion_female",
+            "type": "integer",
+            "title": "Other religion female"
+          },
+          {
+            "name": "literate_male",
+            "type": "integer",
+            "title": "Literate male"
+          },
+          {
+            "name": "literate_female",
+            "type": "integer",
+            "title": "Literate female"
+          },
+          {
+            "name": "illiterate_male",
+            "type": "integer",
+            "title": "Illiterate male"
+          },
+          {
+            "name": "illiterate_female",
+            "type": "integer",
+            "title": "Illiterate female"
+          },
+          {
+            "name": "literacy_rate_all_pct",
+            "type": "number",
+            "title": "Literacy rate all pct"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 36
+    },
+    {
+      "name": "03_subnational_regions_demography_01_eastern_rumelia_okruzi_1880_1885",
+      "path": "datasets/03_subnational_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "department_en",
+            "type": "string",
+            "title": "Department en"
+          },
+          {
+            "name": "okolia_bg",
+            "type": "string",
+            "title": "Okolia bg"
+          },
+          {
+            "name": "okolia_en",
+            "type": "string",
+            "title": "Okolia en"
+          },
+          {
+            "name": "houses",
+            "type": "integer",
+            "title": "Houses"
+          },
+          {
+            "name": "shops_magazines",
+            "type": "integer",
+            "title": "Shops magazines"
+          },
+          {
+            "name": "households_or_families",
+            "type": "integer",
+            "title": "Households or families"
+          },
+          {
+            "name": "pop_male",
+            "type": "integer",
+            "title": "Pop male"
+          },
+          {
+            "name": "pop_female",
+            "type": "integer",
+            "title": "Pop female"
+          },
+          {
+            "name": "pop_total",
+            "type": "integer",
+            "title": "Pop total"
+          },
+          {
+            "name": "bulgarians_male",
+            "type": "integer",
+            "title": "Bulgarians male"
+          },
+          {
+            "name": "bulgarians_female",
+            "type": "integer",
+            "title": "Bulgarians female"
+          },
+          {
+            "name": "turks_male",
+            "type": "integer",
+            "title": "Turks male"
+          },
+          {
+            "name": "turks_female",
+            "type": "integer",
+            "title": "Turks female"
+          },
+          {
+            "name": "greeks_male",
+            "type": "integer",
+            "title": "Greeks male"
+          },
+          {
+            "name": "greeks_female",
+            "type": "integer",
+            "title": "Greeks female"
+          },
+          {
+            "name": "romani_male",
+            "type": "integer",
+            "title": "Romani male"
+          },
+          {
+            "name": "romani_female",
+            "type": "integer",
+            "title": "Romani female"
+          },
+          {
+            "name": "jews_male",
+            "type": "integer",
+            "title": "Jews male"
+          },
+          {
+            "name": "jews_female",
+            "type": "integer",
+            "title": "Jews female"
+          },
+          {
+            "name": "armenians_male",
+            "type": "integer",
+            "title": "Armenians male"
+          },
+          {
+            "name": "armenians_female",
+            "type": "integer",
+            "title": "Armenians female"
+          },
+          {
+            "name": "italians_total",
+            "type": "integer",
+            "title": "Italians total"
+          },
+          {
+            "name": "russians_total",
+            "type": "integer",
+            "title": "Russians total"
+          },
+          {
+            "name": "french_total",
+            "type": "integer",
+            "title": "French total"
+          },
+          {
+            "name": "germans_total",
+            "type": "integer",
+            "title": "Germans total"
+          },
+          {
+            "name": "other_nationalities_total",
+            "type": "integer",
+            "title": "Other nationalities total"
+          },
+          {
+            "name": "bulgarian_refugees_families",
+            "type": "integer",
+            "title": "Bulgarian refugees families"
+          },
+          {
+            "name": "bulgarian_refugees_male",
+            "type": "integer",
+            "title": "Bulgarian refugees male"
+          },
+          {
+            "name": "bulgarian_refugees_female",
+            "type": "integer",
+            "title": "Bulgarian refugees female"
+          },
+          {
+            "name": "greek_refugees_male",
+            "type": "integer",
+            "title": "Greek refugees male"
+          },
+          {
+            "name": "greek_refugees_female",
+            "type": "integer",
+            "title": "Greek refugees female"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 57
+    },
+    {
+      "name": "03_subnational_regions_economy_01_farms_machinery_16_okruzi_1926",
+      "path": "datasets/03_subnational_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "okrug_id",
+            "type": "string",
+            "title": "Okrug id"
+          },
+          {
+            "name": "okrug_bg",
+            "type": "string",
+            "title": "Okrug bg"
+          },
+          {
+            "name": "okrug_en",
+            "type": "string",
+            "title": "Okrug en"
+          },
+          {
+            "name": "settlement_type",
+            "type": "string",
+            "title": "Settlement type"
+          },
+          {
+            "name": "farms_total",
+            "type": "integer",
+            "title": "Farms total"
+          },
+          {
+            "name": "exploited_area_decares",
+            "type": "number",
+            "title": "Exploited area decares"
+          },
+          {
+            "name": "farms_own_only",
+            "type": "integer",
+            "title": "Farms own only"
+          },
+          {
+            "name": "own_only_area_decares",
+            "type": "number",
+            "title": "Own only area decares"
+          },
+          {
+            "name": "farms_own_ge50pct",
+            "type": "integer",
+            "title": "Farms own ge50pct"
+          },
+          {
+            "name": "own_ge50pct_area_decares",
+            "type": "number",
+            "title": "Own ge50pct area decares"
+          },
+          {
+            "name": "farms_own_lt50pct",
+            "type": "integer",
+            "title": "Farms own lt50pct"
+          },
+          {
+            "name": "own_lt50pct_area_decares",
+            "type": "number",
+            "title": "Own lt50pct area decares"
+          },
+          {
+            "name": "farms_rented_only",
+            "type": "integer",
+            "title": "Farms rented only"
+          },
+          {
+            "name": "rented_only_area_decares",
+            "type": "number",
+            "title": "Rented only area decares"
+          },
+          {
+            "name": "rented_by_ge50pct_decares",
+            "type": "number",
+            "title": "Rented by ge50pct decares"
+          },
+          {
+            "name": "rented_by_lt50pct_decares",
+            "type": "number",
+            "title": "Rented by lt50pct decares"
+          },
+          {
+            "name": "rented_land_decares",
+            "type": "number",
+            "title": "Rented land decares"
+          },
+          {
+            "name": "own_land_decares",
+            "type": "number",
+            "title": "Own land decares"
+          },
+          {
+            "name": "own_acquired_inheritance_decares",
+            "type": "number",
+            "title": "Own acquired inheritance decares"
+          },
+          {
+            "name": "own_acquired_purchase_decares",
+            "type": "number",
+            "title": "Own acquired purchase decares"
+          },
+          {
+            "name": "own_acquired_other_decares",
+            "type": "number",
+            "title": "Own acquired other decares"
+          },
+          {
+            "name": "cultivated_area_decares",
+            "type": "number",
+            "title": "Cultivated area decares"
+          },
+          {
+            "name": "mach_wooden_ards",
+            "type": "integer",
+            "title": "Mach wooden ards"
+          },
+          {
+            "name": "mach_wooden_plows_trupitsi",
+            "type": "integer",
+            "title": "Mach wooden plows trupitsi"
+          },
+          {
+            "name": "mach_iron_plows",
+            "type": "integer",
+            "title": "Mach iron plows"
+          },
+          {
+            "name": "mach_tractors",
+            "type": "integer",
+            "title": "Mach tractors"
+          },
+          {
+            "name": "mach_cultivators",
+            "type": "integer",
+            "title": "Mach cultivators"
+          },
+          {
+            "name": "mach_harrows",
+            "type": "integer",
+            "title": "Mach harrows"
+          },
+          {
+            "name": "mach_rollers",
+            "type": "integer",
+            "title": "Mach rollers"
+          },
+          {
+            "name": "mach_seeders",
+            "type": "integer",
+            "title": "Mach seeders"
+          },
+          {
+            "name": "mach_mowers",
+            "type": "integer",
+            "title": "Mach mowers"
+          },
+          {
+            "name": "mach_hay_rakes",
+            "type": "integer",
+            "title": "Mach hay rakes"
+          },
+          {
+            "name": "mach_harvesters",
+            "type": "integer",
+            "title": "Mach harvesters"
+          },
+          {
+            "name": "mach_threshers",
+            "type": "integer",
+            "title": "Mach threshers"
+          },
+          {
+            "name": "mach_threshing_sledges_dikani",
+            "type": "integer",
+            "title": "Mach threshing sledges dikani"
+          },
+          {
+            "name": "mach_winnowers",
+            "type": "integer",
+            "title": "Mach winnowers"
+          },
+          {
+            "name": "mach_trieurs",
+            "type": "integer",
+            "title": "Mach trieurs"
+          },
+          {
+            "name": "mach_corn_shellers",
+            "type": "integer",
+            "title": "Mach corn shellers"
+          },
+          {
+            "name": "mach_cream_separators",
+            "type": "integer",
+            "title": "Mach cream separators"
+          },
+          {
+            "name": "mach_sprayers",
+            "type": "integer",
+            "title": "Mach sprayers"
+          },
+          {
+            "name": "mach_other",
+            "type": "integer",
+            "title": "Mach other"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 48
+    },
+    {
+      "name": "03_subnational_regions_education_01_ottoman_macedonia_thrace_1893_1896",
+      "path": "datasets/03_subnational_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "school_year",
+            "type": "string",
+            "title": "School year"
+          },
+          {
+            "name": "vilayet_bg",
+            "type": "string",
+            "title": "Vilayet bg"
+          },
+          {
+            "name": "vilayet_en",
+            "type": "string",
+            "title": "Vilayet en"
+          },
+          {
+            "name": "school_level",
+            "type": "string",
+            "title": "School level"
+          },
+          {
+            "name": "schools_boys",
+            "type": "integer",
+            "title": "Schools boys"
+          },
+          {
+            "name": "schools_girls",
+            "type": "integer",
+            "title": "Schools girls"
+          },
+          {
+            "name": "schools_mixed",
+            "type": "integer",
+            "title": "Schools mixed"
+          },
+          {
+            "name": "schools_total",
+            "type": "integer",
+            "title": "Schools total"
+          },
+          {
+            "name": "enrolled_kindergarten_m",
+            "type": "integer",
+            "title": "Enrolled kindergarten m"
+          },
+          {
+            "name": "enrolled_kindergarten_f",
+            "type": "integer",
+            "title": "Enrolled kindergarten f"
+          },
+          {
+            "name": "enrolled_grade1_m",
+            "type": "integer",
+            "title": "Enrolled grade1 m"
+          },
+          {
+            "name": "enrolled_grade1_f",
+            "type": "integer",
+            "title": "Enrolled grade1 f"
+          },
+          {
+            "name": "enrolled_grade2_m",
+            "type": "integer",
+            "title": "Enrolled grade2 m"
+          },
+          {
+            "name": "enrolled_grade2_f",
+            "type": "integer",
+            "title": "Enrolled grade2 f"
+          },
+          {
+            "name": "enrolled_grade3_m",
+            "type": "integer",
+            "title": "Enrolled grade3 m"
+          },
+          {
+            "name": "enrolled_grade3_f",
+            "type": "integer",
+            "title": "Enrolled grade3 f"
+          },
+          {
+            "name": "enrolled_grade4_m",
+            "type": "integer",
+            "title": "Enrolled grade4 m"
+          },
+          {
+            "name": "enrolled_grade4_f",
+            "type": "integer",
+            "title": "Enrolled grade4 f"
+          },
+          {
+            "name": "enrolled_total_m",
+            "type": "integer",
+            "title": "Enrolled total m"
+          },
+          {
+            "name": "enrolled_total_f",
+            "type": "integer",
+            "title": "Enrolled total f"
+          },
+          {
+            "name": "enrolled_total",
+            "type": "integer",
+            "title": "Enrolled total"
+          },
+          {
+            "name": "examined_kindergarten_m",
+            "type": "integer",
+            "title": "Examined kindergarten m"
+          },
+          {
+            "name": "examined_kindergarten_f",
+            "type": "integer",
+            "title": "Examined kindergarten f"
+          },
+          {
+            "name": "examined_grade1_m",
+            "type": "integer",
+            "title": "Examined grade1 m"
+          },
+          {
+            "name": "examined_grade1_f",
+            "type": "integer",
+            "title": "Examined grade1 f"
+          },
+          {
+            "name": "examined_grade2_m",
+            "type": "integer",
+            "title": "Examined grade2 m"
+          },
+          {
+            "name": "examined_grade2_f",
+            "type": "integer",
+            "title": "Examined grade2 f"
+          },
+          {
+            "name": "examined_grade3_m",
+            "type": "integer",
+            "title": "Examined grade3 m"
+          },
+          {
+            "name": "examined_grade3_f",
+            "type": "integer",
+            "title": "Examined grade3 f"
+          },
+          {
+            "name": "examined_grade4_m",
+            "type": "integer",
+            "title": "Examined grade4 m"
+          },
+          {
+            "name": "examined_grade4_f",
+            "type": "integer",
+            "title": "Examined grade4 f"
+          },
+          {
+            "name": "examined_total_m",
+            "type": "integer",
+            "title": "Examined total m"
+          },
+          {
+            "name": "examined_total_f",
+            "type": "integer",
+            "title": "Examined total f"
+          },
+          {
+            "name": "examined_total",
+            "type": "integer",
+            "title": "Examined total"
+          },
+          {
+            "name": "teachers_m",
+            "type": "integer",
+            "title": "Teachers m"
+          },
+          {
+            "name": "teachers_f",
+            "type": "integer",
+            "title": "Teachers f"
+          },
+          {
+            "name": "teachers_total",
+            "type": "integer",
+            "title": "Teachers total"
+          },
+          {
+            "name": "source_id",
+            "type": "string",
+            "title": "Source id"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "title": "Source pages"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 30
+    },
+    {
+      "name": "03_subnational_regions_households_01_budgets_16_okruzi_1925",
+      "path": "datasets/03_subnational_regions/tables/households_01_budgets_16_okruzi_1925.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "month",
+            "type": "string",
+            "title": "Month"
+          },
+          {
+            "name": "region_level",
+            "type": "string",
+            "title": "Region level"
+          },
+          {
+            "name": "region_bg",
+            "type": "string",
+            "title": "Region bg"
+          },
+          {
+            "name": "region_en",
+            "type": "string",
+            "title": "Region en"
+          },
+          {
+            "name": "category_group",
+            "type": "string",
+            "title": "Category group"
+          },
+          {
+            "name": "item_bg",
+            "type": "string",
+            "title": "Item bg"
+          },
+          {
+            "name": "item_en",
+            "type": "string",
+            "title": "Item en"
+          },
+          {
+            "name": "monthly_leva_per_household",
+            "type": "integer",
+            "title": "Monthly leva per household"
+          },
+          {
+            "name": "region_total_hh_leva",
+            "type": "integer",
+            "title": "Region total hh leva"
+          },
+          {
+            "name": "region_total_per_cu_leva",
+            "type": "number",
+            "title": "Region total per cu leva"
+          },
+          {
+            "name": "region_food_share_pct",
+            "type": "number",
+            "title": "Region food share pct"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_page",
+            "type": "string",
+            "title": "Source page"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 1232
+    },
+    {
+      "name": "03_subnational_regions_politics_01_elections_okrug_votes_1914_1923",
+      "path": "datasets/03_subnational_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "assembly",
+            "type": "string",
+            "title": "Assembly"
+          },
+          {
+            "name": "election_date",
+            "type": "string",
+            "title": "Election date"
+          },
+          {
+            "name": "okrug_bg",
+            "type": "string",
+            "title": "Okrug bg"
+          },
+          {
+            "name": "okrug_en",
+            "type": "string",
+            "title": "Okrug en"
+          },
+          {
+            "name": "party_code",
+            "type": "string",
+            "title": "Party code"
+          },
+          {
+            "name": "party_bg",
+            "type": "string",
+            "title": "Party bg"
+          },
+          {
+            "name": "party_en",
+            "type": "string",
+            "title": "Party en"
+          },
+          {
+            "name": "party_family",
+            "type": "string",
+            "title": "Party family"
+          },
+          {
+            "name": "votes",
+            "type": "integer",
+            "title": "Votes"
+          },
+          {
+            "name": "okrug_total_valid_votes",
+            "type": "integer",
+            "title": "Okrug total valid votes"
+          },
+          {
+            "name": "vote_share_pct",
+            "type": "number",
+            "title": "Vote share pct"
+          },
+          {
+            "name": "seats_primary_quotient",
+            "type": "integer",
+            "title": "Seats primary quotient"
+          },
+          {
+            "name": "seats_supplementary",
+            "type": "integer",
+            "title": "Seats supplementary"
+          },
+          {
+            "name": "seats_total",
+            "type": "integer",
+            "title": "Seats total"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "title": "Source nsi id"
+          },
+          {
+            "name": "source_page",
+            "type": "string",
+            "title": "Source page"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "title": "Source note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 547
+    },
+    {
+      "name": "03_subnational_regions_region_crosswalk_1880_1934",
+      "path": "datasets/03_subnational_regions/tables/region_crosswalk_1880_1934.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "okrug_1888_1900_bg",
+            "type": "string",
+            "title": "Okrug 1888 1900 bg"
+          },
+          {
+            "name": "okrug_1888_1900_en",
+            "type": "string",
+            "title": "Okrug 1888 1900 en"
+          },
+          {
+            "name": "eastern_rumelia_dept_1880_1885",
+            "type": "string",
+            "title": "Eastern rumelia dept 1880 1885"
+          },
+          {
+            "name": "okrug_1901_1912_en",
+            "type": "string",
+            "title": "Okrug 1901 1912 en"
+          },
+          {
+            "name": "okrug_1920_1934_bg",
+            "type": "string",
+            "title": "Okrug 1920 1934 bg"
+          },
+          {
+            "name": "okrug_1920_1934_en",
+            "type": "string",
+            "title": "Okrug 1920 1934 en"
+          },
+          {
+            "name": "oblast_1934_bg",
+            "type": "string",
+            "title": "Oblast 1934 bg"
+          },
+          {
+            "name": "oblast_1934_en",
+            "type": "string",
+            "title": "Oblast 1934 en"
+          },
+          {
+            "name": "territory_regime_note",
+            "type": "string",
+            "title": "Territory regime note"
+          }
+        ],
+        "missingValues": [
+          ""
+        ]
+      },
+      "rowCount": 26
+    }
+  ]
+}

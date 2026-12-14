@@ -1,0 +1,20 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Vladimir Valovski, Sofia University "St. Kliment Ohridski"
+ORCID: https://orcid.org/0009-0000-6215-0707
+
+Scope of License & Public-Domain Source Carve-Out
+--------------------------------------------------
+This Creative Commons Attribution 4.0 International (CC BY 4.0) license applies
+exclusively to the curated tabular datasets (CSV, Excel, SPSS .sav, OWID/Gapminder
+derived exports), schemas (datapackage.json), verification/ETL scripts, and
+documentation authored for this repository.
+
+No original third-party page scans or facsimile images from the National
+Statistical Institute of Bulgaria (NSI) Digital Library are redistributed in this
+repository. The underlying historical publications (1880–1944) are official
+statistical publications of the Bulgarian State and remain in the public domain
+under Article 4 of the Bulgarian Copyright and Neighboring Rights Act (ЗАПСП),
+accessible directly at https://statlib.nsi.bg/bg via the source URLs in catalog.csv.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode

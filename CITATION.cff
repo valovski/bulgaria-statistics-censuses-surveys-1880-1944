@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset collection in academic research, please cite it using the metadata below."
+title: "Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+keywords:
+  - Bulgaria
+  - Kingdom of Bulgaria
+  - Eastern Rumelia
+  - Ottoman Macedonia
+  - 1880-1944
+  - Historical Statistics
+  - Historical Sociology
+  - Economic History
+  - Historical Demography
+  - Micro-Censuses
+  - Household Budgets
+  - Agrarian History
+  - Electoral History
+  - Cooperatives
+  - Open Research Data
+authors:
+  - family-names: "Valovski"
+    given-names: "Vladimir"
+    affiliation: 'Sofia University "St. Kliment Ohridski"'
+    orcid: "https://orcid.org/0009-0000-6215-0707"
+references:
+  - type: book
+    title: "Official Censuses, Thematic Monographs and Surveys of the General Directorate of Statistics of Bulgaria (1880–1944)"
+    authors:
+      - name: "General Directorate of Statistics of the Principality and Kingdom of Bulgaria (Главна дирекция на статистиката)"
+    publisher:
+      name: "State Printing House, Sofia"
+    url: "https://statlib.nsi.bg/bg"
