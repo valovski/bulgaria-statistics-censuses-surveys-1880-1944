@@ -2,7 +2,9 @@
 
 > **Documentation Status Note:** This methodology specification was drafted with LLM assistance based on the actual extraction pipeline executed in December 2026 and is undergoing final manual line-editing by the curator ahead of Zenodo v1.0.0 freezing and data paper submission.
 
-## 1. Visual Transcription Pipeline (0% Raw OCR for Numbers)
+## 1. Scope, Selection Criteria & Visual Transcription Pipeline (0% Raw OCR for Numbers)
+
+**Scope & AI-Assisted Table Selection Disclosure:** From the `535` digitized pre-1945 thematic monographs, censuses, and surveys in the NSI Digital Library (`1880–1944`), table selection followed an explicit two-stage triage (programmatic catalog inventory + visual inspection of bilingual Bulgarian–French Tables of Contents across candidate series, assisted by an LLM to prioritize high-utility series for historical sociology, demography, political history, and economic history; final inclusion/exclusion decisions validated by the curator). Accordingly, this archive is a **curated core research collection (`27` canonical CSVs from `48` primary monographs)** rather than an exhaustive digitization of every local ledger; full inclusion/exclusion rationale is documented in [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md) and [`../catalog.csv`](../catalog.csv).
 
 Historical Bulgarian statistical monographs (`1880–1944`) use archaic pre-1945 Cyrillic orthography (`ѣ`, `ѫ`, trailing `ъ`/`ь`), bilingual Bulgarian–French headers, dense multi-level spans, faint hairline dots/dashes, and variable letterpress ink density. Standard OCR engines introduce high digit-substitution rates (`3`/`8`, `5`/`6`, `0`/`6`) and column-shift errors on such tables.
 
@@ -40,6 +42,18 @@ Researchers using these monographs across `1880–1944` must account for five ma
 
 Canonical tables in `datasets/` remain 100% raw primary counts. Derived ratios, shares, Effective Number of Parties (`ENP`), per-1,000-farm mechanization indices, and cooperative survival curves are isolated in `exports/owid_gapminder/` and built transparently by `build_indicators.py`. Every derived indicator uses an **exact internal denominator** from the same primary source (e.g., proportional urban mortality `%` rather than dividing urban deaths by national population; bilateral trade `%` shares rather than unadjusted nominal currency across regimes).
 
-## 6. Planned Manual Blind Audit (Pre-Data-Paper Release)
+## 6. Cross-DOI Reconciliation with Companion Statistical Yearbooks Archive (`1880–1942`)
 
-Prior to freezing the formal Zenodo release for peer-reviewed data paper submission, the curator will execute a stratified random cell-level blind audit (`n = 300` cells drawn across all 3 layers against original NSI page renders, fixed seed) to report exact empirical cell-level accuracy and Wilson 95% confidence intervals.
+This monograph archive (DOI #2) is the direct companion to the 23-volume *Statistical Yearbooks* archive ([`valovski/bulgaria-statistics-1880-1942`](https://github.com/valovski/bulgaria-statistics-1880-1942), DOI `10.5281/zenodo.24783494`). Cross-repository reconciliation on overlapping historical domains confirms exact fidelity and explicitly distinguishes primary monograph revisions from retrospective Yearbook vintages:
+
+| Overlapping Domain | DOI #2 (Primary Monographs) | DOI #1 (Statistical Yearbooks) | Reconciliation Note |
+| :--- | :--- | :--- | :--- |
+| **1934 Census Total Population** | `6,077,939` (`3,053,893` M / `3,024,046` F; `census_01_1934_religion_language_education.csv`) | `6,077,939` (`3,053,893` M / `3,024,046` F; `census_03_age_urbanization_1880_1934.csv`) | **Exact match (`±0`)** to the single person. |
+| **1934 Households Total** | `1,284,993` (`365,059` Urban + `919,934` Rural; `census_03_households_religion_marital_1934.csv`) | `1,284,943` (`households_01_size_by_class_1934.csv`, `1942_Г34` p. 33) | Exact `-50` difference independently confirms the documented `1942_Г34` p. 33 original print typo (`336` vs. `386`). |
+| **1926 Farms (16 Okruzi)** | `750,613` farms, `42,910,815.6` dca (`economy_01_farms_machinery_16_okruzi_1926.csv`, **definitive** 1935 monograph `NSI010001189`) | `734,191` farms, `44,699,870.2` dca (`okruzi_03_socioeconomic_profile_1926_1930.csv`, `1931_Г23` **preliminary** 1926 vintage) | Authentic **definitive monograph vs. preliminary Yearbook vintage revision** (`+16,422` farms in final monograph); use DOI #2 for definitive 1926 agrarian totals. |
+| **1891–1905 Foreign Trade** | Exact single gold leva across 19 bilateral partners (`economy_01_trade_partners_1886_1905.csv`; e.g., 1895 imports `69,020,295`) | Rounded to `1,000` gold leva (`economy_06_foreign_trade_1891_1941.csv`; 1895 imports `69,020k`) | **Exact match** to the rounded thousand leva across all overlapping years (`1891–1905`). |
+| **1908–1923 Parliamentary Elections** | Party-level national votes & seats (`1908–1923`) + Okrug × party tallies (`1914–1923`) | Aggregate electorate, turnout & seats (`1903–1940`) | **Complementary granularity** (partisan fragmentation / ENP in DOI #2; long-run turnout in DOI #1). |
+
+## 7. Planned Manual Blind Audit (Pre-Data-Paper Release)
+
+Prior to freezing the formal Zenodo release for peer-reviewed data paper submission, the curator will execute a stratified random cell-level blind audit (`n = 300` independent, non-summing cells drawn across all 3 layers against original NSI page renders, `seed = 2026`) to report exact empirical cell-level accuracy, Clopper–Pearson 95% confidence intervals, and error profile in [`audit/README.md`](audit/README.md).

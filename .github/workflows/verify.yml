@@ -5,18 +5,66 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   verify:
+    name: Deterministic Verification (3,207 checks) & FAIR Integrity
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Run deterministic verification suite
+
+      - name: Run zero-dependency deterministic verification suite (3,207 checks)
         run: python datasets/verify_all.py
+
       - name: Re-run OWID/Gapminder derived indicator builder
         run: python exports/owid_gapminder/build_indicators.py
-      - name: Verify SHA256SUMS.txt
+
+      - name: Verify cryptographic SHA256SUMS.txt (64 files)
         run: sha256sum -c SHA256SUMS.txt
+
+      - name: Validate Frictionless datapackage.json, catalog, exports & zero third-party scan leaks
+        run: |
+          python - << 'EOF'
+          import csv, glob, json, os
+
+          # 1. Validate Frictionless datapackage.json (all 27 canonical CSVs)
+          with open("datapackage.json", encoding="utf-8") as f:
+              dp = json.load(f)
+          assert len(dp["resources"]) == 27, f"Expected 27 resources, got {len(dp['resources'])}"
+          for res in dp["resources"]:
+              path = res["path"]
+              assert os.path.exists(path), f"Missing CSV: {path}"
+              with open(path, encoding="utf-8", newline="") as cf:
+                  reader = csv.reader(cf)
+                  header = next(reader)
+                  nrows = sum(1 for _ in reader)
+              expected_cols = [fld["name"] for fld in res["schema"]["fields"]]
+              assert header == expected_cols, f"{path}: header mismatch"
+              assert nrows > 0, f"{path}: empty CSV"
+
+          # 2. Validate export counts & catalog
+          assert len(glob.glob("datasets/0*/spss/*.sav")) == 27
+          assert len(glob.glob("datasets/0*/*.xlsx")) == 3
+          assert os.path.exists("catalog.csv")
+          assert os.path.exists("datasets/spss_excel_format_manifest.csv")
+          assert os.path.exists("МЕТОДОЛОГИЯ.md")
+
+          # 3. Enforce zero redistributed third-party NSI images/PDFs
+          bad_ext = (".png", ".jpg", ".jpeg", ".gif", ".tif", ".tiff", ".bmp", ".pdf")
+          leaks = []
+          for root, _, files in os.walk("."):
+              if ".git" in root.split(os.sep):
+                  continue
+              for fn in files:
+                  if fn.lower().endswith(bad_ext):
+                      leaks.append(os.path.join(root, fn))
+          assert len(leaks) == 0, f"Forbidden image/PDF leak: {leaks}"
+          print("[OK] All 27 CSV schemas, 27 SPSS .sav, 3 Excel workbooks, catalog, BG methodology & zero-image policy verified!")
+          EOF

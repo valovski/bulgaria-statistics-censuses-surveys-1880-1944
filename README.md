@@ -100,7 +100,7 @@ gap <- load_gapminder_subnational()
 
 ## Documentation & Format Guides
 
-- **Methodological & Archival Docs:** [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`datasets/audit/README.md`](datasets/audit/README.md)
+- **Methodological & Archival Docs:** [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (English) · [`МЕТОДОЛОГИЯ.md`](МЕТОДОЛОГИЯ.md) (Български) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`datasets/audit/README.md`](datasets/audit/README.md)
 - **Software & Format User Guides:** [`datasets/README_SPSS.md`](datasets/README_SPSS.md) (weighting, panel-filter rules & DDI labels across all 27 `.sav` files) · [`datasets/README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md) (CSV, 3 Excel workbooks, R, Python & Frictionless) · [`exports/owid_gapminder/README_GAPMINDER.md`](exports/owid_gapminder/README_GAPMINDER.md) · [`datasets/spss_excel_format_manifest.csv`](datasets/spss_excel_format_manifest.csv)
 
 ---
