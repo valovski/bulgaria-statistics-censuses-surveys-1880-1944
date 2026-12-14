@@ -23,7 +23,7 @@ Summary of thematic, temporal, and geographic coverage across all **27 canonical
 | **L02** | `housing_01_urban_materials_utilities_1934.csv` | Urban Housing & Utilities | 1934 | Kingdom & Urban Bulgaria | 132 | 11 | `NSI010007969` |
 | **L02** | `justice_01_convicted_comparative_1910_1929.csv` | Criminal Justice | 1910–1911, 1920–1929 | Kingdom (5 Panels) | 636 | 12 | `NSI010001053` |
 | **L02** | `labor_01_industrial_workers_wages_1904_1909.csv` | Labor, Wages & Strikes | 1904, 1909 | Kingdom (12 Sectors + Panels) | 74 | 42 | `NSI010014049` |
-| **L02** | `military_02_conscript_height_exemptions_1911.csv` | Anthropometrics & Health | 1911 | Kingdom | 71 | 9 | `NSI010000466` |
+| **L02** | `military_02_conscript_cohorts_detail_1897_1911.csv` | Anthropometrics & Health | 1911 | Kingdom | 1,362 | 9 | `NSI010000466` |
 | **L03** | `region_crosswalk_1880_1934.csv` | Admin Geography | 1880–1934 | 6 ER Depts → 22 → 12 → 16 → 7 | 26 | 9 | Official NSI census series |
 | **L03** | `demography_01_eastern_rumelia_okruzi_1880_1885.csv` | Pre-Unification Census | 1880, 1885 | Eastern Rumelia (28–29 Okolii) | 57 | 34 | `NSI010000002`, `NSI010000033` |
 | **L03** | `census_01_okruzi_1888_1900_comparative.csv` | Harmonized Regional Census | 1887, 1892, 1900 | 12 Harmonized Okruzi | 36 | 33 | `NSI010000284` |
@@ -32,4 +32,4 @@ Summary of thematic, temporal, and geographic coverage across all **27 canonical
 | **L03** | `economy_01_farms_machinery_16_okruzi_1926.csv` | Regional Agriculture | 1926 | 16 Interwar Okruzi (U/R/Total) | 48 | 45 | `NSI010001058` |
 | **L03** | `politics_01_elections_okrug_votes_1914_1923.csv` | Electoral Geography | 1914, 1919, 1920, Apr/Nov 1923 | 14–16 Okruzi × Parties | 547 | 17 | `NSI010000744`, `702`, `745` |
 
-**Total:** `27` canonical CSVs · `5,829` data rows · `91,257` cells · `48` distinct NSI source monographs.
+**Total:** `27` canonical CSVs · `7,120` data rows · `102,876` cells · `48` distinct NSI source monographs.

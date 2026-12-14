@@ -11,7 +11,7 @@ Every canonical row in `datasets/` includes explicit provenance columns (`source
 1. Look up the NSI identifier (`NSI01000xxxx`) in [`../../catalog.csv`](../../catalog.csv).
 2. Open the direct NSI Digital Library link (`https://statlib.nsi.bg/bg/lister.php?iid=NSI01000xxxx`).
 3. Navigate to the printed page number cited in the row's `source_pages` column.
-4. Run `python datasets/verify_all.py` locally to reproduce all `3,207` deterministic arithmetic, structural, missingness, and cross-layer checks (`0` errors, `15` documented original printing quirks).
+4. Run `python datasets/verify_all.py` locally to reproduce all `3,308` deterministic arithmetic, structural, missingness, and cross-layer checks (`0` errors, `17` documented original printing quirks).
 
 ## Planned Stratified Blind Audit Log
 

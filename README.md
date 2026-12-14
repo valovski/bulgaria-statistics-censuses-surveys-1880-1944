@@ -14,9 +14,9 @@ Designed as **DOI #2** of the three-part *Bulgarian Historical Statistics Archiv
 | :--- | :--- |
 | **Time Span** | `1880–1944` (Principality of Bulgaria, Eastern Rumelia, Ottoman Macedonia & Thrace, Kingdom of Bulgaria) |
 | **Canonical CSV Tables** | **27** UTF-8 (no BOM, LF) CSVs across **3 Unit-of-Analysis layers** |
-| **Total Structured Data** | **5,829** data rows · **91,257** cells |
+| **Total Structured Data** | **7,120** data rows · **102,876** cells |
 | **Primary Source Monographs** | **48** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
-| **Deterministic Verification** | **`3,207` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
+| **Deterministic Verification** | **`3,308` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
 | **Confirmed Source Quirks** | **15** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
 | **Distribution Formats** | Canonical CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v1.0.0`) |
 | **License** | **CC BY 4.0** (curated datasets, schemas, scripts & docs; original NSI volumes remain public domain under Bulgarian Copyright Act Art. 4) |
@@ -49,7 +49,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 10. `housing_01_urban_materials_utilities_1934.csv` — 1934 Buildings & Housing Census (`2,043,122` national / `345,483` urban buildings by stories, era, wall material, water/sewer/electricity, rooms & residents)
 11. `justice_01_convicted_comparative_1910_1929.csv` — Comparative Criminal Statistics (`1910, 1911, 1920–1929`: offenses, education, religion, nationality & sentences incl. 1925 death sentences)
 12. `labor_01_industrial_workers_wages_1904_1909.csv` — 1909 Industrial Workers Survey (`12,918` workers: daily wage bills, M/F pay gap, literacy, working hours, child labor `≤15`, strikes)
-13. `military_02_conscript_height_exemptions_1911.csv` — 1911 Conscript anthropometric height distribution (`cm`) & medical exemption causes
+13. `military_02_conscript_cohorts_detail_1897_1911.csv` — 14 Conscription Cohorts (`1897–1900`, `1902–1911`; `N = 493,864` fit): 1-cm height distributions, military branches, deferrals, medical exemptions, education, occupation & marital status (`1,362` rows)
 
 ### Layer 03 — Subnational Regions & Crosswalk (`datasets/03_subnational_regions/tables/`, 7 CSVs)
 1. `region_crosswalk_1880_1934.csv` — Administrative boundary crosswalk harmonizing Eastern Rumelia (`1880–1885`), 22 early Okruzi, 12 Okruzi (`1901–1912`), 16 Interwar Okruzi (`1920–1934`), and 7 Oblasti (`1934`)
@@ -65,7 +65,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 ## Derived OWID / Gapminder Exports (`exports/owid_gapminder/`)
 
 To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-play normalized indicators for visualization and cross-regional comparison, [`exports/owid_gapminder/build_indicators.py`](exports/owid_gapminder/build_indicators.py) deterministically computes:
-- `indicators_national_owid.csv` — `44` years × `28` inflation- and denominator-safe indicators (`Bulgaria`, `BGR`)
+- `indicators_national_owid.csv` — `44` years × `31` inflation- and denominator-safe indicators (`Bulgaria`, `BGR`)
 - `indicators_subnational_gapminder.csv` — `112` `(region, year)` subnational bubble-chart rows (`1887–1926`)
 - `indicators_cooperatives_survival_1890_1942.csv` — `132` 52-year cooperative survival rows by sector & foundation cohort
 - `indicators_metadata.csv` — exact formulas, denominators, units & boundary/regime caveats
@@ -75,7 +75,7 @@ To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-pla
 ## Quick Start
 
 ```bash
-# Verify all 27 canonical CSVs (3,207 deterministic checks, 0 errors)
+# Verify all 27 canonical CSVs (3,308 deterministic checks, 0 errors)
 python datasets/verify_all.py
 
 # Regenerate OWID / Gapminder derived indicators

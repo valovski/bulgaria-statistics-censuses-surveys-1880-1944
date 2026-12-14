@@ -2,7 +2,6 @@
   "profile": "tabular-data-package",
   "name": "bulgaria-statistics-monographs-1880-1944",
   "title": "Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880-1944)",
-  "description": "Curated, deterministically verified historical micro-census and thematic monograph archive (27 canonical CSV tables, 5,829 rows, 91,257 cells across 3 unit-of-analysis layers) extracted visually (0% raw OCR for numbers) from original NSI Digital Library monographs (1880-1944).",
   "version": "1.0.0",
   "licenses": [
     {
@@ -19,4192 +18,4151 @@
       "path": "https://orcid.org/0009-0000-6215-0707"
     }
   ],
-  "keywords": [
-    "Bulgaria",
-    "Kingdom of Bulgaria",
-    "Eastern Rumelia",
-    "Ottoman Macedonia",
-    "1880-1944",
-    "Historical Statistics",
-    "Micro-Censuses",
-    "Household Budgets",
-    "Agrarian History",
-    "Elections",
-    "Cooperatives",
-    "FAIR Data"
-  ],
   "resources": [
     {
-      "name": "01_national_time_series_demography_01_orthodox_divorces_1886_1900",
+      "name": "demography_01_orthodox_divorces_1886_1900",
       "path": "datasets/01_national_time_series/tables/demography_01_orthodox_divorces_1886_1900.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 15,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "divorces_urban",
             "type": "integer",
-            "title": "Divorces urban"
+            "description": "Divorces urban"
           },
           {
             "name": "divorces_rural",
             "type": "integer",
-            "title": "Divorces rural"
+            "description": "Divorces rural"
           },
           {
             "name": "divorces_total",
             "type": "integer",
-            "title": "Divorces total"
+            "description": "Divorces total"
           },
           {
             "name": "prior_bachelor_maiden",
             "type": "integer",
-            "title": "Prior bachelor maiden"
+            "description": "Prior bachelor maiden"
           },
           {
             "name": "prior_bachelor_widow",
             "type": "integer",
-            "title": "Prior bachelor widow"
+            "description": "Prior bachelor widow"
           },
           {
             "name": "prior_widower_maiden",
             "type": "integer",
-            "title": "Prior widower maiden"
+            "description": "Prior widower maiden"
           },
           {
             "name": "prior_widower_widow",
             "type": "integer",
-            "title": "Prior widower widow"
+            "description": "Prior widower widow"
           },
           {
             "name": "children_0",
             "type": "integer",
-            "title": "Children 0"
+            "description": "Children 0"
           },
           {
             "name": "children_1",
             "type": "integer",
-            "title": "Children 1"
+            "description": "Children 1"
           },
           {
             "name": "children_2",
             "type": "integer",
-            "title": "Children 2"
+            "description": "Children 2"
           },
           {
             "name": "children_3",
             "type": "integer",
-            "title": "Children 3"
+            "description": "Children 3"
           },
           {
             "name": "children_4",
             "type": "integer",
-            "title": "Children 4"
+            "description": "Children 4"
           },
           {
             "name": "children_5",
             "type": "integer",
-            "title": "Children 5"
+            "description": "Children 5"
           },
           {
             "name": "children_over5",
             "type": "integer",
-            "title": "Children over5"
+            "description": "Children over5"
           },
           {
             "name": "children_unknown",
             "type": "integer",
-            "title": "Children unknown"
+            "description": "Children unknown"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           },
           {
             "name": "source_ref",
             "type": "string",
-            "title": "Source ref"
+            "description": "Source ref"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 15
+      }
     },
     {
-      "name": "01_national_time_series_demography_02_emigration_religion_dest_1893_1902",
+      "name": "demography_02_emigration_religion_dest_1893_1902",
       "path": "datasets/01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 10,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "families_n",
             "type": "integer",
-            "title": "Families n"
+            "description": "Families n"
           },
           {
             "name": "emigrants_male",
             "type": "integer",
-            "title": "Emigrants male"
+            "description": "Emigrants male"
           },
           {
             "name": "emigrants_female",
             "type": "integer",
-            "title": "Emigrants female"
+            "description": "Emigrants female"
           },
           {
             "name": "emigrants_total",
             "type": "integer",
-            "title": "Emigrants total"
+            "description": "Emigrants total"
           },
           {
             "name": "rel_orthodox",
             "type": "integer",
-            "title": "Rel orthodox"
+            "description": "Rel orthodox"
           },
           {
             "name": "rel_muslim",
             "type": "integer",
-            "title": "Rel muslim"
+            "description": "Rel muslim"
           },
           {
             "name": "rel_jewish",
             "type": "integer",
-            "title": "Rel jewish"
+            "description": "Rel jewish"
           },
           {
             "name": "rel_armenian_gregorian",
             "type": "integer",
-            "title": "Rel armenian gregorian"
+            "description": "Rel armenian gregorian"
           },
           {
             "name": "rel_catholic",
             "type": "integer",
-            "title": "Rel catholic"
+            "description": "Rel catholic"
           },
           {
             "name": "rel_protestant",
             "type": "integer",
-            "title": "Rel protestant"
+            "description": "Rel protestant"
           },
           {
             "name": "dest_turkey_male",
             "type": "integer",
-            "title": "Dest turkey male"
+            "description": "Dest turkey male"
           },
           {
             "name": "dest_turkey_female",
             "type": "integer",
-            "title": "Dest turkey female"
+            "description": "Dest turkey female"
           },
           {
             "name": "dest_serbia_male",
             "type": "integer",
-            "title": "Dest serbia male"
+            "description": "Dest serbia male"
           },
           {
             "name": "dest_serbia_female",
             "type": "integer",
-            "title": "Dest serbia female"
+            "description": "Dest serbia female"
           },
           {
             "name": "dest_romania_male",
             "type": "integer",
-            "title": "Dest romania male"
+            "description": "Dest romania male"
           },
           {
             "name": "dest_romania_female",
             "type": "integer",
-            "title": "Dest romania female"
+            "description": "Dest romania female"
           },
           {
             "name": "dest_austria_hungary_male",
             "type": "integer",
-            "title": "Dest austria hungary male"
+            "description": "Dest austria hungary male"
           },
           {
             "name": "dest_austria_hungary_female",
             "type": "integer",
-            "title": "Dest austria hungary female"
+            "description": "Dest austria hungary female"
           },
           {
             "name": "dest_other_male",
             "type": "integer",
-            "title": "Dest other male"
+            "description": "Dest other male"
           },
           {
             "name": "dest_other_female",
             "type": "integer",
-            "title": "Dest other female"
+            "description": "Dest other female"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           },
           {
             "name": "source_ref",
             "type": "string",
-            "title": "Source ref"
+            "description": "Source ref"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 10
+      }
     },
     {
-      "name": "01_national_time_series_economy_01_trade_partners_1886_1905",
+      "name": "economy_01_trade_partners_1886_1905",
       "path": "datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 20,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "imports_total_leva",
             "type": "integer",
-            "title": "Imports total leva"
+            "description": "Imports total (leva)"
           },
           {
             "name": "exports_total_leva",
             "type": "integer",
-            "title": "Exports total leva"
+            "description": "Exports total (leva)"
           },
           {
             "name": "trade_balance_leva",
             "type": "integer",
-            "title": "Trade balance leva"
+            "description": "Trade balance (leva)"
           },
           {
             "name": "imports_austria_hungary_leva",
             "type": "integer",
-            "title": "Imports austria hungary leva"
+            "description": "Imports austria hungary (leva)"
           },
           {
             "name": "imports_uk_leva",
             "type": "integer",
-            "title": "Imports uk leva"
+            "description": "Imports uk (leva)"
           },
           {
             "name": "imports_germany_leva",
             "type": "integer",
-            "title": "Imports germany leva"
+            "description": "Imports germany (leva)"
           },
           {
             "name": "imports_turkey_leva",
             "type": "integer",
-            "title": "Imports turkey leva"
+            "description": "Imports turkey (leva)"
           },
           {
             "name": "imports_france_leva",
             "type": "integer",
-            "title": "Imports france leva"
+            "description": "Imports france (leva)"
           },
           {
             "name": "imports_italy_leva",
             "type": "integer",
-            "title": "Imports italy leva"
+            "description": "Imports italy (leva)"
           },
           {
             "name": "imports_russia_leva",
             "type": "integer",
-            "title": "Imports russia leva"
+            "description": "Imports russia (leva)"
           },
           {
             "name": "imports_romania_leva",
             "type": "integer",
-            "title": "Imports romania leva"
+            "description": "Imports romania (leva)"
           },
           {
             "name": "imports_belgium_leva",
             "type": "integer",
-            "title": "Imports belgium leva"
+            "description": "Imports belgium (leva)"
           },
           {
             "name": "imports_serbia_leva",
             "type": "integer",
-            "title": "Imports serbia leva"
+            "description": "Imports serbia (leva)"
           },
           {
             "name": "imports_switzerland_leva",
             "type": "integer",
-            "title": "Imports switzerland leva"
+            "description": "Imports switzerland (leva)"
           },
           {
             "name": "imports_greece_leva",
             "type": "integer",
-            "title": "Imports greece leva"
+            "description": "Imports greece (leva)"
           },
           {
             "name": "imports_usa_leva",
             "type": "integer",
-            "title": "Imports usa leva"
+            "description": "Imports usa (leva)"
           },
           {
             "name": "imports_netherlands_leva",
             "type": "integer",
-            "title": "Imports netherlands leva"
+            "description": "Imports netherlands (leva)"
           },
           {
             "name": "imports_sweden_norway_leva",
             "type": "integer",
-            "title": "Imports sweden norway leva"
+            "description": "Imports sweden norway (leva)"
           },
           {
             "name": "imports_spain_leva",
             "type": "integer",
-            "title": "Imports spain leva"
+            "description": "Imports spain (leva)"
           },
           {
             "name": "imports_egypt_leva",
             "type": "integer",
-            "title": "Imports egypt leva"
+            "description": "Imports egypt (leva)"
           },
           {
             "name": "imports_crete_leva",
             "type": "integer",
-            "title": "Imports crete leva"
+            "description": "Imports crete (leva)"
           },
           {
             "name": "imports_other_countries_leva",
             "type": "integer",
-            "title": "Imports other countries leva"
+            "description": "Imports other countries (leva)"
           },
           {
             "name": "exports_austria_hungary_leva",
             "type": "integer",
-            "title": "Exports austria hungary leva"
+            "description": "Exports austria hungary (leva)"
           },
           {
             "name": "exports_uk_leva",
             "type": "integer",
-            "title": "Exports uk leva"
+            "description": "Exports uk (leva)"
           },
           {
             "name": "exports_germany_leva",
             "type": "integer",
-            "title": "Exports germany leva"
+            "description": "Exports germany (leva)"
           },
           {
             "name": "exports_turkey_leva",
             "type": "integer",
-            "title": "Exports turkey leva"
+            "description": "Exports turkey (leva)"
           },
           {
             "name": "exports_france_leva",
             "type": "integer",
-            "title": "Exports france leva"
+            "description": "Exports france (leva)"
           },
           {
             "name": "exports_italy_leva",
             "type": "integer",
-            "title": "Exports italy leva"
+            "description": "Exports italy (leva)"
           },
           {
             "name": "exports_russia_leva",
             "type": "integer",
-            "title": "Exports russia leva"
+            "description": "Exports russia (leva)"
           },
           {
             "name": "exports_romania_leva",
             "type": "integer",
-            "title": "Exports romania leva"
+            "description": "Exports romania (leva)"
           },
           {
             "name": "exports_belgium_leva",
             "type": "integer",
-            "title": "Exports belgium leva"
+            "description": "Exports belgium (leva)"
           },
           {
             "name": "exports_serbia_leva",
             "type": "integer",
-            "title": "Exports serbia leva"
+            "description": "Exports serbia (leva)"
           },
           {
             "name": "exports_switzerland_leva",
             "type": "integer",
-            "title": "Exports switzerland leva"
+            "description": "Exports switzerland (leva)"
           },
           {
             "name": "exports_greece_leva",
             "type": "integer",
-            "title": "Exports greece leva"
+            "description": "Exports greece (leva)"
           },
           {
             "name": "exports_usa_leva",
             "type": "integer",
-            "title": "Exports usa leva"
+            "description": "Exports usa (leva)"
           },
           {
             "name": "exports_netherlands_leva",
             "type": "integer",
-            "title": "Exports netherlands leva"
+            "description": "Exports netherlands (leva)"
           },
           {
             "name": "exports_sweden_norway_leva",
             "type": "integer",
-            "title": "Exports sweden norway leva"
+            "description": "Exports sweden norway (leva)"
           },
           {
             "name": "exports_spain_leva",
             "type": "integer",
-            "title": "Exports spain leva"
+            "description": "Exports spain (leva)"
           },
           {
             "name": "exports_egypt_leva",
             "type": "integer",
-            "title": "Exports egypt leva"
+            "description": "Exports egypt (leva)"
           },
           {
             "name": "exports_crete_leva",
             "type": "integer",
-            "title": "Exports crete leva"
+            "description": "Exports crete (leva)"
           },
           {
             "name": "exports_other_countries_leva",
             "type": "integer",
-            "title": "Exports other countries leva"
+            "description": "Exports other countries (leva)"
           },
           {
             "name": "exports_indeterminate_leva",
             "type": "integer",
-            "title": "Exports indeterminate leva"
+            "description": "Exports indeterminate (leva)"
           },
           {
             "name": "source_volume",
             "type": "string",
-            "title": "Source volume"
+            "description": "Primary NSI source monograph & printed page reference"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 20
+      }
     },
     {
-      "name": "01_national_time_series_economy_02_industry_output_1939_1944",
+      "name": "economy_02_industry_output_1939_1944",
       "path": "datasets/01_national_time_series/tables/economy_02_industry_output_1939_1944.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 6,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "mining_estab_total",
             "type": "integer",
-            "title": "Mining estab total"
+            "description": "Mining estab total"
           },
           {
             "name": "mining_estab_reporting",
             "type": "integer",
-            "title": "Mining estab reporting"
+            "description": "Mining estab reporting"
           },
           {
             "name": "mining_employed_total",
             "type": "integer",
-            "title": "Mining employed total"
+            "description": "Mining employed total"
           },
           {
             "name": "mining_employed_paid",
             "type": "integer",
-            "title": "Mining employed paid"
+            "description": "Mining employed paid"
           },
           {
             "name": "mining_workers_n",
             "type": "integer",
-            "title": "Mining workers n"
+            "description": "Mining workers n"
           },
           {
             "name": "mining_workdays",
             "type": "integer",
-            "title": "Mining workdays"
+            "description": "Mining workdays"
           },
           {
             "name": "mining_payroll_total_1000_lv",
             "type": "integer",
-            "title": "Mining payroll total 1000 lv"
+            "description": "Mining payroll total 1000 lv"
           },
           {
             "name": "mining_payroll_workers_1000_lv",
             "type": "integer",
-            "title": "Mining payroll workers 1000 lv"
+            "description": "Mining payroll workers 1000 lv"
           },
           {
             "name": "mining_hp_primary",
             "type": "integer",
-            "title": "Mining hp primary"
+            "description": "Mining hp primary"
           },
           {
             "name": "mining_hp_electric",
             "type": "integer",
-            "title": "Mining hp electric"
+            "description": "Mining hp electric"
           },
           {
             "name": "mining_materials_1000_lv",
             "type": "integer",
-            "title": "Mining materials 1000 lv"
+            "description": "Mining materials 1000 lv"
           },
           {
             "name": "mining_fuel_1000_lv",
             "type": "integer",
-            "title": "Mining fuel 1000 lv"
+            "description": "Mining fuel 1000 lv"
           },
           {
             "name": "mining_elec_bought_1000_lv",
             "type": "integer",
-            "title": "Mining elec bought 1000 lv"
+            "description": "Mining elec bought 1000 lv"
           },
           {
             "name": "mining_output_1000_lv",
             "type": "integer",
-            "title": "Mining output 1000 lv"
+            "description": "Mining output 1000 lv"
           },
           {
             "name": "mining_sales_1000_lv",
             "type": "integer",
-            "title": "Mining sales 1000 lv"
+            "description": "Mining sales 1000 lv"
           },
           {
             "name": "manuf_estab_total",
             "type": "integer",
-            "title": "Manuf estab total"
+            "description": "Manuf estab total"
           },
           {
             "name": "manuf_estab_reporting",
             "type": "integer",
-            "title": "Manuf estab reporting"
+            "description": "Manuf estab reporting"
           },
           {
             "name": "manuf_employed_total",
             "type": "integer",
-            "title": "Manuf employed total"
+            "description": "Manuf employed total"
           },
           {
             "name": "manuf_employed_paid",
             "type": "integer",
-            "title": "Manuf employed paid"
+            "description": "Manuf employed paid"
           },
           {
             "name": "manuf_workers_n",
             "type": "integer",
-            "title": "Manuf workers n"
+            "description": "Manuf workers n"
           },
           {
             "name": "manuf_workdays",
             "type": "integer",
-            "title": "Manuf workdays"
+            "description": "Manuf workdays"
           },
           {
             "name": "manuf_payroll_total_1000_lv",
             "type": "integer",
-            "title": "Manuf payroll total 1000 lv"
+            "description": "Manuf payroll total 1000 lv"
           },
           {
             "name": "manuf_payroll_workers_1000_lv",
             "type": "integer",
-            "title": "Manuf payroll workers 1000 lv"
+            "description": "Manuf payroll workers 1000 lv"
           },
           {
             "name": "manuf_hp_primary",
             "type": "integer",
-            "title": "Manuf hp primary"
+            "description": "Manuf hp primary"
           },
           {
             "name": "manuf_hp_electric",
             "type": "integer",
-            "title": "Manuf hp electric"
+            "description": "Manuf hp electric"
           },
           {
             "name": "manuf_materials_1000_lv",
             "type": "integer",
-            "title": "Manuf materials 1000 lv"
+            "description": "Manuf materials 1000 lv"
           },
           {
             "name": "manuf_fuel_1000_lv",
             "type": "integer",
-            "title": "Manuf fuel 1000 lv"
+            "description": "Manuf fuel 1000 lv"
           },
           {
             "name": "manuf_elec_bought_1000_lv",
             "type": "integer",
-            "title": "Manuf elec bought 1000 lv"
+            "description": "Manuf elec bought 1000 lv"
           },
           {
             "name": "manuf_output_1000_lv",
             "type": "integer",
-            "title": "Manuf output 1000 lv"
+            "description": "Manuf output 1000 lv"
           },
           {
             "name": "manuf_sales_1000_lv",
             "type": "integer",
-            "title": "Manuf sales 1000 lv"
+            "description": "Manuf sales 1000 lv"
           },
           {
             "name": "total_estab_calc",
             "type": "integer",
-            "title": "Total estab calc"
+            "description": "Total estab calc"
           },
           {
             "name": "total_estab_reporting_calc",
             "type": "integer",
-            "title": "Total estab reporting calc"
+            "description": "Total estab reporting calc"
           },
           {
             "name": "total_employed_calc",
             "type": "integer",
-            "title": "Total employed calc"
+            "description": "Total employed calc"
           },
           {
             "name": "total_employed_paid_calc",
             "type": "integer",
-            "title": "Total employed paid calc"
+            "description": "Total employed paid calc"
           },
           {
             "name": "total_workers_calc",
             "type": "integer",
-            "title": "Total workers calc"
+            "description": "Total workers calc"
           },
           {
             "name": "total_workdays_calc",
             "type": "integer",
-            "title": "Total workdays calc"
+            "description": "Total workdays calc"
           },
           {
             "name": "total_payroll_1000_lv_calc",
             "type": "integer",
-            "title": "Total payroll 1000 lv calc"
+            "description": "Total payroll 1000 lv calc"
           },
           {
             "name": "total_payroll_workers_1000_lv_calc",
             "type": "integer",
-            "title": "Total payroll workers 1000 lv calc"
+            "description": "Total payroll workers 1000 lv calc"
           },
           {
             "name": "total_hp_primary_calc",
             "type": "integer",
-            "title": "Total hp primary calc"
+            "description": "Total hp primary calc"
           },
           {
             "name": "total_hp_electric_calc",
             "type": "integer",
-            "title": "Total hp electric calc"
+            "description": "Total hp electric calc"
           },
           {
             "name": "total_materials_1000_lv_calc",
             "type": "integer",
-            "title": "Total materials 1000 lv calc"
+            "description": "Total materials 1000 lv calc"
           },
           {
             "name": "total_fuel_1000_lv_calc",
             "type": "integer",
-            "title": "Total fuel 1000 lv calc"
+            "description": "Total fuel 1000 lv calc"
           },
           {
             "name": "total_elec_bought_1000_lv_calc",
             "type": "integer",
-            "title": "Total elec bought 1000 lv calc"
+            "description": "Total elec bought 1000 lv calc"
           },
           {
             "name": "total_output_1000_lv_calc",
             "type": "integer",
-            "title": "Total output 1000 lv calc"
+            "description": "Total output 1000 lv calc"
           },
           {
             "name": "total_sales_1000_lv_calc",
             "type": "integer",
-            "title": "Total sales 1000 lv calc"
+            "description": "Total sales 1000 lv calc"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           },
           {
             "name": "source_ref",
             "type": "string",
-            "title": "Source ref"
+            "description": "Source ref"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 6
+      }
     },
     {
-      "name": "01_national_time_series_health_01_urban_causes_of_death_1927_1944",
+      "name": "health_01_urban_causes_of_death_1927_1944",
       "path": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 18,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "icd_revision",
             "type": "string",
-            "title": "Icd revision"
+            "description": "Icd revision"
           },
           {
             "name": "cities_covered",
             "type": "integer",
-            "title": "Cities covered"
+            "description": "Cities covered"
           },
           {
             "name": "deaths_total",
             "type": "integer",
-            "title": "Deaths total"
+            "description": "Urban deaths: total (deaths)"
           },
           {
             "name": "deaths_male",
             "type": "integer",
-            "title": "Deaths male"
+            "description": "Urban deaths: male (deaths)"
           },
           {
             "name": "deaths_female",
             "type": "integer",
-            "title": "Deaths female"
+            "description": "Urban deaths: female (deaths)"
           },
           {
             "name": "deaths_typhoid_paratyphoid",
             "type": "integer",
-            "title": "Deaths typhoid paratyphoid"
+            "description": "Urban deaths: typhoid paratyphoid (deaths)"
           },
           {
             "name": "deaths_typhus_exanthematic",
             "type": "integer",
-            "title": "Deaths typhus exanthematic"
+            "description": "Urban deaths: typhus exanthematic (deaths)"
           },
           {
             "name": "deaths_malaria",
             "type": "integer",
-            "title": "Deaths malaria"
+            "description": "Urban deaths: malaria (deaths)"
           },
           {
             "name": "deaths_measles",
             "type": "integer",
-            "title": "Deaths measles"
+            "description": "Urban deaths: measles (deaths)"
           },
           {
             "name": "deaths_scarlet_fever",
             "type": "integer",
-            "title": "Deaths scarlet fever"
+            "description": "Urban deaths: scarlet fever (deaths)"
           },
           {
             "name": "deaths_whooping_cough",
             "type": "integer",
-            "title": "Deaths whooping cough"
+            "description": "Urban deaths: whooping cough (deaths)"
           },
           {
             "name": "deaths_diphtheria",
             "type": "integer",
-            "title": "Deaths diphtheria"
+            "description": "Urban deaths: diphtheria (deaths)"
           },
           {
             "name": "deaths_influenza",
             "type": "integer",
-            "title": "Deaths influenza"
+            "description": "Urban deaths: influenza (deaths)"
           },
           {
             "name": "deaths_other_infectious_parasitic",
             "type": "integer",
-            "title": "Deaths other infectious parasitic"
+            "description": "Urban deaths: other infectious parasitic (deaths)"
           },
           {
             "name": "deaths_tb_respiratory",
             "type": "integer",
-            "title": "Deaths tb respiratory"
+            "description": "Urban deaths: tb respiratory (deaths)"
           },
           {
             "name": "deaths_tb_other",
             "type": "integer",
-            "title": "Deaths tb other"
+            "description": "Urban deaths: tb other (deaths)"
           },
           {
             "name": "deaths_cancer_malignant",
             "type": "integer",
-            "title": "Deaths cancer malignant"
+            "description": "Urban deaths: cancer malignant (deaths)"
           },
           {
             "name": "deaths_stroke_cerebral",
             "type": "integer",
-            "title": "Deaths stroke cerebral"
+            "description": "Urban deaths: stroke cerebral (deaths)"
           },
           {
             "name": "deaths_heart_diseases",
             "type": "integer",
-            "title": "Deaths heart diseases"
+            "description": "Urban deaths: heart diseases (deaths)"
           },
           {
             "name": "deaths_bronchitis",
             "type": "integer",
-            "title": "Deaths bronchitis"
+            "description": "Urban deaths: bronchitis (deaths)"
           },
           {
             "name": "deaths_pneumonia",
             "type": "integer",
-            "title": "Deaths pneumonia"
+            "description": "Urban deaths: pneumonia (deaths)"
           },
           {
             "name": "deaths_other_respiratory",
             "type": "integer",
-            "title": "Deaths other respiratory"
+            "description": "Urban deaths: other respiratory (deaths)"
           },
           {
             "name": "deaths_diarrhea_enteritis",
             "type": "integer",
-            "title": "Deaths diarrhea enteritis"
+            "description": "Urban deaths: diarrhea enteritis (deaths)"
           },
           {
             "name": "deaths_appendicitis",
             "type": "integer",
-            "title": "Deaths appendicitis"
+            "description": "Urban deaths: appendicitis (deaths)"
           },
           {
             "name": "deaths_nephritis",
             "type": "integer",
-            "title": "Deaths nephritis"
+            "description": "Urban deaths: nephritis (deaths)"
           },
           {
             "name": "deaths_maternal_puerperal",
             "type": "integer",
-            "title": "Deaths maternal puerperal"
+            "description": "Urban deaths: maternal puerperal (deaths)"
           },
           {
             "name": "deaths_congenital_prematurity",
             "type": "integer",
-            "title": "Deaths congenital prematurity"
+            "description": "Urban deaths: congenital prematurity (deaths)"
           },
           {
             "name": "deaths_senility",
             "type": "integer",
-            "title": "Deaths senility"
+            "description": "Urban deaths: senility (deaths)"
           },
           {
             "name": "deaths_suicides",
             "type": "integer",
-            "title": "Deaths suicides"
+            "description": "Urban deaths: suicides (deaths)"
           },
           {
             "name": "deaths_violent_homicide_accidental",
             "type": "integer",
-            "title": "Deaths violent homicide accidental"
+            "description": "Urban deaths: violent homicide accidental (deaths)"
           },
           {
             "name": "deaths_other_defined_diseases",
             "type": "integer",
-            "title": "Deaths other defined diseases"
+            "description": "Urban deaths: other defined diseases (deaths)"
           },
           {
             "name": "deaths_ill_defined_unspecified",
             "type": "integer",
-            "title": "Deaths ill defined unspecified"
+            "description": "Urban deaths: ill defined unspecified (deaths)"
           },
           {
             "name": "tb_respiratory_male",
             "type": "integer",
-            "title": "Tb respiratory male"
+            "description": "Tb respiratory male"
           },
           {
             "name": "tb_respiratory_female",
             "type": "integer",
-            "title": "Tb respiratory female"
+            "description": "Tb respiratory female"
           },
           {
             "name": "cancer_malignant_male",
             "type": "integer",
-            "title": "Cancer malignant male"
+            "description": "Cancer malignant male"
           },
           {
             "name": "cancer_malignant_female",
             "type": "integer",
-            "title": "Cancer malignant female"
+            "description": "Cancer malignant female"
           },
           {
             "name": "heart_diseases_male",
             "type": "integer",
-            "title": "Heart diseases male"
+            "description": "Heart diseases male"
           },
           {
             "name": "heart_diseases_female",
             "type": "integer",
-            "title": "Heart diseases female"
+            "description": "Heart diseases female"
           },
           {
             "name": "suicides_male",
             "type": "integer",
-            "title": "Suicides male"
+            "description": "Suicides male"
           },
           {
             "name": "suicides_female",
             "type": "integer",
-            "title": "Suicides female"
+            "description": "Suicides female"
           },
           {
             "name": "violent_homicide_accidental_male",
             "type": "integer",
-            "title": "Violent homicide accidental male"
+            "description": "Violent homicide accidental male"
           },
           {
             "name": "violent_homicide_accidental_female",
             "type": "integer",
-            "title": "Violent homicide accidental female"
+            "description": "Violent homicide accidental female"
           },
           {
             "name": "memo_syphilis",
             "type": "integer",
-            "title": "Memo syphilis"
+            "description": "Memo syphilis"
           },
           {
             "name": "memo_homicides",
             "type": "integer",
-            "title": "Memo homicides"
+            "description": "Memo homicides"
           },
           {
             "name": "memo_auto_accidents",
             "type": "integer",
-            "title": "Memo auto accidents"
+            "description": "Memo auto accidents"
           },
           {
             "name": "source_volume",
             "type": "string",
-            "title": "Source volume"
+            "description": "Primary NSI source monograph & printed page reference"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 18
+      }
     },
     {
-      "name": "01_national_time_series_military_01_conscription_cohorts_1897_1911",
+      "name": "military_01_conscription_cohorts_1897_1911",
       "path": "datasets/01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 15,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "cohort_roman",
             "type": "string",
-            "title": "Cohort roman"
+            "description": "Military conscription cohort number (Roman numerals)"
           },
           {
             "name": "conscripts_presented_total",
             "type": "integer",
-            "title": "Conscripts presented total"
+            "description": "Conscripts presented total"
           },
           {
             "name": "nat_bulgarians",
             "type": "integer",
-            "title": "Nat bulgarians"
+            "description": "Nat bulgarians"
           },
           {
             "name": "nat_turks",
             "type": "integer",
-            "title": "Nat turks"
+            "description": "Nat turks"
           },
           {
             "name": "nat_greeks",
             "type": "integer",
-            "title": "Nat greeks"
+            "description": "Nat greeks"
           },
           {
             "name": "nat_jews",
             "type": "integer",
-            "title": "Nat jews"
+            "description": "Nat jews"
           },
           {
             "name": "nat_armenians",
             "type": "integer",
-            "title": "Nat armenians"
+            "description": "Nat armenians"
           },
           {
             "name": "nat_roma",
             "type": "integer",
-            "title": "Nat roma"
+            "description": "Nat roma"
           },
           {
             "name": "nat_other_unknown",
             "type": "integer",
-            "title": "Nat other unknown"
+            "description": "Nat other unknown"
           },
           {
             "name": "bg_illiterate",
             "type": "integer",
-            "title": "Bg illiterate"
+            "description": "Bg illiterate"
           },
           {
             "name": "bg_literate",
             "type": "integer",
-            "title": "Bg literate"
+            "description": "Bg literate"
           },
           {
             "name": "turk_illiterate",
             "type": "integer",
-            "title": "Turk illiterate"
+            "description": "Turk illiterate"
           },
           {
             "name": "turk_literate",
             "type": "integer",
-            "title": "Turk literate"
+            "description": "Turk literate"
           },
           {
             "name": "greek_illiterate",
             "type": "integer",
-            "title": "Greek illiterate"
+            "description": "Greek illiterate"
           },
           {
             "name": "greek_literate",
             "type": "integer",
-            "title": "Greek literate"
+            "description": "Greek literate"
           },
           {
             "name": "jew_illiterate",
             "type": "integer",
-            "title": "Jew illiterate"
+            "description": "Jew illiterate"
           },
           {
             "name": "jew_literate",
             "type": "integer",
-            "title": "Jew literate"
+            "description": "Jew literate"
           },
           {
             "name": "armenian_illiterate",
             "type": "integer",
-            "title": "Armenian illiterate"
+            "description": "Armenian illiterate"
           },
           {
             "name": "armenian_literate",
             "type": "integer",
-            "title": "Armenian literate"
+            "description": "Armenian literate"
           },
           {
             "name": "roma_illiterate",
             "type": "integer",
-            "title": "Roma illiterate"
+            "description": "Roma illiterate"
           },
           {
             "name": "roma_literate",
             "type": "integer",
-            "title": "Roma literate"
+            "description": "Roma literate"
           },
           {
             "name": "other_illiterate",
             "type": "integer",
-            "title": "Other illiterate"
+            "description": "Other illiterate"
           },
           {
             "name": "other_literate",
             "type": "integer",
-            "title": "Other literate"
+            "description": "Other literate"
           },
           {
             "name": "literacy_unknown",
             "type": "integer",
-            "title": "Literacy unknown"
+            "description": "Literacy unknown"
           },
           {
             "name": "total_illiterate",
             "type": "integer",
-            "title": "Total illiterate"
+            "description": "Total illiterate"
           },
           {
             "name": "total_literate",
             "type": "integer",
-            "title": "Total literate"
+            "description": "Total literate"
           },
           {
             "name": "fit_regular",
             "type": "integer",
-            "title": "Fit regular"
+            "description": "Fit regular"
           },
           {
             "name": "fit_with_dispensation",
             "type": "integer",
-            "title": "Fit with dispensation"
+            "description": "Fit with dispensation"
           },
           {
             "name": "fit_total",
             "type": "integer",
-            "title": "Fit total"
+            "description": "Fit total"
           },
           {
             "name": "deferred_next_year",
             "type": "integer",
-            "title": "Deferred next year"
+            "description": "Deferred next year"
           },
           {
             "name": "exempt_permanent",
             "type": "integer",
-            "title": "Exempt permanent"
+            "description": "Exempt permanent"
           },
           {
             "name": "result_unknown",
             "type": "integer",
-            "title": "Result unknown"
+            "description": "Result unknown"
           },
           {
             "name": "bg_literacy_pct_calc",
             "type": "number",
-            "title": "Bg literacy pct calc"
+            "description": "Bg literacy pct calc"
           },
           {
             "name": "total_literacy_pct_calc",
             "type": "number",
-            "title": "Total literacy pct calc"
+            "description": "Total literacy pct calc"
           },
           {
             "name": "fit_pct_calc",
             "type": "number",
-            "title": "Fit pct calc"
+            "description": "Fit pct calc"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           },
           {
             "name": "source_ref",
             "type": "string",
-            "title": "Source ref"
+            "description": "Source ref"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 15
+      }
     },
     {
-      "name": "01_national_time_series_politics_01_elections_national_parties_1908_1923",
+      "name": "politics_01_elections_national_parties_1908_1923",
       "path": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 168,
       "schema": {
         "fields": [
           {
             "name": "election_year",
             "type": "integer",
-            "title": "Election year"
+            "description": "Election calendar year"
           },
           {
             "name": "election_date",
             "type": "string",
-            "title": "Election date"
+            "description": "Exact election date (ISO 8601 YYYY-MM-DD)"
           },
           {
             "name": "assembly",
             "type": "string",
-            "title": "Assembly"
+            "description": "Bulgarian National Assembly number (Roman numerals)"
           },
           {
             "name": "candidacy_type",
             "type": "string",
-            "title": "Candidacy type"
+            "description": "Candidacy type"
           },
           {
             "name": "party_bg",
             "type": "string",
-            "title": "Party bg"
+            "description": "Party (Bulgarian)"
           },
           {
             "name": "party_en",
             "type": "string",
-            "title": "Party en"
+            "description": "Party (English)"
           },
           {
             "name": "candidates_elected",
             "type": "integer",
-            "title": "Candidates elected"
+            "description": "Candidates elected"
           },
           {
             "name": "candidates_supplementary",
             "type": "integer",
-            "title": "Candidates supplementary"
+            "description": "Candidates supplementary"
           },
           {
             "name": "candidates_not_elected",
             "type": "integer",
-            "title": "Candidates not elected"
+            "description": "Candidates not elected"
           },
           {
             "name": "candidates_total",
             "type": "integer",
-            "title": "Candidates total"
+            "description": "Candidates total"
           },
           {
             "name": "votes_with_mandates",
             "type": "integer",
-            "title": "Votes with mandates"
+            "description": "Votes with mandates"
           },
           {
             "name": "votes_without_mandates",
             "type": "integer",
-            "title": "Votes without mandates"
+            "description": "Votes without mandates"
           },
           {
             "name": "votes_total",
             "type": "integer",
-            "title": "Votes total"
+            "description": "Votes total"
           },
           {
             "name": "source_volume",
             "type": "string",
-            "title": "Source volume"
+            "description": "Primary NSI source monograph & printed page reference"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 168
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_census_01_1934_religion_language_education",
+      "name": "census_01_1934_religion_language_education",
       "path": "datasets/02_structural_crosstabs_surveys/tables/census_01_1934_religion_language_education.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 621,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "scope",
             "type": "string",
-            "title": "Scope"
+            "description": "Geographic or institutional scope"
           },
           {
             "name": "age_group",
             "type": "string",
-            "title": "Age group"
+            "description": "Age group"
           },
           {
             "name": "language_bg",
             "type": "string",
-            "title": "Language bg"
+            "description": "Language (Bulgarian)"
           },
           {
             "name": "language_en",
             "type": "string",
-            "title": "Language en"
+            "description": "Language (English)"
           },
           {
             "name": "attribute_domain",
             "type": "string",
-            "title": "Attribute domain"
+            "description": "Attribute domain"
           },
           {
             "name": "attribute_bg",
             "type": "string",
-            "title": "Attribute bg"
+            "description": "Attribute (Bulgarian)"
           },
           {
             "name": "attribute_en",
             "type": "string",
-            "title": "Attribute en"
+            "description": "Attribute (English)"
           },
           {
             "name": "males",
             "type": "integer",
-            "title": "Males"
+            "description": "Males"
           },
           {
             "name": "females",
             "type": "integer",
-            "title": "Females"
+            "description": "Females"
           },
           {
             "name": "total",
             "type": "integer",
-            "title": "Total"
+            "description": "Total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 621
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_census_02_active_pop_class_1910_1934",
+      "name": "census_02_active_pop_class_1910_1934",
       "path": "datasets/02_structural_crosstabs_surveys/tables/census_02_active_pop_class_1910_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 181,
       "schema": {
         "fields": [
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "activity_status",
             "type": "string",
-            "title": "Activity status"
+            "description": "Activity status"
           },
           {
             "name": "sector_bg",
             "type": "string",
-            "title": "Sector bg"
+            "description": "Economic / cooperative sector (Bulgarian)"
           },
           {
             "name": "sector_en",
             "type": "string",
-            "title": "Sector en"
+            "description": "Economic / cooperative sector (English)"
           },
           {
             "name": "social_position_code",
             "type": "string",
-            "title": "Social position code"
+            "description": "Social position code"
           },
           {
             "name": "social_position_bg",
             "type": "string",
-            "title": "Social position bg"
+            "description": "Social position (Bulgarian)"
           },
           {
             "name": "social_position_en",
             "type": "string",
-            "title": "Social position en"
+            "description": "Social position (English)"
           },
           {
             "name": "males",
             "type": "integer",
-            "title": "Males"
+            "description": "Males"
           },
           {
             "name": "females",
             "type": "integer",
-            "title": "Females"
+            "description": "Females"
           },
           {
             "name": "total",
             "type": "integer",
-            "title": "Total"
+            "description": "Total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 181
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_census_03_households_religion_marital_1934",
+      "name": "census_03_households_religion_marital_1934",
       "path": "datasets/02_structural_crosstabs_surveys/tables/census_03_households_religion_marital_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 70,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "settlement_type",
             "type": "string",
-            "title": "Settlement type"
+            "description": "Urban / Rural / Total settlement classification"
           },
           {
             "name": "religion_bg",
             "type": "string",
-            "title": "Religion bg"
+            "description": "Religion (Bulgarian)"
           },
           {
             "name": "religion_en",
             "type": "string",
-            "title": "Religion en"
+            "description": "Religion (English)"
           },
           {
             "name": "marital_status_bg",
             "type": "string",
-            "title": "Marital status bg"
+            "description": "Marital status (Bulgarian)"
           },
           {
             "name": "marital_status_en",
             "type": "string",
-            "title": "Marital status en"
+            "description": "Marital status (English)"
           },
           {
             "name": "households_total",
             "type": "integer",
-            "title": "Households total"
+            "description": "Households total"
           },
           {
             "name": "hh_size_1",
             "type": "integer",
-            "title": "Hh size 1"
+            "description": "Households of size 1 (households)"
           },
           {
             "name": "hh_size_2",
             "type": "integer",
-            "title": "Hh size 2"
+            "description": "Households of size 2 (households)"
           },
           {
             "name": "hh_size_3",
             "type": "integer",
-            "title": "Hh size 3"
+            "description": "Households of size 3 (households)"
           },
           {
             "name": "hh_size_4",
             "type": "integer",
-            "title": "Hh size 4"
+            "description": "Households of size 4 (households)"
           },
           {
             "name": "hh_size_5",
             "type": "integer",
-            "title": "Hh size 5"
+            "description": "Households of size 5 (households)"
           },
           {
             "name": "hh_size_6",
             "type": "integer",
-            "title": "Hh size 6"
+            "description": "Households of size 6 (households)"
           },
           {
             "name": "hh_size_7",
             "type": "integer",
-            "title": "Hh size 7"
+            "description": "Households of size 7 (households)"
           },
           {
             "name": "hh_size_8",
             "type": "integer",
-            "title": "Hh size 8"
+            "description": "Households of size 8 (households)"
           },
           {
             "name": "hh_size_9",
             "type": "integer",
-            "title": "Hh size 9"
+            "description": "Households of size 9 (households)"
           },
           {
             "name": "hh_size_10",
             "type": "integer",
-            "title": "Hh size 10"
+            "description": "Households of size 10 (households)"
           },
           {
             "name": "hh_size_11",
             "type": "integer",
-            "title": "Hh size 11"
+            "description": "Households of size 11 (households)"
           },
           {
             "name": "hh_size_12",
             "type": "integer",
-            "title": "Hh size 12"
+            "description": "Households of size 12 (households)"
           },
           {
             "name": "hh_size_13",
             "type": "integer",
-            "title": "Hh size 13"
+            "description": "Households of size 13 (households)"
           },
           {
             "name": "hh_size_14",
             "type": "integer",
-            "title": "Hh size 14"
+            "description": "Households of size 14 (households)"
           },
           {
             "name": "hh_size_15",
             "type": "integer",
-            "title": "Hh size 15"
+            "description": "Households of size 15 (households)"
           },
           {
             "name": "hh_size_16",
             "type": "integer",
-            "title": "Hh size 16"
+            "description": "Households of size 16 (households)"
           },
           {
             "name": "hh_size_17",
             "type": "integer",
-            "title": "Hh size 17"
+            "description": "Households of size 17 (households)"
           },
           {
             "name": "hh_size_18",
             "type": "integer",
-            "title": "Hh size 18"
+            "description": "Households of size 18 (households)"
           },
           {
             "name": "hh_size_19",
             "type": "integer",
-            "title": "Hh size 19"
+            "description": "Households of size 19 (households)"
           },
           {
             "name": "hh_size_20",
             "type": "integer",
-            "title": "Hh size 20"
+            "description": "Households of size 20 (households)"
           },
           {
             "name": "hh_size_21",
             "type": "integer",
-            "title": "Hh size 21"
+            "description": "Households of size 21 (households)"
           },
           {
             "name": "hh_size_22",
             "type": "integer",
-            "title": "Hh size 22"
+            "description": "Households of size 22 (households)"
           },
           {
             "name": "hh_size_23",
             "type": "integer",
-            "title": "Hh size 23"
+            "description": "Households of size 23 (households)"
           },
           {
             "name": "hh_size_24",
             "type": "integer",
-            "title": "Hh size 24"
+            "description": "Households of size 24 (households)"
           },
           {
             "name": "hh_size_25",
             "type": "integer",
-            "title": "Hh size 25"
+            "description": "Households of size 25 (households)"
           },
           {
             "name": "hh_size_26",
             "type": "integer",
-            "title": "Hh size 26"
+            "description": "Households of size 26 (households)"
           },
           {
             "name": "hh_size_27",
             "type": "integer",
-            "title": "Hh size 27"
+            "description": "Households of size 27 (households)"
           },
           {
             "name": "hh_size_28",
             "type": "integer",
-            "title": "Hh size 28"
+            "description": "Households of size 28 (households)"
           },
           {
             "name": "hh_size_29",
             "type": "integer",
-            "title": "Hh size 29"
+            "description": "Households of size 29 (households)"
           },
           {
             "name": "hh_size_30",
             "type": "integer",
-            "title": "Hh size 30"
+            "description": "Households of size 30 (households)"
           },
           {
             "name": "hh_size_31_plus",
             "type": "integer",
-            "title": "Hh size 31 plus"
+            "description": "Households of size 31+ (households)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 70
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_economy_01_industry_encouraged_1904",
+      "name": "economy_01_industry_encouraged_1904",
       "path": "datasets/02_structural_crosstabs_surveys/tables/economy_01_industry_encouraged_1904.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 10,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "industry_code",
             "type": "string",
-            "title": "Industry code"
+            "description": "Industry code"
           },
           {
             "name": "industry_bg",
             "type": "string",
-            "title": "Industry bg"
+            "description": "Industry (Bulgarian)"
           },
           {
             "name": "industry_en",
             "type": "string",
-            "title": "Industry en"
+            "description": "Industry (English)"
           },
           {
             "name": "establishments",
             "type": "integer",
-            "title": "Establishments"
+            "description": "Establishments"
           },
           {
             "name": "initial_capital_leva",
             "type": "number",
-            "title": "Initial capital leva"
+            "description": "Initial capital (leva)"
           },
           {
             "name": "placed_capital_1904_leva",
             "type": "number",
-            "title": "Placed capital 1904 leva"
+            "description": "Placed capital 1904 (leva)"
           },
           {
             "name": "inventory_value_1904_leva",
             "type": "number",
-            "title": "Inventory value 1904 leva"
+            "description": "Inventory value 1904 (leva)"
           },
           {
             "name": "admin_tech_male",
             "type": "integer",
-            "title": "Admin tech male"
+            "description": "Admin tech male"
           },
           {
             "name": "admin_tech_female",
             "type": "integer",
-            "title": "Admin tech female"
+            "description": "Admin tech female"
           },
           {
             "name": "admin_tech_total",
             "type": "integer",
-            "title": "Admin tech total"
+            "description": "Admin tech total"
           },
           {
             "name": "workers_male",
             "type": "integer",
-            "title": "Workers male"
+            "description": "Workers male"
           },
           {
             "name": "workers_female",
             "type": "integer",
-            "title": "Workers female"
+            "description": "Workers female"
           },
           {
             "name": "workers_total",
             "type": "integer",
-            "title": "Workers total"
+            "description": "Workers total"
           },
           {
             "name": "personnel_total",
             "type": "integer",
-            "title": "Personnel total"
+            "description": "Personnel total"
           },
           {
             "name": "establishments_with_motors",
             "type": "integer",
-            "title": "Establishments with motors"
+            "description": "Establishments with motors"
           },
           {
             "name": "motors_steam_stationary_n",
             "type": "integer",
-            "title": "Motors steam stationary n"
+            "description": "Motors steam stationary n"
           },
           {
             "name": "motors_steam_stationary_hp",
             "type": "number",
-            "title": "Motors steam stationary hp"
+            "description": "Motors steam stationary (horsepower)"
           },
           {
             "name": "motors_locomobiles_n",
             "type": "integer",
-            "title": "Motors locomobiles n"
+            "description": "Motors locomobiles n"
           },
           {
             "name": "motors_locomobiles_hp",
             "type": "number",
-            "title": "Motors locomobiles hp"
+            "description": "Motors locomobiles (horsepower)"
           },
           {
             "name": "motors_turbines_n",
             "type": "integer",
-            "title": "Motors turbines n"
+            "description": "Motors turbines n"
           },
           {
             "name": "motors_turbines_hp",
-            "type": "number",
-            "title": "Motors turbines hp"
+            "type": "integer",
+            "description": "Motors turbines (horsepower)"
           },
           {
             "name": "motors_waterwheels_n",
             "type": "integer",
-            "title": "Motors waterwheels n"
+            "description": "Motors waterwheels n"
           },
           {
             "name": "motors_waterwheels_hp",
             "type": "number",
-            "title": "Motors waterwheels hp"
+            "description": "Motors waterwheels (horsepower)"
           },
           {
             "name": "motors_oil_benzine_n",
             "type": "integer",
-            "title": "Motors oil benzine n"
+            "description": "Motors oil benzine n"
           },
           {
             "name": "motors_oil_benzine_hp",
-            "type": "number",
-            "title": "Motors oil benzine hp"
+            "type": "integer",
+            "description": "Motors oil benzine (horsepower)"
           },
           {
             "name": "motors_electric_n",
             "type": "integer",
-            "title": "Motors electric n"
+            "description": "Motors electric n"
           },
           {
             "name": "motors_electric_hp",
             "type": "number",
-            "title": "Motors electric hp"
+            "description": "Motors electric (horsepower)"
           },
           {
             "name": "motors_other_n",
             "type": "integer",
-            "title": "Motors other n"
+            "description": "Motors other n"
           },
           {
             "name": "motors_other_hp",
-            "type": "number",
-            "title": "Motors other hp"
+            "type": "integer",
+            "description": "Motors other (horsepower)"
           },
           {
             "name": "motors_total_n",
             "type": "integer",
-            "title": "Motors total n"
+            "description": "Motors total n"
           },
           {
             "name": "motors_total_hp",
             "type": "number",
-            "title": "Motors total hp"
+            "description": "Motors total (horsepower)"
           },
           {
             "name": "annual_production_value_1904_leva",
             "type": "number",
-            "title": "Annual production value 1904 leva"
+            "description": "Annual production value 1904 (leva)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 10
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_economy_02_establishments_census_1926",
+      "name": "economy_02_establishments_census_1926",
       "path": "datasets/02_structural_crosstabs_surveys/tables/economy_02_establishments_census_1926.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 23,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "division_code",
             "type": "string",
-            "title": "Division code"
+            "description": "Division code"
           },
           {
             "name": "division_en",
             "type": "string",
-            "title": "Division en"
+            "description": "Division (English)"
           },
           {
             "name": "class_code",
             "type": "string",
-            "title": "Class code"
+            "description": "Class code"
           },
           {
             "name": "branch_bg",
             "type": "string",
-            "title": "Branch bg"
+            "description": "Branch (Bulgarian)"
           },
           {
             "name": "branch_en",
             "type": "string",
-            "title": "Branch en"
+            "description": "Branch (English)"
           },
           {
             "name": "establishments_total",
             "type": "integer",
-            "title": "Establishments total"
+            "description": "Establishments total"
           },
           {
             "name": "employed_male",
             "type": "integer",
-            "title": "Employed male"
+            "description": "Employed male"
           },
           {
             "name": "employed_female",
             "type": "integer",
-            "title": "Employed female"
+            "description": "Employed female"
           },
           {
             "name": "employed_total",
             "type": "integer",
-            "title": "Employed total"
+            "description": "Employed total"
           },
           {
             "name": "owners_male",
             "type": "integer",
-            "title": "Owners male"
+            "description": "Owners male"
           },
           {
             "name": "owners_female",
             "type": "integer",
-            "title": "Owners female"
+            "description": "Owners female"
           },
           {
             "name": "coop_members_male",
             "type": "integer",
-            "title": "Coop members male"
+            "description": "Coop members male"
           },
           {
             "name": "coop_members_female",
             "type": "integer",
-            "title": "Coop members female"
+            "description": "Coop members female"
           },
           {
             "name": "directors_male",
             "type": "integer",
-            "title": "Directors male"
+            "description": "Directors male"
           },
           {
             "name": "directors_female",
             "type": "integer",
-            "title": "Directors female"
+            "description": "Directors female"
           },
           {
             "name": "clerical_male",
             "type": "integer",
-            "title": "Clerical male"
+            "description": "Clerical male"
           },
           {
             "name": "clerical_female",
             "type": "integer",
-            "title": "Clerical female"
+            "description": "Clerical female"
           },
           {
             "name": "technical_male",
             "type": "integer",
-            "title": "Technical male"
+            "description": "Technical male"
           },
           {
             "name": "technical_female",
             "type": "integer",
-            "title": "Technical female"
+            "description": "Technical female"
           },
           {
             "name": "workers_male",
             "type": "integer",
-            "title": "Workers male"
+            "description": "Workers male"
           },
           {
             "name": "workers_female",
             "type": "integer",
-            "title": "Workers female"
+            "description": "Workers female"
           },
           {
             "name": "family_members_male",
             "type": "integer",
-            "title": "Family members male"
+            "description": "Family members male"
           },
           {
             "name": "family_members_female",
             "type": "integer",
-            "title": "Family members female"
+            "description": "Family members female"
           },
           {
             "name": "rural_establishments",
             "type": "integer",
-            "title": "Rural establishments"
+            "description": "Rural establishments"
           },
           {
             "name": "rural_employed_male",
             "type": "integer",
-            "title": "Rural employed male"
+            "description": "Rural employed male"
           },
           {
             "name": "rural_employed_female",
             "type": "integer",
-            "title": "Rural employed female"
+            "description": "Rural employed female"
           },
           {
             "name": "rural_employed_total",
             "type": "integer",
-            "title": "Rural employed total"
+            "description": "Rural employed total"
           },
           {
             "name": "urban_establishments",
             "type": "integer",
-            "title": "Urban establishments"
+            "description": "Urban establishments"
           },
           {
             "name": "urban_employed_total",
             "type": "integer",
-            "title": "Urban employed total"
+            "description": "Urban employed total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 23
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_economy_03_land_ownership_1897_1908",
+      "name": "economy_03_land_ownership_1897_1908",
       "path": "datasets/02_structural_crosstabs_surveys/tables/economy_03_land_ownership_1897_1908.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 76,
       "schema": {
         "fields": [
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "category_bg",
             "type": "string",
-            "title": "Category bg"
+            "description": "Category label (original Bulgarian)"
           },
           {
             "name": "category_en",
             "type": "string",
-            "title": "Category en"
+            "description": "Category label (English translation)"
           },
           {
             "name": "holdings_total",
             "type": "integer",
-            "title": "Holdings total"
+            "description": "Holdings total"
           },
           {
             "name": "holdings_local",
             "type": "integer",
-            "title": "Holdings local"
+            "description": "Holdings local"
           },
           {
             "name": "holdings_non_local",
             "type": "integer",
-            "title": "Holdings non local"
+            "description": "Holdings non local"
           },
           {
             "name": "parcels",
             "type": "integer",
-            "title": "Parcels"
+            "description": "Parcels"
           },
           {
             "name": "area_decares",
             "type": "number",
-            "title": "Area decares"
+            "description": "Area (decares)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 76
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_economy_04_farm_tenure_machinery_1926_1934",
+      "name": "economy_04_farm_tenure_machinery_1926_1934",
       "path": "datasets/02_structural_crosstabs_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 66,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "settlement_type",
             "type": "string",
-            "title": "Settlement type"
+            "description": "Urban / Rural / Total settlement classification"
           },
           {
             "name": "size_bracket_bg",
             "type": "string",
-            "title": "Size bracket bg"
+            "description": "Size bracket (Bulgarian)"
           },
           {
             "name": "size_bracket_en",
             "type": "string",
-            "title": "Size bracket en"
+            "description": "Size bracket (English)"
           },
           {
             "name": "farms_total",
             "type": "integer",
-            "title": "Farms total"
+            "description": "Total agricultural holdings / farms (count)"
           },
           {
             "name": "parcels_total",
             "type": "integer",
-            "title": "Parcels total"
+            "description": "Parcels total"
           },
           {
             "name": "exploited_area_decares",
             "type": "number",
-            "title": "Exploited area decares"
+            "description": "Total exploited agricultural land area (decares; 10 da = 1 ha)"
           },
           {
             "name": "cultivated_area_decares",
             "type": "number",
-            "title": "Cultivated area decares"
+            "description": "Cultivated area (decares)"
           },
           {
             "name": "arable_decares",
             "type": "number",
-            "title": "Arable decares"
+            "description": "Arable (decares)"
           },
           {
             "name": "vegetable_gardens_decares",
             "type": "number",
-            "title": "Vegetable gardens decares"
+            "description": "Vegetable gardens (decares)"
           },
           {
             "name": "vineyards_decares",
             "type": "number",
-            "title": "Vineyards decares"
+            "description": "Vineyards (decares)"
           },
           {
             "name": "orchards_decares",
             "type": "number",
-            "title": "Orchards decares"
+            "description": "Orchards (decares)"
           },
           {
             "name": "mulberry_decares",
             "type": "number",
-            "title": "Mulberry decares"
+            "description": "Mulberry (decares)"
           },
           {
             "name": "rose_gardens_decares",
             "type": "number",
-            "title": "Rose gardens decares"
+            "description": "Rose gardens (decares)"
           },
           {
             "name": "meadows_decares",
             "type": "number",
-            "title": "Meadows decares"
+            "description": "Meadows (decares)"
           },
           {
             "name": "uncultivated_area_decares",
             "type": "number",
-            "title": "Uncultivated area decares"
+            "description": "Uncultivated area (decares)"
           },
           {
             "name": "pastures_decares",
             "type": "number",
-            "title": "Pastures decares"
+            "description": "Pastures (decares)"
           },
           {
             "name": "forests_decares",
             "type": "number",
-            "title": "Forests decares"
+            "description": "Forests (decares)"
           },
           {
             "name": "wasteland_decares",
             "type": "number",
-            "title": "Wasteland decares"
+            "description": "Wasteland (decares)"
           },
           {
             "name": "other_uncultivated_decares",
             "type": "number",
-            "title": "Other uncultivated decares"
+            "description": "Other uncultivated (decares)"
           },
           {
             "name": "farms_own_only",
             "type": "integer",
-            "title": "Farms own only"
+            "description": "Farms own only"
           },
           {
             "name": "farms_own_ge50pct",
             "type": "integer",
-            "title": "Farms own ge50pct"
+            "description": "Farms own ge50pct"
           },
           {
             "name": "farms_own_lt50pct",
             "type": "integer",
-            "title": "Farms own lt50pct"
+            "description": "Farms own lt50pct"
           },
           {
             "name": "farms_rented_only",
             "type": "integer",
-            "title": "Farms rented only"
+            "description": "Farms rented only"
           },
           {
             "name": "own_land_decares",
             "type": "number",
-            "title": "Own land decares"
+            "description": "Own land (decares)"
           },
           {
             "name": "rented_land_decares",
             "type": "number",
-            "title": "Rented land decares"
+            "description": "Rented / leased agricultural land area (decares)"
           },
           {
             "name": "own_acquired_inheritance_decares",
             "type": "number",
-            "title": "Own acquired inheritance decares"
+            "description": "Own acquired inheritance (decares)"
           },
           {
             "name": "own_acquired_purchase_decares",
             "type": "number",
-            "title": "Own acquired purchase decares"
+            "description": "Own acquired purchase (decares)"
           },
           {
             "name": "own_acquired_other_decares",
             "type": "number",
-            "title": "Own acquired other decares"
+            "description": "Own acquired other (decares)"
           },
           {
             "name": "farms_leasing_out",
             "type": "integer",
-            "title": "Farms leasing out"
+            "description": "Farms leasing out"
           },
           {
             "name": "leased_out_decares",
             "type": "number",
-            "title": "Leased out decares"
+            "description": "Leased out (decares)"
           },
           {
             "name": "mach_wooden_ards",
             "type": "integer",
-            "title": "Mach wooden ards"
+            "description": "Traditional wooden ards (rala) owned (units)"
           },
           {
             "name": "mach_wooden_plows_trupitsi",
             "type": "integer",
-            "title": "Mach wooden plows trupitsi"
+            "description": "Traditional wooden plows (trupitsi) owned (units)"
           },
           {
             "name": "mach_iron_plows",
             "type": "integer",
-            "title": "Mach iron plows"
+            "description": "Iron plows owned (units)"
           },
           {
             "name": "mach_tractors",
             "type": "integer",
-            "title": "Mach tractors"
+            "description": "Agricultural tractors owned (units)"
           },
           {
             "name": "mach_cultivators",
             "type": "integer",
-            "title": "Mach cultivators"
+            "description": "Agricultural machinery: cultivators (units)"
           },
           {
             "name": "mach_harrows",
             "type": "integer",
-            "title": "Mach harrows"
+            "description": "Agricultural machinery: harrows (units)"
           },
           {
             "name": "mach_rollers",
             "type": "integer",
-            "title": "Mach rollers"
+            "description": "Agricultural machinery: rollers (units)"
           },
           {
             "name": "mach_seeders",
             "type": "integer",
-            "title": "Mach seeders"
+            "description": "Agricultural machinery: seeders (units)"
           },
           {
             "name": "mach_mowers",
             "type": "integer",
-            "title": "Mach mowers"
+            "description": "Agricultural machinery: mowers (units)"
           },
           {
             "name": "mach_hay_rakes",
             "type": "integer",
-            "title": "Mach hay rakes"
+            "description": "Agricultural machinery: hay rakes (units)"
           },
           {
             "name": "mach_harvesters",
             "type": "integer",
-            "title": "Mach harvesters"
+            "description": "Mechanical harvesters / reapers owned (units)"
           },
           {
             "name": "mach_threshers",
             "type": "integer",
-            "title": "Mach threshers"
+            "description": "Mechanical threshing machines owned (units)"
           },
           {
             "name": "mach_threshing_sledges_dikani",
             "type": "integer",
-            "title": "Mach threshing sledges dikani"
+            "description": "Traditional flint threshing sledges (dikani) owned (units)"
           },
           {
             "name": "mach_winnowers",
             "type": "integer",
-            "title": "Mach winnowers"
+            "description": "Agricultural machinery: winnowers (units)"
           },
           {
             "name": "mach_trieurs",
             "type": "integer",
-            "title": "Mach trieurs"
+            "description": "Agricultural machinery: trieurs (units)"
           },
           {
             "name": "mach_corn_shellers",
             "type": "integer",
-            "title": "Mach corn shellers"
+            "description": "Agricultural machinery: corn shellers (units)"
           },
           {
             "name": "mach_cream_separators",
             "type": "integer",
-            "title": "Mach cream separators"
+            "description": "Agricultural machinery: cream separators (units)"
           },
           {
             "name": "mach_sprayers",
             "type": "integer",
-            "title": "Mach sprayers"
+            "description": "Agricultural machinery: sprayers (units)"
           },
           {
             "name": "mach_other",
             "type": "integer",
-            "title": "Mach other"
+            "description": "Agricultural machinery: other (units)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 66
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_economy_05_cooperatives_1890_1942",
+      "name": "economy_05_cooperatives_1890_1942",
       "path": "datasets/02_structural_crosstabs_surveys/tables/economy_05_cooperatives_1890_1942.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 24,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "sector_code",
             "type": "string",
-            "title": "Sector code"
+            "description": "Economic / cooperative sector code (nominal ID)"
           },
           {
             "name": "sector_bg",
             "type": "string",
-            "title": "Sector bg"
+            "description": "Economic / cooperative sector (Bulgarian)"
           },
           {
             "name": "sector_en",
             "type": "string",
-            "title": "Sector en"
+            "description": "Economic / cooperative sector (English)"
           },
           {
             "name": "settlement_type",
             "type": "string",
-            "title": "Settlement type"
+            "description": "Urban / Rural / Total settlement classification"
           },
           {
             "name": "coops_active",
             "type": "integer",
-            "title": "Coops active"
+            "description": "Coops active"
           },
           {
             "name": "coops_inactive",
             "type": "integer",
-            "title": "Coops inactive"
+            "description": "Coops inactive"
           },
           {
             "name": "coops_merged",
             "type": "integer",
-            "title": "Coops merged"
+            "description": "Coops merged"
           },
           {
             "name": "coops_permanently_closed",
             "type": "integer",
-            "title": "Coops permanently closed"
+            "description": "Coops permanently closed"
           },
           {
             "name": "coops_total_registered",
             "type": "integer",
-            "title": "Coops total registered"
+            "description": "Coops total registered"
           },
           {
             "name": "coops_transferred_from_other",
             "type": "integer",
-            "title": "Coops transferred from other"
+            "description": "Coops transferred from other"
           },
           {
             "name": "coops_transferred_to_other",
             "type": "integer",
-            "title": "Coops transferred to other"
+            "description": "Coops transferred to other"
           },
           {
             "name": "founded_1890_1900",
             "type": "integer",
-            "title": "Founded 1890 1900"
+            "description": "Cooperatives founded 1890-1900 (societies founded)"
           },
           {
             "name": "founded_1901_1905",
             "type": "integer",
-            "title": "Founded 1901 1905"
+            "description": "Cooperatives founded 1901-1905 (societies founded)"
           },
           {
             "name": "founded_1906_1910",
             "type": "integer",
-            "title": "Founded 1906 1910"
+            "description": "Cooperatives founded 1906-1910 (societies founded)"
           },
           {
             "name": "founded_1911_1915",
             "type": "integer",
-            "title": "Founded 1911 1915"
+            "description": "Cooperatives founded 1911-1915 (societies founded)"
           },
           {
             "name": "founded_1916_1920",
             "type": "integer",
-            "title": "Founded 1916 1920"
+            "description": "Cooperatives founded 1916-1920 (societies founded)"
           },
           {
             "name": "founded_1921_1925",
             "type": "integer",
-            "title": "Founded 1921 1925"
+            "description": "Cooperatives founded 1921-1925 (societies founded)"
           },
           {
             "name": "founded_1926_1930",
             "type": "integer",
-            "title": "Founded 1926 1930"
+            "description": "Cooperatives founded 1926-1930 (societies founded)"
           },
           {
             "name": "founded_1931_1935",
             "type": "integer",
-            "title": "Founded 1931 1935"
+            "description": "Cooperatives founded 1931-1935 (societies founded)"
           },
           {
             "name": "founded_1936_1940",
             "type": "integer",
-            "title": "Founded 1936 1940"
+            "description": "Cooperatives founded 1936-1940 (societies founded)"
           },
           {
             "name": "founded_1941",
             "type": "integer",
-            "title": "Founded 1941"
+            "description": "Cooperatives founded 1941 (societies founded)"
           },
           {
             "name": "founded_1942",
             "type": "integer",
-            "title": "Founded 1942"
+            "description": "Cooperatives founded 1942 (societies founded)"
           },
           {
             "name": "founded_total",
             "type": "integer",
-            "title": "Founded total"
+            "description": "Cooperatives founded total (societies founded)"
           },
           {
             "name": "active_founded_1890_1900",
             "type": "integer",
-            "title": "Active founded 1890 1900"
+            "description": "Active cooperatives founded 1890-1900 (societies active)"
           },
           {
             "name": "active_founded_1901_1905",
             "type": "integer",
-            "title": "Active founded 1901 1905"
+            "description": "Active cooperatives founded 1901-1905 (societies active)"
           },
           {
             "name": "active_founded_1906_1910",
             "type": "integer",
-            "title": "Active founded 1906 1910"
+            "description": "Active cooperatives founded 1906-1910 (societies active)"
           },
           {
             "name": "active_founded_1911_1915",
             "type": "integer",
-            "title": "Active founded 1911 1915"
+            "description": "Active cooperatives founded 1911-1915 (societies active)"
           },
           {
             "name": "active_founded_1916_1920",
             "type": "integer",
-            "title": "Active founded 1916 1920"
+            "description": "Active cooperatives founded 1916-1920 (societies active)"
           },
           {
             "name": "active_founded_1921_1925",
             "type": "integer",
-            "title": "Active founded 1921 1925"
+            "description": "Active cooperatives founded 1921-1925 (societies active)"
           },
           {
             "name": "active_founded_1926_1930",
             "type": "integer",
-            "title": "Active founded 1926 1930"
+            "description": "Active cooperatives founded 1926-1930 (societies active)"
           },
           {
             "name": "active_founded_1931_1935",
             "type": "integer",
-            "title": "Active founded 1931 1935"
+            "description": "Active cooperatives founded 1931-1935 (societies active)"
           },
           {
             "name": "active_founded_1936_1940",
             "type": "integer",
-            "title": "Active founded 1936 1940"
+            "description": "Active cooperatives founded 1936-1940 (societies active)"
           },
           {
             "name": "active_founded_1941",
             "type": "integer",
-            "title": "Active founded 1941"
+            "description": "Active cooperatives founded 1941 (societies active)"
           },
           {
             "name": "active_founded_1942",
             "type": "integer",
-            "title": "Active founded 1942"
+            "description": "Active cooperatives founded 1942 (societies active)"
           },
           {
             "name": "active_cohorts_total",
             "type": "integer",
-            "title": "Active cohorts total"
+            "description": "Active cohorts total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 24
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_households_01_budgets_3_classes_1925",
+      "name": "households_01_budgets_3_classes_1925",
       "path": "datasets/02_structural_crosstabs_surveys/tables/households_01_budgets_3_classes_1925.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 1617,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "month",
             "type": "string",
-            "title": "Month"
+            "description": "Month"
           },
           {
             "name": "social_class_bg",
             "type": "string",
-            "title": "Social class bg"
+            "description": "Social class (Bulgarian)"
           },
           {
             "name": "social_class_en",
             "type": "string",
-            "title": "Social class en"
+            "description": "Social class (English)"
           },
           {
             "name": "expenditure_bracket_bg",
             "type": "string",
-            "title": "Expenditure bracket bg"
+            "description": "Expenditure bracket (Bulgarian)"
           },
           {
             "name": "expenditure_bracket_en",
             "type": "string",
-            "title": "Expenditure bracket en"
+            "description": "Expenditure bracket (English)"
           },
           {
             "name": "category_group",
             "type": "string",
-            "title": "Category group"
+            "description": "Category group"
           },
           {
             "name": "item_bg",
             "type": "string",
-            "title": "Item bg"
+            "description": "Item (Bulgarian)"
           },
           {
             "name": "item_en",
             "type": "string",
-            "title": "Item en"
+            "description": "Item (English)"
           },
           {
             "name": "monthly_leva_per_household",
             "type": "integer",
-            "title": "Monthly leva per household"
+            "description": "Monthly leva per household"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_page",
             "type": "string",
-            "title": "Source page"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 1617
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_housing_01_urban_materials_utilities_1934",
+      "name": "housing_01_urban_materials_utilities_1934",
       "path": "datasets/02_structural_crosstabs_surveys/tables/housing_01_urban_materials_utilities_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 132,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "scope",
             "type": "string",
-            "title": "Scope"
+            "description": "Geographic or institutional scope"
           },
           {
             "name": "stories_group",
             "type": "string",
-            "title": "Stories group"
+            "description": "Stories group"
           },
           {
             "name": "attribute_domain",
             "type": "string",
-            "title": "Attribute domain"
+            "description": "Attribute domain"
           },
           {
             "name": "category_bg",
             "type": "string",
-            "title": "Category bg"
+            "description": "Category label (original Bulgarian)"
           },
           {
             "name": "category_en",
             "type": "string",
-            "title": "Category en"
+            "description": "Category label (English translation)"
           },
           {
             "name": "value",
             "type": "integer",
-            "title": "Value"
+            "description": "Value"
           },
           {
             "name": "unit",
             "type": "string",
-            "title": "Unit"
+            "description": "Unit"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 132
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_justice_01_convicted_comparative_1910_1929",
+      "name": "justice_01_convicted_comparative_1910_1929",
       "path": "datasets/02_structural_crosstabs_surveys/tables/justice_01_convicted_comparative_1910_1929.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 636,
       "schema": {
         "fields": [
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "legal_basis",
             "type": "string",
-            "title": "Legal basis"
+            "description": "Legal basis"
           },
           {
             "name": "unit",
             "type": "string",
-            "title": "Unit"
+            "description": "Unit"
           },
           {
             "name": "category_bg",
             "type": "string",
-            "title": "Category bg"
+            "description": "Category label (original Bulgarian)"
           },
           {
             "name": "category_en",
             "type": "string",
-            "title": "Category en"
+            "description": "Category label (English translation)"
           },
           {
             "name": "males",
             "type": "integer",
-            "title": "Males"
+            "description": "Males"
           },
           {
             "name": "females",
             "type": "integer",
-            "title": "Females"
+            "description": "Females"
           },
           {
             "name": "total",
             "type": "integer",
-            "title": "Total"
+            "description": "Total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 636
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_labor_01_industrial_workers_wages_1904_1909",
+      "name": "labor_01_industrial_workers_wages_1904_1909",
       "path": "datasets/02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 74,
       "schema": {
         "fields": [
           {
             "name": "panel",
             "type": "string",
-            "title": "Panel"
+            "description": "Sub-table / panel identifier (filter to avoid double counting)"
           },
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "ownership_sector",
             "type": "string",
-            "title": "Ownership sector"
+            "description": "Ownership sector"
           },
           {
             "name": "category_code",
             "type": "string",
-            "title": "Category code"
+            "description": "Category code"
           },
           {
             "name": "category_bg",
             "type": "string",
-            "title": "Category bg"
+            "description": "Category label (original Bulgarian)"
           },
           {
             "name": "category_en",
             "type": "string",
-            "title": "Category en"
+            "description": "Category label (English translation)"
           },
           {
             "name": "establishments",
             "type": "integer",
-            "title": "Establishments"
+            "description": "Establishments"
           },
           {
             "name": "workshops",
             "type": "integer",
-            "title": "Workshops"
+            "description": "Workshops"
           },
           {
             "name": "worker_housing_units",
             "type": "integer",
-            "title": "Worker housing units"
+            "description": "Worker housing units"
           },
           {
             "name": "workers_male",
             "type": "integer",
-            "title": "Workers male"
+            "description": "Workers male"
           },
           {
             "name": "workers_female",
             "type": "integer",
-            "title": "Workers female"
+            "description": "Workers female"
           },
           {
             "name": "workers_total",
             "type": "integer",
-            "title": "Workers total"
+            "description": "Workers total"
           },
           {
             "name": "workers_u15_male",
             "type": "integer",
-            "title": "Workers u15 male"
+            "description": "Workers u15 male"
           },
           {
             "name": "workers_u15_female",
             "type": "integer",
-            "title": "Workers u15 female"
+            "description": "Workers u15 female"
           },
           {
             "name": "workers_15p_male",
             "type": "integer",
-            "title": "Workers 15p male"
+            "description": "Workers 15p male"
           },
           {
             "name": "workers_15p_female",
             "type": "integer",
-            "title": "Workers 15p female"
+            "description": "Workers 15p female"
           },
           {
             "name": "literate_male",
             "type": "integer",
-            "title": "Literate male"
+            "description": "Literate male"
           },
           {
             "name": "literate_female",
             "type": "integer",
-            "title": "Literate female"
+            "description": "Literate female"
           },
           {
             "name": "illiterate_male",
             "type": "integer",
-            "title": "Illiterate male"
+            "description": "Illiterate male"
           },
           {
             "name": "illiterate_female",
             "type": "integer",
-            "title": "Illiterate female"
+            "description": "Illiterate female"
           },
           {
             "name": "lit_unspec_male",
             "type": "integer",
-            "title": "Lit unspec male"
+            "description": "Lit unspec male"
           },
           {
             "name": "lit_unspec_female",
             "type": "integer",
-            "title": "Lit unspec female"
+            "description": "Lit unspec female"
           },
           {
             "name": "admin_staff_unpaid",
             "type": "integer",
-            "title": "Admin staff unpaid"
+            "description": "Admin staff unpaid"
           },
           {
             "name": "admin_staff_paid",
             "type": "integer",
-            "title": "Admin staff paid"
+            "description": "Admin staff paid"
           },
           {
             "name": "daily_wage_bill_male_leva",
             "type": "number",
-            "title": "Daily wage bill male leva"
+            "description": "Daily wage bill male (leva)"
           },
           {
             "name": "daily_wage_bill_female_leva",
             "type": "number",
-            "title": "Daily wage bill female leva"
+            "description": "Daily wage bill female (leva)"
           },
           {
             "name": "mean_daily_wage_male_leva",
             "type": "number",
-            "title": "Mean daily wage male leva"
+            "description": "Mean daily wage male (leva)"
           },
           {
             "name": "mean_daily_wage_female_leva",
             "type": "number",
-            "title": "Mean daily wage female leva"
+            "description": "Mean daily wage female (leva)"
           },
           {
             "name": "mean_daily_wage_all_leva",
             "type": "number",
-            "title": "Mean daily wage all leva"
+            "description": "Mean daily wage all (leva)"
           },
           {
             "name": "annual_admin_salary_bill_leva",
             "type": "integer",
-            "title": "Annual admin salary bill leva"
+            "description": "Annual admin salary bill (leva)"
           },
           {
             "name": "mean_annual_admin_salary_leva",
             "type": "number",
-            "title": "Mean annual admin salary leva"
+            "description": "Mean annual admin salary (leva)"
           },
           {
             "name": "strikes_total",
             "type": "integer",
-            "title": "Strikes total"
+            "description": "Strikes total"
           },
           {
             "name": "strike_days",
-            "type": "number",
-            "title": "Strike days"
+            "type": "integer",
+            "description": "Strike days"
           },
           {
             "name": "strikers_total",
             "type": "integer",
-            "title": "Strikers total"
+            "description": "Strikers total"
           },
           {
             "name": "strikes_won_full",
             "type": "integer",
-            "title": "Strikes won full"
+            "description": "Strikes won full"
           },
           {
             "name": "strikes_won_partial",
             "type": "integer",
-            "title": "Strikes won partial"
+            "description": "Strikes won partial"
           },
           {
             "name": "strikes_failed",
             "type": "integer",
-            "title": "Strikes failed"
+            "description": "Strikes failed"
           },
           {
             "name": "lost_worker_days",
             "type": "integer",
-            "title": "Lost worker days"
+            "description": "Lost worker days"
           },
           {
             "name": "lost_wages_leva",
             "type": "integer",
-            "title": "Lost wages leva"
+            "description": "Lost wages (leva)"
           },
           {
             "name": "firm_loss_leva",
             "type": "integer",
-            "title": "Firm loss leva"
+            "description": "Firm loss (leva)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 74
+      }
     },
     {
-      "name": "02_structural_crosstabs_surveys_military_02_conscript_height_exemptions_1911",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/military_02_conscript_height_exemptions_1911.csv",
+      "name": "military_02_conscript_cohorts_detail_1897_1911",
+      "path": "datasets/02_structural_crosstabs_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 1362,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "panel_section",
             "type": "string",
-            "title": "Panel section"
+            "description": "Panel section identifier (filter to one section before summing/weighting)"
           },
           {
             "name": "category_bg",
             "type": "string",
-            "title": "Category bg"
+            "description": "Category label (original Bulgarian)"
           },
           {
             "name": "category_en",
             "type": "string",
-            "title": "Category en"
+            "description": "Category label (English translation)"
           },
           {
             "name": "height_cm",
             "type": "integer",
-            "title": "Height cm"
+            "description": "Conscript stature bin lower/exact value (centimeters)"
           },
           {
             "name": "conscripts_count",
             "type": "integer",
-            "title": "Conscripts count"
+            "description": "Number of conscripts in category (persons; SPSS weight variable)"
           },
           {
             "name": "pct_of_panel",
             "type": "number",
-            "title": "Pct of panel"
+            "description": "Published share within panel section (%)"
           },
           {
             "name": "source_volume",
             "type": "string",
-            "title": "Source volume"
+            "description": "Primary NSI source monograph & printed page reference"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 71
+      }
     },
     {
-      "name": "03_subnational_regions_census_01_okruzi_1888_1900_comparative",
+      "name": "census_01_okruzi_1888_1900_comparative",
       "path": "datasets/03_subnational_regions/tables/census_01_okruzi_1888_1900_comparative.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 36,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "okrug_bg",
             "type": "string",
-            "title": "Okrug bg"
+            "description": "Administrative Okrug name (original Bulgarian)"
           },
           {
             "name": "okrug_en",
             "type": "string",
-            "title": "Okrug en"
+            "description": "Administrative Okrug name (English)"
           },
           {
             "name": "area_km2",
             "type": "number",
-            "title": "Area km2"
+            "description": "Area (sq. km)"
           },
           {
             "name": "pop_urban_male",
             "type": "integer",
-            "title": "Pop urban male"
+            "description": "Pop urban male"
           },
           {
             "name": "pop_urban_female",
             "type": "integer",
-            "title": "Pop urban female"
+            "description": "Pop urban female"
           },
           {
             "name": "pop_urban_total",
             "type": "integer",
-            "title": "Pop urban total"
+            "description": "Pop urban total"
           },
           {
             "name": "pop_rural_male",
             "type": "integer",
-            "title": "Pop rural male"
+            "description": "Pop rural male"
           },
           {
             "name": "pop_rural_female",
             "type": "integer",
-            "title": "Pop rural female"
+            "description": "Pop rural female"
           },
           {
             "name": "pop_rural_total",
             "type": "integer",
-            "title": "Pop rural total"
+            "description": "Pop rural total"
           },
           {
             "name": "pop_male",
             "type": "integer",
-            "title": "Pop male"
+            "description": "Pop male"
           },
           {
             "name": "pop_female",
             "type": "integer",
-            "title": "Pop female"
+            "description": "Pop female"
           },
           {
             "name": "pop_total",
             "type": "integer",
-            "title": "Pop total"
+            "description": "Pop total"
           },
           {
             "name": "pop_density_per_km2",
             "type": "number",
-            "title": "Pop density per km2"
+            "description": "Pop density (per sq. km)"
           },
           {
             "name": "orthodox_male",
             "type": "integer",
-            "title": "Orthodox male"
+            "description": "Orthodox male"
           },
           {
             "name": "orthodox_female",
             "type": "integer",
-            "title": "Orthodox female"
+            "description": "Orthodox female"
           },
           {
             "name": "muslim_male",
             "type": "integer",
-            "title": "Muslim male"
+            "description": "Muslim male"
           },
           {
             "name": "muslim_female",
             "type": "integer",
-            "title": "Muslim female"
+            "description": "Muslim female"
           },
           {
             "name": "jewish_male",
             "type": "integer",
-            "title": "Jewish male"
+            "description": "Jewish male"
           },
           {
             "name": "jewish_female",
             "type": "integer",
-            "title": "Jewish female"
+            "description": "Jewish female"
           },
           {
             "name": "catholic_male",
             "type": "integer",
-            "title": "Catholic male"
+            "description": "Catholic male"
           },
           {
             "name": "catholic_female",
             "type": "integer",
-            "title": "Catholic female"
+            "description": "Catholic female"
           },
           {
             "name": "protestant_male",
             "type": "integer",
-            "title": "Protestant male"
+            "description": "Protestant male"
           },
           {
             "name": "protestant_female",
             "type": "integer",
-            "title": "Protestant female"
+            "description": "Protestant female"
           },
           {
             "name": "other_religion_male",
             "type": "integer",
-            "title": "Other religion male"
+            "description": "Other religion male"
           },
           {
             "name": "other_religion_female",
             "type": "integer",
-            "title": "Other religion female"
+            "description": "Other religion female"
           },
           {
             "name": "literate_male",
             "type": "integer",
-            "title": "Literate male"
+            "description": "Literate male"
           },
           {
             "name": "literate_female",
             "type": "integer",
-            "title": "Literate female"
+            "description": "Literate female"
           },
           {
             "name": "illiterate_male",
             "type": "integer",
-            "title": "Illiterate male"
+            "description": "Illiterate male"
           },
           {
             "name": "illiterate_female",
             "type": "integer",
-            "title": "Illiterate female"
+            "description": "Illiterate female"
           },
           {
             "name": "literacy_rate_all_pct",
             "type": "number",
-            "title": "Literacy rate all pct"
+            "description": "Literacy rate all (%)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 36
+      }
     },
     {
-      "name": "03_subnational_regions_demography_01_eastern_rumelia_okruzi_1880_1885",
+      "name": "demography_01_eastern_rumelia_okruzi_1880_1885",
       "path": "datasets/03_subnational_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 57,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "department_en",
             "type": "string",
-            "title": "Department en"
+            "description": "Department (English)"
           },
           {
             "name": "okolia_bg",
             "type": "string",
-            "title": "Okolia bg"
+            "description": "Okolia (Bulgarian)"
           },
           {
             "name": "okolia_en",
             "type": "string",
-            "title": "Okolia en"
+            "description": "Okolia (English)"
           },
           {
             "name": "houses",
             "type": "integer",
-            "title": "Houses"
+            "description": "Houses"
           },
           {
             "name": "shops_magazines",
             "type": "integer",
-            "title": "Shops magazines"
+            "description": "Shops magazines"
           },
           {
             "name": "households_or_families",
             "type": "integer",
-            "title": "Households or families"
+            "description": "Households or families"
           },
           {
             "name": "pop_male",
             "type": "integer",
-            "title": "Pop male"
+            "description": "Pop male"
           },
           {
             "name": "pop_female",
             "type": "integer",
-            "title": "Pop female"
+            "description": "Pop female"
           },
           {
             "name": "pop_total",
             "type": "integer",
-            "title": "Pop total"
+            "description": "Pop total"
           },
           {
             "name": "bulgarians_male",
             "type": "integer",
-            "title": "Bulgarians male"
+            "description": "Bulgarians male"
           },
           {
             "name": "bulgarians_female",
             "type": "integer",
-            "title": "Bulgarians female"
+            "description": "Bulgarians female"
           },
           {
             "name": "turks_male",
             "type": "integer",
-            "title": "Turks male"
+            "description": "Turks male"
           },
           {
             "name": "turks_female",
             "type": "integer",
-            "title": "Turks female"
+            "description": "Turks female"
           },
           {
             "name": "greeks_male",
             "type": "integer",
-            "title": "Greeks male"
+            "description": "Greeks male"
           },
           {
             "name": "greeks_female",
             "type": "integer",
-            "title": "Greeks female"
+            "description": "Greeks female"
           },
           {
             "name": "romani_male",
             "type": "integer",
-            "title": "Romani male"
+            "description": "Romani male"
           },
           {
             "name": "romani_female",
             "type": "integer",
-            "title": "Romani female"
+            "description": "Romani female"
           },
           {
             "name": "jews_male",
             "type": "integer",
-            "title": "Jews male"
+            "description": "Jews male"
           },
           {
             "name": "jews_female",
             "type": "integer",
-            "title": "Jews female"
+            "description": "Jews female"
           },
           {
             "name": "armenians_male",
             "type": "integer",
-            "title": "Armenians male"
+            "description": "Armenians male"
           },
           {
             "name": "armenians_female",
             "type": "integer",
-            "title": "Armenians female"
+            "description": "Armenians female"
           },
           {
             "name": "italians_total",
             "type": "integer",
-            "title": "Italians total"
+            "description": "Italians total"
           },
           {
             "name": "russians_total",
             "type": "integer",
-            "title": "Russians total"
+            "description": "Russians total"
           },
           {
             "name": "french_total",
             "type": "integer",
-            "title": "French total"
+            "description": "French total"
           },
           {
             "name": "germans_total",
             "type": "integer",
-            "title": "Germans total"
+            "description": "Germans total"
           },
           {
             "name": "other_nationalities_total",
             "type": "integer",
-            "title": "Other nationalities total"
+            "description": "Other nationalities total"
           },
           {
             "name": "bulgarian_refugees_families",
             "type": "integer",
-            "title": "Bulgarian refugees families"
+            "description": "Bulgarian refugees families"
           },
           {
             "name": "bulgarian_refugees_male",
             "type": "integer",
-            "title": "Bulgarian refugees male"
+            "description": "Bulgarian refugees male"
           },
           {
             "name": "bulgarian_refugees_female",
             "type": "integer",
-            "title": "Bulgarian refugees female"
+            "description": "Bulgarian refugees female"
           },
           {
             "name": "greek_refugees_male",
             "type": "integer",
-            "title": "Greek refugees male"
+            "description": "Greek refugees male"
           },
           {
             "name": "greek_refugees_female",
             "type": "integer",
-            "title": "Greek refugees female"
+            "description": "Greek refugees female"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 57
+      }
     },
     {
-      "name": "03_subnational_regions_economy_01_farms_machinery_16_okruzi_1926",
+      "name": "economy_01_farms_machinery_16_okruzi_1926",
       "path": "datasets/03_subnational_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 48,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "okrug_id",
             "type": "string",
-            "title": "Okrug id"
+            "description": "Administrative Okrug numeric code (nominal ID)"
           },
           {
             "name": "okrug_bg",
             "type": "string",
-            "title": "Okrug bg"
+            "description": "Administrative Okrug name (original Bulgarian)"
           },
           {
             "name": "okrug_en",
             "type": "string",
-            "title": "Okrug en"
+            "description": "Administrative Okrug name (English)"
           },
           {
             "name": "settlement_type",
             "type": "string",
-            "title": "Settlement type"
+            "description": "Urban / Rural / Total settlement classification"
           },
           {
             "name": "farms_total",
             "type": "integer",
-            "title": "Farms total"
+            "description": "Total agricultural holdings / farms (count)"
           },
           {
             "name": "exploited_area_decares",
             "type": "number",
-            "title": "Exploited area decares"
+            "description": "Total exploited agricultural land area (decares; 10 da = 1 ha)"
           },
           {
             "name": "farms_own_only",
             "type": "integer",
-            "title": "Farms own only"
+            "description": "Farms own only"
           },
           {
             "name": "own_only_area_decares",
             "type": "number",
-            "title": "Own only area decares"
+            "description": "Own only area (decares)"
           },
           {
             "name": "farms_own_ge50pct",
             "type": "integer",
-            "title": "Farms own ge50pct"
+            "description": "Farms own ge50pct"
           },
           {
             "name": "own_ge50pct_area_decares",
             "type": "number",
-            "title": "Own ge50pct area decares"
+            "description": "Own ge50pct area (decares)"
           },
           {
             "name": "farms_own_lt50pct",
             "type": "integer",
-            "title": "Farms own lt50pct"
+            "description": "Farms own lt50pct"
           },
           {
             "name": "own_lt50pct_area_decares",
             "type": "number",
-            "title": "Own lt50pct area decares"
+            "description": "Own lt50pct area (decares)"
           },
           {
             "name": "farms_rented_only",
             "type": "integer",
-            "title": "Farms rented only"
+            "description": "Farms rented only"
           },
           {
             "name": "rented_only_area_decares",
             "type": "number",
-            "title": "Rented only area decares"
+            "description": "Rented only area (decares)"
           },
           {
             "name": "rented_by_ge50pct_decares",
             "type": "number",
-            "title": "Rented by ge50pct decares"
+            "description": "Rented by ge50pct (decares)"
           },
           {
             "name": "rented_by_lt50pct_decares",
             "type": "number",
-            "title": "Rented by lt50pct decares"
+            "description": "Rented by lt50pct (decares)"
           },
           {
             "name": "rented_land_decares",
             "type": "number",
-            "title": "Rented land decares"
+            "description": "Rented / leased agricultural land area (decares)"
           },
           {
             "name": "own_land_decares",
             "type": "number",
-            "title": "Own land decares"
+            "description": "Own land (decares)"
           },
           {
             "name": "own_acquired_inheritance_decares",
             "type": "number",
-            "title": "Own acquired inheritance decares"
+            "description": "Own acquired inheritance (decares)"
           },
           {
             "name": "own_acquired_purchase_decares",
             "type": "number",
-            "title": "Own acquired purchase decares"
+            "description": "Own acquired purchase (decares)"
           },
           {
             "name": "own_acquired_other_decares",
             "type": "number",
-            "title": "Own acquired other decares"
+            "description": "Own acquired other (decares)"
           },
           {
             "name": "cultivated_area_decares",
             "type": "number",
-            "title": "Cultivated area decares"
+            "description": "Cultivated area (decares)"
           },
           {
             "name": "mach_wooden_ards",
             "type": "integer",
-            "title": "Mach wooden ards"
+            "description": "Traditional wooden ards (rala) owned (units)"
           },
           {
             "name": "mach_wooden_plows_trupitsi",
             "type": "integer",
-            "title": "Mach wooden plows trupitsi"
+            "description": "Traditional wooden plows (trupitsi) owned (units)"
           },
           {
             "name": "mach_iron_plows",
             "type": "integer",
-            "title": "Mach iron plows"
+            "description": "Iron plows owned (units)"
           },
           {
             "name": "mach_tractors",
             "type": "integer",
-            "title": "Mach tractors"
+            "description": "Agricultural tractors owned (units)"
           },
           {
             "name": "mach_cultivators",
             "type": "integer",
-            "title": "Mach cultivators"
+            "description": "Agricultural machinery: cultivators (units)"
           },
           {
             "name": "mach_harrows",
             "type": "integer",
-            "title": "Mach harrows"
+            "description": "Agricultural machinery: harrows (units)"
           },
           {
             "name": "mach_rollers",
             "type": "integer",
-            "title": "Mach rollers"
+            "description": "Agricultural machinery: rollers (units)"
           },
           {
             "name": "mach_seeders",
             "type": "integer",
-            "title": "Mach seeders"
+            "description": "Agricultural machinery: seeders (units)"
           },
           {
             "name": "mach_mowers",
             "type": "integer",
-            "title": "Mach mowers"
+            "description": "Agricultural machinery: mowers (units)"
           },
           {
             "name": "mach_hay_rakes",
             "type": "integer",
-            "title": "Mach hay rakes"
+            "description": "Agricultural machinery: hay rakes (units)"
           },
           {
             "name": "mach_harvesters",
             "type": "integer",
-            "title": "Mach harvesters"
+            "description": "Mechanical harvesters / reapers owned (units)"
           },
           {
             "name": "mach_threshers",
             "type": "integer",
-            "title": "Mach threshers"
+            "description": "Mechanical threshing machines owned (units)"
           },
           {
             "name": "mach_threshing_sledges_dikani",
             "type": "integer",
-            "title": "Mach threshing sledges dikani"
+            "description": "Traditional flint threshing sledges (dikani) owned (units)"
           },
           {
             "name": "mach_winnowers",
             "type": "integer",
-            "title": "Mach winnowers"
+            "description": "Agricultural machinery: winnowers (units)"
           },
           {
             "name": "mach_trieurs",
             "type": "integer",
-            "title": "Mach trieurs"
+            "description": "Agricultural machinery: trieurs (units)"
           },
           {
             "name": "mach_corn_shellers",
             "type": "integer",
-            "title": "Mach corn shellers"
+            "description": "Agricultural machinery: corn shellers (units)"
           },
           {
             "name": "mach_cream_separators",
             "type": "integer",
-            "title": "Mach cream separators"
+            "description": "Agricultural machinery: cream separators (units)"
           },
           {
             "name": "mach_sprayers",
             "type": "integer",
-            "title": "Mach sprayers"
+            "description": "Agricultural machinery: sprayers (units)"
           },
           {
             "name": "mach_other",
             "type": "integer",
-            "title": "Mach other"
+            "description": "Agricultural machinery: other (units)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 48
+      }
     },
     {
-      "name": "03_subnational_regions_education_01_ottoman_macedonia_thrace_1893_1896",
+      "name": "education_01_ottoman_macedonia_thrace_1893_1896",
       "path": "datasets/03_subnational_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 30,
       "schema": {
         "fields": [
           {
             "name": "school_year",
             "type": "string",
-            "title": "School year"
+            "description": "School year"
           },
           {
             "name": "vilayet_bg",
             "type": "string",
-            "title": "Vilayet bg"
+            "description": "Vilayet (Bulgarian)"
           },
           {
             "name": "vilayet_en",
             "type": "string",
-            "title": "Vilayet en"
+            "description": "Vilayet (English)"
           },
           {
             "name": "school_level",
             "type": "string",
-            "title": "School level"
+            "description": "School level"
           },
           {
             "name": "schools_boys",
             "type": "integer",
-            "title": "Schools boys"
+            "description": "Schools boys"
           },
           {
             "name": "schools_girls",
             "type": "integer",
-            "title": "Schools girls"
+            "description": "Schools girls"
           },
           {
             "name": "schools_mixed",
             "type": "integer",
-            "title": "Schools mixed"
+            "description": "Schools mixed"
           },
           {
             "name": "schools_total",
             "type": "integer",
-            "title": "Schools total"
+            "description": "Schools total"
           },
           {
             "name": "enrolled_kindergarten_m",
             "type": "integer",
-            "title": "Enrolled kindergarten m"
+            "description": "Enrolled kindergarten m"
           },
           {
             "name": "enrolled_kindergarten_f",
             "type": "integer",
-            "title": "Enrolled kindergarten f"
+            "description": "Enrolled kindergarten f"
           },
           {
             "name": "enrolled_grade1_m",
             "type": "integer",
-            "title": "Enrolled grade1 m"
+            "description": "Enrolled grade1 m"
           },
           {
             "name": "enrolled_grade1_f",
             "type": "integer",
-            "title": "Enrolled grade1 f"
+            "description": "Enrolled grade1 f"
           },
           {
             "name": "enrolled_grade2_m",
             "type": "integer",
-            "title": "Enrolled grade2 m"
+            "description": "Enrolled grade2 m"
           },
           {
             "name": "enrolled_grade2_f",
             "type": "integer",
-            "title": "Enrolled grade2 f"
+            "description": "Enrolled grade2 f"
           },
           {
             "name": "enrolled_grade3_m",
             "type": "integer",
-            "title": "Enrolled grade3 m"
+            "description": "Enrolled grade3 m"
           },
           {
             "name": "enrolled_grade3_f",
             "type": "integer",
-            "title": "Enrolled grade3 f"
+            "description": "Enrolled grade3 f"
           },
           {
             "name": "enrolled_grade4_m",
             "type": "integer",
-            "title": "Enrolled grade4 m"
+            "description": "Enrolled grade4 m"
           },
           {
             "name": "enrolled_grade4_f",
             "type": "integer",
-            "title": "Enrolled grade4 f"
+            "description": "Enrolled grade4 f"
           },
           {
             "name": "enrolled_total_m",
             "type": "integer",
-            "title": "Enrolled total m"
+            "description": "Enrolled total m"
           },
           {
             "name": "enrolled_total_f",
             "type": "integer",
-            "title": "Enrolled total f"
+            "description": "Enrolled total f"
           },
           {
             "name": "enrolled_total",
             "type": "integer",
-            "title": "Enrolled total"
+            "description": "Enrolled total"
           },
           {
             "name": "examined_kindergarten_m",
             "type": "integer",
-            "title": "Examined kindergarten m"
+            "description": "Examined kindergarten m"
           },
           {
             "name": "examined_kindergarten_f",
             "type": "integer",
-            "title": "Examined kindergarten f"
+            "description": "Examined kindergarten f"
           },
           {
             "name": "examined_grade1_m",
             "type": "integer",
-            "title": "Examined grade1 m"
+            "description": "Examined grade1 m"
           },
           {
             "name": "examined_grade1_f",
             "type": "integer",
-            "title": "Examined grade1 f"
+            "description": "Examined grade1 f"
           },
           {
             "name": "examined_grade2_m",
             "type": "integer",
-            "title": "Examined grade2 m"
+            "description": "Examined grade2 m"
           },
           {
             "name": "examined_grade2_f",
             "type": "integer",
-            "title": "Examined grade2 f"
+            "description": "Examined grade2 f"
           },
           {
             "name": "examined_grade3_m",
             "type": "integer",
-            "title": "Examined grade3 m"
+            "description": "Examined grade3 m"
           },
           {
             "name": "examined_grade3_f",
             "type": "integer",
-            "title": "Examined grade3 f"
+            "description": "Examined grade3 f"
           },
           {
             "name": "examined_grade4_m",
             "type": "integer",
-            "title": "Examined grade4 m"
+            "description": "Examined grade4 m"
           },
           {
             "name": "examined_grade4_f",
             "type": "integer",
-            "title": "Examined grade4 f"
+            "description": "Examined grade4 f"
           },
           {
             "name": "examined_total_m",
             "type": "integer",
-            "title": "Examined total m"
+            "description": "Examined total m"
           },
           {
             "name": "examined_total_f",
             "type": "integer",
-            "title": "Examined total f"
+            "description": "Examined total f"
           },
           {
             "name": "examined_total",
             "type": "integer",
-            "title": "Examined total"
+            "description": "Examined total"
           },
           {
             "name": "teachers_m",
             "type": "integer",
-            "title": "Teachers m"
+            "description": "Teachers m"
           },
           {
             "name": "teachers_f",
             "type": "integer",
-            "title": "Teachers f"
+            "description": "Teachers f"
           },
           {
             "name": "teachers_total",
             "type": "integer",
-            "title": "Teachers total"
+            "description": "Teachers total"
           },
           {
             "name": "source_id",
             "type": "string",
-            "title": "Source id"
+            "description": "Source id"
           },
           {
             "name": "source_pages",
             "type": "string",
-            "title": "Source pages"
+            "description": "Printed page reference in source monograph"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 30
+      }
     },
     {
-      "name": "03_subnational_regions_households_01_budgets_16_okruzi_1925",
+      "name": "households_01_budgets_16_okruzi_1925",
       "path": "datasets/03_subnational_regions/tables/households_01_budgets_16_okruzi_1925.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 1232,
       "schema": {
         "fields": [
           {
             "name": "year",
             "type": "integer",
-            "title": "Year"
+            "description": "Reference calendar or census year"
           },
           {
             "name": "month",
             "type": "string",
-            "title": "Month"
+            "description": "Month"
           },
           {
             "name": "region_level",
             "type": "string",
-            "title": "Region level"
+            "description": "Region level"
           },
           {
             "name": "region_bg",
             "type": "string",
-            "title": "Region bg"
+            "description": "Subnational region name (Bulgarian)"
           },
           {
             "name": "region_en",
             "type": "string",
-            "title": "Region en"
+            "description": "Subnational region name (English)"
           },
           {
             "name": "category_group",
             "type": "string",
-            "title": "Category group"
+            "description": "Category group"
           },
           {
             "name": "item_bg",
             "type": "string",
-            "title": "Item bg"
+            "description": "Item (Bulgarian)"
           },
           {
             "name": "item_en",
             "type": "string",
-            "title": "Item en"
+            "description": "Item (English)"
           },
           {
             "name": "monthly_leva_per_household",
             "type": "integer",
-            "title": "Monthly leva per household"
+            "description": "Monthly leva per household"
           },
           {
             "name": "region_total_hh_leva",
             "type": "integer",
-            "title": "Region total hh leva"
+            "description": "Region total hh (leva)"
           },
           {
             "name": "region_total_per_cu_leva",
             "type": "number",
-            "title": "Region total per cu leva"
+            "description": "Region total per cu (leva)"
           },
           {
             "name": "region_food_share_pct",
             "type": "number",
-            "title": "Region food share pct"
+            "description": "Region food share (%)"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_page",
             "type": "string",
-            "title": "Source page"
+            "description": "Printed page reference in source monograph"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 1232
+      }
     },
     {
-      "name": "03_subnational_regions_politics_01_elections_okrug_votes_1914_1923",
+      "name": "politics_01_elections_okrug_votes_1914_1923",
       "path": "datasets/03_subnational_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 547,
       "schema": {
         "fields": [
           {
             "name": "assembly",
             "type": "string",
-            "title": "Assembly"
+            "description": "Bulgarian National Assembly number (Roman numerals)"
           },
           {
             "name": "election_date",
             "type": "string",
-            "title": "Election date"
+            "description": "Exact election date (ISO 8601 YYYY-MM-DD)"
           },
           {
             "name": "okrug_bg",
             "type": "string",
-            "title": "Okrug bg"
+            "description": "Administrative Okrug name (original Bulgarian)"
           },
           {
             "name": "okrug_en",
             "type": "string",
-            "title": "Okrug en"
+            "description": "Administrative Okrug name (English)"
           },
           {
             "name": "party_code",
             "type": "string",
-            "title": "Party code"
+            "description": "Party code"
           },
           {
             "name": "party_bg",
             "type": "string",
-            "title": "Party bg"
+            "description": "Party (Bulgarian)"
           },
           {
             "name": "party_en",
             "type": "string",
-            "title": "Party en"
+            "description": "Party (English)"
           },
           {
             "name": "party_family",
             "type": "string",
-            "title": "Party family"
+            "description": "Party family"
           },
           {
             "name": "votes",
             "type": "integer",
-            "title": "Votes"
+            "description": "Votes"
           },
           {
             "name": "okrug_total_valid_votes",
             "type": "integer",
-            "title": "Okrug total valid votes"
+            "description": "Okrug total valid votes"
           },
           {
             "name": "vote_share_pct",
             "type": "number",
-            "title": "Vote share pct"
+            "description": "Vote share (%)"
           },
           {
             "name": "seats_primary_quotient",
             "type": "integer",
-            "title": "Seats primary quotient"
+            "description": "Seats primary quotient"
           },
           {
             "name": "seats_supplementary",
             "type": "integer",
-            "title": "Seats supplementary"
+            "description": "Seats supplementary"
           },
           {
             "name": "seats_total",
             "type": "integer",
-            "title": "Seats total"
+            "description": "Seats total"
           },
           {
             "name": "source_nsi_id",
             "type": "string",
-            "title": "Source nsi id"
+            "description": "NSI Digital Library catalog ID (statlib.nsi.bg)"
           },
           {
             "name": "source_page",
             "type": "string",
-            "title": "Source page"
+            "description": "Printed page reference in source monograph"
           },
           {
             "name": "source_note",
             "type": "string",
-            "title": "Source note"
+            "description": "Provenance & diplomatic transcription note (incl. [QUIRK]s)"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 547
+      }
     },
     {
-      "name": "03_subnational_regions_region_crosswalk_1880_1934",
+      "name": "region_crosswalk_1880_1934",
       "path": "datasets/03_subnational_regions/tables/region_crosswalk_1880_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
-      "mediatype": "text/csv",
       "encoding": "utf-8",
+      "rows": 26,
       "schema": {
         "fields": [
           {
             "name": "okrug_1888_1900_bg",
             "type": "string",
-            "title": "Okrug 1888 1900 bg"
+            "description": "Okrug 1888 1900 (Bulgarian)"
           },
           {
             "name": "okrug_1888_1900_en",
             "type": "string",
-            "title": "Okrug 1888 1900 en"
+            "description": "Okrug 1888 1900 (English)"
           },
           {
             "name": "eastern_rumelia_dept_1880_1885",
             "type": "string",
-            "title": "Eastern rumelia dept 1880 1885"
+            "description": "Eastern rumelia dept 1880 1885"
           },
           {
             "name": "okrug_1901_1912_en",
             "type": "string",
-            "title": "Okrug 1901 1912 en"
+            "description": "Okrug 1901 1912 (English)"
           },
           {
             "name": "okrug_1920_1934_bg",
             "type": "string",
-            "title": "Okrug 1920 1934 bg"
+            "description": "Okrug 1920 1934 (Bulgarian)"
           },
           {
             "name": "okrug_1920_1934_en",
             "type": "string",
-            "title": "Okrug 1920 1934 en"
+            "description": "Okrug 1920 1934 (English)"
           },
           {
             "name": "oblast_1934_bg",
             "type": "string",
-            "title": "Oblast 1934 bg"
+            "description": "Oblast 1934 (Bulgarian)"
           },
           {
             "name": "oblast_1934_en",
             "type": "string",
-            "title": "Oblast 1934 en"
+            "description": "Oblast 1934 (English)"
           },
           {
             "name": "territory_regime_note",
             "type": "string",
-            "title": "Territory regime note"
+            "description": "Territory regime note"
           }
         ],
         "missingValues": [
           ""
         ]
-      },
-      "rowCount": 26
+      }
     }
   ]
 }

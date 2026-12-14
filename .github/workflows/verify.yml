@@ -9,7 +9,7 @@ on:
 
 jobs:
   verify:
-    name: Deterministic Verification (3,207 checks) & FAIR Integrity
+    name: Deterministic Verification (3,308 checks) & FAIR Integrity
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run zero-dependency deterministic verification suite (3,207 checks)
+      - name: Run zero-dependency deterministic verification suite (3,308 checks)
         run: python datasets/verify_all.py
 
       - name: Re-run OWID/Gapminder derived indicator builder

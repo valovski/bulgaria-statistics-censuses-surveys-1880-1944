@@ -76,4 +76,4 @@ farms_sav <- read_sav("datasets/03_subnational_regions/spss/economy_01_farms_mac
 
 - [`../datapackage.json`](../datapackage.json) follows **Frictionless Data Package 1.0**, declaring exact field types (`integer`, `number`, `string`), `missingValues: [""]`, row counts, CC BY 4.0 license, and creator ORCID for all 27 canonical CSVs.
 - [`../SHA256SUMS.txt`](../SHA256SUMS.txt) provides cryptographic SHA-256 checksums for every CSV, Excel workbook, SPSS `.sav`, OWID/Gapminder export, `datapackage.json`, `catalog.csv`, and `spss_excel_format_manifest.csv`.
-- Run `python datasets/verify_all.py` (zero external dependencies) to re-verify all `3,207` structural and arithmetic checks.
+- Run `python datasets/verify_all.py` (zero external dependencies) to re-verify all `3,308` structural and arithmetic checks.

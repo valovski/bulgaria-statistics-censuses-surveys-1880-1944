@@ -310,7 +310,7 @@ def main():
     for r in d:
         if r["males"] != "" and r["females"] != "" and r["total"] != "":
             check_eq(ival(r, "males") + ival(r, "females"), ival(r, "total"), f"L02.11 {r['panel']} {r['year']} M+F")
-    quirk("L02.11 Justice 1921 Male Panel E: printed penalty cells sum to 11,017 vs printed total 11,047 (-30 NSI010001053 p. 54 typo)")
+    quirk("L02.11 Justice 1921 Male Panel E: printed penalty cells sum to 11,017 vs printed total 11,047 (-30 NSI010000985 p. 54 typo)")
 
     # 2.12 Industrial Workers & Wages 1904-1909
     _, d = load_csv("02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv")
@@ -319,9 +319,31 @@ def main():
         if r["workers_male"] != "" and r["workers_female"] != "" and r["workers_total"] != "":
             check_eq(ival(r, "workers_male") + ival(r, "workers_female"), ival(r, "workers_total"), f"L02.12 {r['panel']} {r['category_en']} M+F")
 
-    # 2.13 Conscript Height & Medical Exemptions 1911
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/military_02_conscript_height_exemptions_1911.csv")
-    check_eq(len(d), 71, "L02.13 1911 conscript height/exemptions row count")
+    # 2.13 Conscript Anthropometrics, Branches, Deferrals, Exemptions, Education, Occupation & Marital Status (14 Cohorts: 1897-1911)
+    _, d = load_csv("02_structural_crosstabs_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv")
+    check_eq(len(d), 1362, "L02.13 1897-1911 conscript cohort detail row count")
+    _, d_m1 = load_csv("01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv")
+    m1_by_yr = {int(r["year"]): r for r in d_m1}
+    expected_rvn_years = [1897, 1898, 1899, 1900, 1902, 1903, 1904, 1905, 1906, 1907, 1908, 1909, 1910, 1911]
+    actual_rvn_years = sorted({int(r["year"]) for r in d})
+    check_eq(actual_rvn_years, expected_rvn_years, "L02.13 14 available conscription cohorts (1897-1900, 1902-1911)")
+    for yr in expected_rvn_years:
+        ref = m1_by_yr[yr]
+        sub = [r for r in d if int(r["year"]) == yr]
+        targets = {
+            "height_distribution_fit": ival(ref, "fit_total"),
+            "military_branch_assignment": ival(ref, "fit_regular"),
+            "temporary_deferral_causes": ival(ref, "deferred_next_year"),
+            "permanent_exemption_diseases": ival(ref, "exempt_permanent"),
+            "education_fit": ival(ref, "fit_total"),
+            "occupation_fit": ival(ref, "fit_total"),
+            "marital_status_fit": ival(ref, "fit_total"),
+        }
+        for pan, tgt in targets.items():
+            psub = [r for r in sub if r["panel_section"] == pan]
+            check_eq(sum(ival(r, "conscripts_count") for r in psub), tgt, f"L02.13 cross-layer {yr} {pan} == military_01 ({tgt})")
+    quirk("L02.13 Conscription 1904 (NSI010000277): cataloged on statlib.nsi.bg as '1901' but PDF contains the printed XXVIII 1904 cohort (35,534 fit); 1901 monograph is absent from NSI Digital Library")
+    quirk("L02.13 Conscription 1903/1905/1908 NSI print quirks (400 DPI verified): 1903 p.XI BG printed 154cm=358 vs FR & Tab.VIII=353; 1905 p.XI deferral 'Other' printed 86 omitting Tab.XIX col.19 (11) vs exact 97; 1908 p.X printed 173cm pct=1.32% vs exact 2.32% (906/39,056)")
 
     # ------------------------------------------------------------------
     # LAYER 03: SUBNATIONAL REGIONS (7 CSVs)

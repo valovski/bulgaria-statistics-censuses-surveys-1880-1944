@@ -45,7 +45,7 @@ Because this archive preserves official multi-panel historical tables without lo
 3. `census_03_households_religion_marital_1934.sav` (`70 × 40`) — **`WEIGHT BY households_total.`** All 70 rows are mutually exclusive atomic cells (`Urban`/`Rural` × 7 religions × 5 marital statuses = `1,284,993` households).
 4. `housing_01_urban_materials_utilities_1934.sav` (`132 × 11`) — **`WEIGHT BY value.`** **MANDATORY FILTER:** Select ONE `panel` (Panels A–F) and ONE `scope` (`Kingdom` vs `Urban`).
 5. `justice_01_convicted_comparative_1910_1929.sav` (`636 × 12`) — **`WEIGHT BY total.`** **MANDATORY FILTER:** Select ONE `panel` (Offenses / Education / Religion / Nationality / Sentences) and ONE `year`.
-6. `military_02_conscript_height_exemptions_1911.sav` (`71 × 9`) — **`WEIGHT BY conscripts_count.`** **MANDATORY FILTER:** Select ONE `panel_section` (height distribution vs. medical exemptions).
+6. `military_02_conscript_cohorts_detail_1897_1911.sav` (`71 × 9`) — **`WEIGHT BY conscripts_count.`** **MANDATORY FILTER:** Select ONE `panel_section` (height distribution vs. medical exemptions).
 
 **Grouped Distributions & Multi-Panel Surveys (Do NOT weight blindly across panels):**
 7. `economy_01_industry_encouraged_1904.sav` (`10 × 35`) — 10 mutually exclusive industry branches summing to Kingdom total (`166` firms).
