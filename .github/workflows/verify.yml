@@ -68,3 +68,6 @@ jobs:
           assert len(leaks) == 0, f"Forbidden image/PDF leak: {leaks}"
           print("[OK] All 27 CSV schemas, 27 SPSS .sav, 3 Excel workbooks, catalog, BG methodology & zero-image policy verified!")
           EOF
+
+      - name: Run permanent hostile-reviewer integrity audit
+        run: python datasets/audit_integrity.py

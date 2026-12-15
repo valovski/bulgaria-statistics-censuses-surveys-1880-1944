@@ -30,7 +30,17 @@ load_owid_national <- function(root = ".") {
            fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
 }
 
-load_gapminder_regional <- function(root = ".") {
-  read.csv(file.path(root, "exports", "owid_gapminder", "indicators_regional_gapminder.csv"),
+load_gapminder_12_okruzi_census <- function(root = ".") {
+  read.csv(file.path(root, "exports", "owid_gapminder", "gapminder_12_okruzi_census_panel_1887_1900.csv"),
+           fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
+}
+
+load_gapminder_16_okruzi_elections <- function(root = ".") {
+  read.csv(file.path(root, "exports", "owid_gapminder", "gapminder_16_okruzi_elections_panel_1914_1923.csv"),
+           fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
+}
+
+load_gapminder_16_okruzi_profile <- function(root = ".") {
+  read.csv(file.path(root, "exports", "owid_gapminder", "indicators_16_okruzi_interwar_profile_1923_1926.csv"),
            fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
 }

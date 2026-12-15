@@ -57,17 +57,17 @@ year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,un
 1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1933,1933,306,buildings,NSI010007969,p. 63
 1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1934,1934,305,buildings,NSI010007969,p. 63
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",79192,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,1 story,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),2493,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),2493,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),57454,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От дървен материал,Wood,11310,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",129077,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",29523,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,2 stories,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),4743,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),4743,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),15116,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От дървен материал,Wood,1775,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",16005,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",5554,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material_Memo,От тях: с железобетонна конструкция (memo),Of which: reinforced concrete structure (memo),2917,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),2917,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),408,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От дървен материал,Wood,7,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",62,buildings,NSI010007969,p. 147
@@ -79,8 +79,8 @@ year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,un
 1934,D_urban_utilities,Urban,1 story,Utility_Combination,Електрическа и водопроводна,Electricity and running water,18136,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,1 story,Utility_Combination,Електрическа и канализационна,Electricity and sewer,962,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,1 story,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",9310,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,1 story,Utility_Memo,С централно отопление (memo),With central heating (memo),303,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,1 story,Utility_Memo,С асансьор (memo),With elevator (memo),6,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Memo,С централно отопление (справочно),With central heating (memo),303,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,1 story,Utility_Memo,С асансьор (справочно),With elevator (memo),6,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Без инсталации,No utility installations,28460,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Само електрическа инсталация,Electricity only,13978,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Само водопроводна инсталация,Running water only,1083,buildings,NSI010007969,p. 175
@@ -89,8 +89,8 @@ year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,un
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Електрическа и водопроводна,Electricity and running water,8270,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,Електрическа и канализационна,Electricity and sewer,877,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,2 stories,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",9287,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С централно отопление (memo),With central heating (memo),489,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С асансьор (memo),With elevator (memo),11,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С централно отопление (справочно),With central heating (memo),489,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,2 stories,Utility_Memo,С асансьор (справочно),With elevator (memo),11,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Без инсталации,No utility installations,337,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Само електрическа инсталация,Electricity only,671,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Само водопроводна инсталация,Running water only,36,buildings,NSI010007969,p. 175
@@ -99,8 +99,8 @@ year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,un
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Електрическа и водопроводна,Electricity and running water,791,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,Електрическа и канализационна,Electricity and sewer,112,buildings,NSI010007969,p. 175
 1934,D_urban_utilities,Urban,3+ stories,Utility_Combination,"Електрическа, водопроводна и канализационна","Electricity, running water and sewer",4030,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С централно отопление (memo),With central heating (memo),586,buildings,NSI010007969,p. 175
-1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С асансьор (memo),With elevator (memo),85,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С централно отопление (справочно),With central heating (memo),586,buildings,NSI010007969,p. 175
+1934,D_urban_utilities,Urban,3+ stories,Utility_Memo,С асансьор (справочно),With elevator (memo),85,buildings,NSI010007969,p. 175
 1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Жилищни сгради (Табл. 7),Residential buildings (Tabl. 7),195388,buildings,NSI010007969,"pp. 203, 245"
 1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Жилища в жилищни сгради (Табл. 7),Dwellings in residential buildings (Tabl. 7),219175,dwellings,NSI010007969,"pp. 203, 245"
 1934,E_urban_dwellings_crowding,Urban,1 story,Dwellings_Occupancy,Помещения в жилищни сгради (Табл. 7),Rooms in residential buildings (Tabl. 7),580613,rooms,NSI010007969,"pp. 203, 245"
