@@ -57,3 +57,6 @@ This monograph archive (DOI #2) is the direct companion to the 23-volume *Statis
 ## 7. Planned Manual Blind Audit (Pre-Data-Paper Release)
 
 Prior to freezing the formal Zenodo release for peer-reviewed data paper submission, the curator will execute a stratified random cell-level blind audit (`n = 300` independent, non-summing cells drawn across all 3 layers against original NSI page renders, `seed = 2026`) to report exact empirical cell-level accuracy, Clopper–Pearson 95% confidence intervals, and error profile in [`audit/README.md`](audit/README.md).
+
+### Transliteration Standard (Bulgarian Cyrillic to Latin)
+All English-language geographic, administrative, and institutional transliterations (`*_en` columns, variable names, and documentation) follow the official **Bulgarian Law on Transliteration (2009) — Streamlined System (*Обтекаема система*)**, endorsed internationally by **UNGEGN Resolution X/6 (2012)** and **BGN/PCGN (2013)** (e.g., *Vratsa*, *Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*, *Strumitsa*, *Gyumyurdzhina*, *okrug*, *oblast*, *chitalishta*). Original Bulgarian Cyrillic strings (`*_bg`)—and verbatim archival French spellings (`*_fr`) where printed in the bilingual NSI originals—are preserved alongside the standardized English columns without alteration.

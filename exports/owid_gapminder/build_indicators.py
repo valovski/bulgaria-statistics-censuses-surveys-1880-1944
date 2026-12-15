@@ -204,7 +204,7 @@ def build_regional_gapminder_panels():
             bud_map[r["region_en"]] = (fval(r, "region_total_per_cu_leva"), fval(r, "region_food_share_pct"))
     # Handle slight spelling harmonization between 1925/1926/1923 okrug names
     def norm_ok(name):
-        m = {"Vratza": "Vratsa", "Stara Zagora": "Stara Zagora", "Tarnovo": "Tarnovo", "Veliko Tarnovo": "Tarnovo", "Shumen": "Shumen", "Mastanli": "Mastanli", "Pashmakli": "Pashmakli", "Ruse": "Ruse", "Rousse": "Ruse"}
+        m = {"Vratsa": "Vratsa", "Stara Zagora": "Stara Zagora", "Tarnovo": "Tarnovo", "Veliko Tarnovo": "Tarnovo", "Shumen": "Shumen", "Mastanli": "Mastanli", "Pashmakli": "Pashmakli", "Ruse": "Ruse", "Rousse": "Ruse"}
         return m.get(name, name)
     bud_norm = {norm_ok(k): v for k, v in bud_map.items()}
     el_norm = {norm_ok(k): v for k, v in elec_1923_map.items()}
