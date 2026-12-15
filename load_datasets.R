@@ -1,5 +1,5 @@
 # Quick R loader for:
-# Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880-1944)
+# Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880-1944)
 #
 # Usage:
 #   source("load_datasets.R")
@@ -30,7 +30,7 @@ load_owid_national <- function(root = ".") {
            fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
 }
 
-load_gapminder_subnational <- function(root = ".") {
-  read.csv(file.path(root, "exports", "owid_gapminder", "indicators_subnational_gapminder.csv"),
+load_gapminder_regional <- function(root = ".") {
+  read.csv(file.path(root, "exports", "owid_gapminder", "indicators_regional_gapminder.csv"),
            fileEncoding = "UTF-8", na.strings = "", stringsAsFactors = FALSE)
 }

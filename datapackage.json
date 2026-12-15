@@ -1,7 +1,7 @@
 {
   "profile": "tabular-data-package",
   "name": "bulgaria-statistics-monographs-1880-1944",
-  "title": "Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880-1944)",
+  "title": "Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880-1944)",
   "version": "1.0.0",
   "licenses": [
     {
@@ -1301,7 +1301,7 @@
     },
     {
       "name": "census_01_1934_religion_language_education",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/census_01_1934_religion_language_education.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -1386,7 +1386,7 @@
     },
     {
       "name": "census_02_active_pop_class_1910_1934",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/census_02_active_pop_class_1910_1934.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -1466,7 +1466,7 @@
     },
     {
       "name": "census_03_households_religion_marital_1934",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/census_03_households_religion_marital_1934.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/census_03_households_religion_marital_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -1681,7 +1681,7 @@
     },
     {
       "name": "economy_01_industry_encouraged_1904",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_01_industry_encouraged_1904.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -1871,7 +1871,7 @@
     },
     {
       "name": "economy_02_establishments_census_1926",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_02_establishments_census_1926.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2046,7 +2046,7 @@
     },
     {
       "name": "economy_03_land_ownership_1897_1908",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_03_land_ownership_1897_1908.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2116,7 +2116,7 @@
     },
     {
       "name": "economy_04_farm_tenure_machinery_1926_1934",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2391,7 +2391,7 @@
     },
     {
       "name": "economy_05_cooperatives_1890_1942",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/economy_05_cooperatives_1890_1942.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2596,7 +2596,7 @@
     },
     {
       "name": "households_01_budgets_3_classes_1925",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/households_01_budgets_3_classes_1925.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/households_01_budgets_3_classes_1925.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2671,7 +2671,7 @@
     },
     {
       "name": "housing_01_urban_materials_utilities_1934",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/housing_01_urban_materials_utilities_1934.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2741,7 +2741,7 @@
     },
     {
       "name": "justice_01_convicted_comparative_1910_1929",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/justice_01_convicted_comparative_1910_1929.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/justice_01_convicted_comparative_1910_1929.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -2816,7 +2816,7 @@
     },
     {
       "name": "labor_01_industrial_workers_wages_1904_1909",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3041,7 +3041,7 @@
     },
     {
       "name": "military_02_conscript_cohorts_detail_1897_1911",
-      "path": "datasets/02_structural_crosstabs_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv",
+      "path": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3101,7 +3101,7 @@
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
-      "path": "datasets/03_subnational_regions/tables/census_01_okruzi_1888_1900_comparative.csv",
+      "path": "datasets/03_regions/tables/census_01_okruzi_1888_1900_comparative.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3281,7 +3281,7 @@
     },
     {
       "name": "demography_01_eastern_rumelia_okruzi_1880_1885",
-      "path": "datasets/03_subnational_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv",
+      "path": "datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3466,7 +3466,7 @@
     },
     {
       "name": "economy_01_farms_machinery_16_okruzi_1926",
-      "path": "datasets/03_subnational_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv",
+      "path": "datasets/03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3706,7 +3706,7 @@
     },
     {
       "name": "education_01_ottoman_macedonia_thrace_1893_1896",
-      "path": "datasets/03_subnational_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv",
+      "path": "datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3921,7 +3921,7 @@
     },
     {
       "name": "households_01_budgets_16_okruzi_1925",
-      "path": "datasets/03_subnational_regions/tables/households_01_budgets_16_okruzi_1925.csv",
+      "path": "datasets/03_regions/tables/households_01_budgets_16_okruzi_1925.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -3946,12 +3946,12 @@
           {
             "name": "region_bg",
             "type": "string",
-            "description": "Subnational region name (Bulgarian)"
+            "description": "Regional region name (Bulgarian)"
           },
           {
             "name": "region_en",
             "type": "string",
-            "description": "Subnational region name (English)"
+            "description": "Regional region name (English)"
           },
           {
             "name": "category_group",
@@ -4006,7 +4006,7 @@
     },
     {
       "name": "politics_01_elections_okrug_votes_1914_1923",
-      "path": "datasets/03_subnational_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv",
+      "path": "datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",
@@ -4106,7 +4106,7 @@
     },
     {
       "name": "region_crosswalk_1880_1934",
-      "path": "datasets/03_subnational_regions/tables/region_crosswalk_1880_1934.csv",
+      "path": "datasets/03_regions/tables/region_crosswalk_1880_1934.csv",
       "profile": "tabular-data-resource",
       "format": "csv",
       "encoding": "utf-8",

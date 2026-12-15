@@ -1,4 +1,4 @@
-# Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)
+# Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)
 
 > **Documentation Status Note:** Core architecture, verification rules, and data curation were directed by the curator (Vladimir Valovski, Sofia University "St. Kliment Ohridski"), with AI-assisted visual transcription and initial documentation drafting (Google Gemini multimodal vision, December 2026). Per-table prose in `datasets/CODEBOOK.md` and `datasets/METHODOLOGY_EN.md` is undergoing final manual historical audit ahead of formal Zenodo release and data paper submission.
 
@@ -13,12 +13,12 @@ Designed as **DOI #2** of the three-part *Bulgarian Historical Statistics Archiv
 | Metric | Value |
 | :--- | :--- |
 | **Time Span** | `1880–1944` (Principality of Bulgaria, Eastern Rumelia, Ottoman Macedonia & Thrace, Kingdom of Bulgaria) |
-| **Canonical CSV Tables** | **27** UTF-8 (no BOM, LF) CSVs across **3 Unit-of-Analysis layers** |
+| **Primary CSV Tables** | **27** UTF-8 (no BOM, LF) CSVs across **3 Unit-of-Analysis layers** |
 | **Total Structured Data** | **7,120** data rows · **102,876** cells |
 | **Primary Source Monographs** | **48** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
 | **Deterministic Verification** | **`3,308` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
 | **Confirmed Source Quirks** | **15** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
-| **Distribution Formats** | Canonical CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v1.0.0`) |
+| **Distribution Formats** | Primary CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v1.0.0`) |
 | **License** | **CC BY 4.0** (curated datasets, schemas, scripts & docs; original NSI volumes remain public domain under Bulgarian Copyright Act Art. 4) |
 
 ---
@@ -36,7 +36,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 6. `military_01_conscription_cohorts_1897_1911.csv` — Annual age-20 conscription cohorts by ethnicity, literacy & military fitness (`1897–1911`)
 7. `politics_01_elections_national_parties_1908_1923.csv` — National parliamentary election votes, candidates & seats across 8 Assemblies (`XIV 1908`–`XXI Nov 1923`)
 
-### Layer 02 — Structural Cross-Tabs & Thematic Surveys (`datasets/02_structural_crosstabs_surveys/tables/`, 13 CSVs)
+### Layer 02 — Censuses & Surveys & Thematic Surveys (`datasets/02_censuses_and_surveys/tables/`, 13 CSVs)
 1. `census_01_1934_religion_language_education.csv` — 1934 Census: 27 mother tongues × 7 religions (`N = 6,077,939`) + literacy by language, sex, urban/rural & 7 Oblasti (All ages & Age `10+`)
 2. `census_02_active_pop_class_1910_1934.csv` — Active & dependent population by economic sector and social class position (`1910, 1920, 1926, 1934`, `N = 6,077,939`)
 3. `census_03_households_religion_marital_1934.csv` — 1934 Households (`N = 1,284,993`) by urban/rural × 7 religions × 5 marital statuses × exact household sizes (`1..30, 31+`)
@@ -51,7 +51,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 12. `labor_01_industrial_workers_wages_1904_1909.csv` — 1909 Industrial Workers Survey (`12,918` workers: daily wage bills, M/F pay gap, literacy, working hours, child labor `≤15`, strikes)
 13. `military_02_conscript_cohorts_detail_1897_1911.csv` — 14 Conscription Cohorts (`1897–1900`, `1902–1911`; `N = 493,864` fit): 1-cm height distributions, military branches, deferrals, medical exemptions, education, occupation & marital status (`1,362` rows)
 
-### Layer 03 — Subnational Regions & Crosswalk (`datasets/03_subnational_regions/tables/`, 7 CSVs)
+### Layer 03 — Regions & Crosswalk (`datasets/03_regions/tables/`, 7 CSVs)
 1. `region_crosswalk_1880_1934.csv` — Administrative boundary crosswalk harmonizing Eastern Rumelia (`1880–1885`), 22 early Okruzi, 12 Okruzi (`1901–1912`), 16 Interwar Okruzi (`1920–1934`), and 7 Oblasti (`1934`)
 2. `demography_01_eastern_rumelia_okruzi_1880_1885.csv` — Eastern Rumelia Censuses by Okoliya (`1880`: 29 okolii, `N = 815,951` incl. Bulgarian/Greek refugees; `1885`: 28 okolii, `N = 975,030` across 11 nationalities)
 3. `census_01_okruzi_1888_1900_comparative.csv` — Boundary-harmonized 12-Okruzi panel (`1887, 1892, 1900`; `96,345.5 km²`): urban/rural population, density, 6 religions & literacy by sex
@@ -66,7 +66,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 
 To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-play normalized indicators for visualization and cross-regional comparison, [`exports/owid_gapminder/build_indicators.py`](exports/owid_gapminder/build_indicators.py) deterministically computes:
 - `indicators_national_owid.csv` — `44` years × `31` inflation- and denominator-safe indicators (`Bulgaria`, `BGR`)
-- `indicators_subnational_gapminder.csv` — `112` `(region, year)` subnational bubble-chart rows (`1887–1926`)
+- `indicators_regional_gapminder.csv` — `112` `(region, year)` regional bubble-chart rows (`1887–1926`)
 - `indicators_cooperatives_survival_1890_1942.csv` — `132` 52-year cooperative survival rows by sector & foundation cohort
 - `indicators_metadata.csv` — exact formulas, denominators, units & boundary/regime caveats
 
@@ -75,7 +75,7 @@ To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-pla
 ## Quick Start
 
 ```bash
-# Verify all 27 canonical CSVs (3,308 deterministic checks, 0 errors)
+# Verify all 27 primary CSVs (3,308 deterministic checks, 0 errors)
 python datasets/verify_all.py
 
 # Regenerate OWID / Gapminder derived indicators
@@ -84,7 +84,7 @@ python exports/owid_gapminder/build_indicators.py
 
 **Python:**
 ```python
-from load_datasets import load_table, load_owid_national, load_gapminder_subnational
+from load_datasets import load_table, load_owid_national, load_gapminder_regional
 farms_1926 = load_table("economy_01_farms_machinery_16_okruzi_1926")
 owid = load_owid_national()
 ```
@@ -93,7 +93,7 @@ owid = load_owid_national()
 ```r
 source("load_datasets.R")
 farms_1926 <- load_table("economy_01_farms_machinery_16_okruzi_1926")
-gap <- load_gapminder_subnational()
+gap <- load_gapminder_regional()
 ```
 
 ---
@@ -107,4 +107,4 @@ gap <- load_gapminder_subnational()
 
 ## Citation
 
-> Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 1.0.0) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.
+> Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 1.0.0) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.

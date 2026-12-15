@@ -26,7 +26,7 @@ jobs:
       - name: Re-run OWID/Gapminder derived indicator builder
         run: python exports/owid_gapminder/build_indicators.py
 
-      - name: Verify cryptographic SHA256SUMS.txt (64 files)
+      - name: Verify cryptographic SHA256SUMS.txt (66 files)
         run: sha256sum -c SHA256SUMS.txt
 
       - name: Validate Frictionless datapackage.json, catalog, exports & zero third-party scan leaks
@@ -34,7 +34,7 @@ jobs:
           python - << 'EOF'
           import csv, glob, json, os
 
-          # 1. Validate Frictionless datapackage.json (all 27 canonical CSVs)
+          # 1. Validate Frictionless datapackage.json (all 27 primary CSVs)
           with open("datapackage.json", encoding="utf-8") as f:
               dp = json.load(f)
           assert len(dp["resources"]) == 27, f"Expected 27 resources, got {len(dp['resources'])}"

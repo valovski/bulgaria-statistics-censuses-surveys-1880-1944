@@ -1,6 +1,6 @@
 # Data Coverage Matrix (1880–1944)
 
-Summary of thematic, temporal, and geographic coverage across all **27 canonical datasets** in `bulgaria-statistics-monographs-1880-1944`.
+Summary of thematic, temporal, and geographic coverage across all **27 primary datasets** in `bulgaria-statistics-monographs-1880-1944`.
 
 | Layer | File | Theme | Years Covered | Geographic Unit | Rows | Cols | Primary NSI Source IDs |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |
@@ -32,4 +32,4 @@ Summary of thematic, temporal, and geographic coverage across all **27 canonical
 | **L03** | `economy_01_farms_machinery_16_okruzi_1926.csv` | Regional Agriculture | 1926 | 16 Interwar Okruzi (U/R/Total) | 48 | 45 | `NSI010001058` |
 | **L03** | `politics_01_elections_okrug_votes_1914_1923.csv` | Electoral Geography | 1914, 1919, 1920, Apr/Nov 1923 | 14–16 Okruzi × Parties | 547 | 17 | `NSI010000744`, `702`, `745` |
 
-**Total:** `27` canonical CSVs · `7,120` data rows · `102,876` cells · `48` distinct NSI source monographs.
+**Total:** `27` primary CSVs · `7,120` data rows · `102,876` cells · `48` distinct NSI source monographs.

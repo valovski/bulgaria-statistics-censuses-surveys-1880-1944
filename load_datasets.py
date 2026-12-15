@@ -1,9 +1,9 @@
 """
 Quick Python loader for:
-Historical Monographs, Micro-Censuses and Subnational Surveys of the Kingdom of Bulgaria (1880-1944)
+Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880-1944)
 
 Usage:
-    from load_datasets import load_table, list_tables, load_owid_national, load_gapminder_subnational
+    from load_datasets import load_table, list_tables, load_owid_national, load_gapminder_regional
     df = load_table("economy_01_farms_machinery_16_okruzi_1926")
 """
 
@@ -17,7 +17,7 @@ OWID_DIR = os.path.join(REPO_ROOT, "exports", "owid_gapminder")
 
 
 def list_tables():
-    """Return sorted list of (layer, stem, rel_path) for all 27 canonical CSVs."""
+    """Return sorted list of (layer, stem, rel_path) for all 27 primary CSVs."""
     out = []
     for fp in sorted(glob.glob(os.path.join(DATASETS_DIR, "*", "tables", "*.csv"))):
         rel = os.path.relpath(fp, REPO_ROOT).replace("\\", "/")
@@ -28,7 +28,7 @@ def list_tables():
 
 
 def load_table(name: str) -> pd.DataFrame:
-    """Load any canonical table by filename stem (without .csv) or relative path."""
+    """Load any primary table by filename stem (without .csv) or relative path."""
     if os.path.exists(os.path.join(REPO_ROOT, name)):
         return pd.read_csv(os.path.join(REPO_ROOT, name), na_values=[""], keep_default_na=False)
     for _, stem, rel in list_tables():
@@ -41,12 +41,12 @@ def load_owid_national() -> pd.DataFrame:
     return pd.read_csv(os.path.join(OWID_DIR, "indicators_national_owid.csv"), na_values=[""], keep_default_na=False)
 
 
-def load_gapminder_subnational() -> pd.DataFrame:
-    return pd.read_csv(os.path.join(OWID_DIR, "indicators_subnational_gapminder.csv"), na_values=[""], keep_default_na=False)
+def load_gapminder_regional() -> pd.DataFrame:
+    return pd.read_csv(os.path.join(OWID_DIR, "indicators_regional_gapminder.csv"), na_values=[""], keep_default_na=False)
 
 
 if __name__ == "__main__":
     tbls = list_tables()
-    print(f"Found {len(tbls)} canonical datasets:")
+    print(f"Found {len(tbls)} primary datasets:")
     for layer, stem, _ in tbls:
         print(f"  [{layer}] {stem}")

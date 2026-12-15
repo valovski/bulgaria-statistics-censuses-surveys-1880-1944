@@ -4,7 +4,7 @@
 
 ## 1. Scope, Selection Criteria & Visual Transcription Pipeline (0% Raw OCR for Numbers)
 
-**Scope & AI-Assisted Table Selection Disclosure:** From the `535` digitized pre-1945 thematic monographs, censuses, and surveys in the NSI Digital Library (`1880–1944`), table selection followed an explicit two-stage triage (programmatic catalog inventory + visual inspection of bilingual Bulgarian–French Tables of Contents across candidate series, assisted by an LLM to prioritize high-utility series for historical sociology, demography, political history, and economic history; final inclusion/exclusion decisions validated by the curator). Accordingly, this archive is a **curated core research collection (`27` canonical CSVs from `61` primary monographs)** rather than an exhaustive digitization of every local ledger; full inclusion/exclusion rationale is documented in [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md) and [`../catalog.csv`](../catalog.csv).
+**Scope & AI-Assisted Table Selection Disclosure:** From the `535` digitized pre-1945 thematic monographs, censuses, and surveys in the NSI Digital Library (`1880–1944`), table selection followed an explicit two-stage triage (programmatic catalog inventory + visual inspection of bilingual Bulgarian–French Tables of Contents across candidate series, assisted by an LLM to prioritize high-utility series for historical sociology, demography, political history, and economic history; final inclusion/exclusion decisions validated by the curator). Accordingly, this archive is a **curated core research collection (`27` primary CSVs from `61` primary monographs)** rather than an exhaustive digitization of every local ledger; full inclusion/exclusion rationale is documented in [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md) and [`../catalog.csv`](../catalog.csv).
 
 Historical Bulgarian statistical monographs (`1880–1944`) use archaic pre-1945 Cyrillic orthography (`ѣ`, `ѫ`, trailing `ъ`/`ь`), bilingual Bulgarian–French headers, dense multi-level spans, faint hairline dots/dashes, and variable letterpress ink density. Standard OCR engines introduce high digit-substitution rates (`3`/`8`, `5`/`6`, `0`/`6`) and column-shift errors on such tables.
 
@@ -17,17 +17,17 @@ Accordingly, **zero raw OCR output was used for numeric transcription**:
 ## 2. Diplomatic Transcription Standard (`[QUIRK]` Policy)
 
 Following modern historical data curation standards, **confirmed original NSI printing errors are never silently altered**:
-- Printed values are preserved verbatim in the canonical CSVs, with the exact discrepancy documented in `source_note`, logged explicitly as `[QUIRK]` in [`verify_all.py`](verify_all.py), and cataloged in [`CODEBOOK.md`](CODEBOOK.md).
-- Where a printed summary line omitted an entire administrative unit (e.g., `NSI010000145` p. 66 omitting Salonica Sandjak from the printed Salonica Vilayet Primary subtotal) or transposed two printed row labels (e.g., `NSI010000145` p. 84 swapping Skopje and Salonica Secondary recap labels), the canonical dataset records the verified unit-table reconstruction while explicitly documenting the exact printed typo in `source_note` and `CODEBOOK.md`.
+- Printed values are preserved verbatim in the primary CSVs, with the exact discrepancy documented in `source_note`, logged explicitly as `[QUIRK]` in [`verify_all.py`](verify_all.py), and cataloged in [`CODEBOOK.md`](CODEBOOK.md).
+- Where a printed summary line omitted an entire administrative unit (e.g., `NSI010000145` p. 66 omitting Salonica Sandjak from the printed Salonica Vilayet Primary subtotal) or transposed two printed row labels (e.g., `NSI010000145` p. 84 swapping Skopje and Salonica Secondary recap labels), the primary dataset records the verified unit-table reconstruction while explicitly documenting the exact printed typo in `source_note` and `CODEBOOK.md`.
 
 ## 3. Missingness Semantics Across Formats
 
-| Original NSI Print Symbol | Statistical Meaning | Canonical CSV | Excel `.xlsx` | SPSS `.sav` | Python / R |
+| Original NSI Print Symbol | Statistical Meaning | Primary CSV | Excel `.xlsx` | SPSS `.sav` | Python / R |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `—` (em-dash / horizontal bar) | **True zero** (`0` occurrences) | `0` | `0` (numeric) | `0` (numeric) | `0` |
 | `.`, `...`, blank cell, or uncollected category | **Not available / not tabulated / not applicable** | `""` (empty string) | `None` (true blank cell) | `SYSMIS` (row preserved intact) | `NaN` / `NA` |
 
-No placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"-"`, `"..."`) are permitted anywhere in the 27 canonical CSVs (enforced automatically by `verify_all.py`).
+No placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"-"`, `"..."`) are permitted anywhere in the 27 primary CSVs (enforced automatically by `verify_all.py`).
 
 ## 4. Boundary, Territory & Currency Regime Discipline
 
@@ -40,7 +40,7 @@ Researchers using these monographs across `1880–1944` must account for five ma
 
 ## 5. Derived OWID / Gapminder Exports (`exports/owid_gapminder/`)
 
-Canonical tables in `datasets/` remain 100% raw primary counts. Derived ratios, shares, Effective Number of Parties (`ENP`), per-1,000-farm mechanization indices, and cooperative survival curves are isolated in `exports/owid_gapminder/` and built transparently by `build_indicators.py`. Every derived indicator uses an **exact internal denominator** from the same primary source (e.g., proportional urban mortality `%` rather than dividing urban deaths by national population; bilateral trade `%` shares rather than unadjusted nominal currency across regimes).
+Primary tables in `datasets/` remain 100% raw primary counts. Derived ratios, shares, Effective Number of Parties (`ENP`), per-1,000-farm mechanization indices, and cooperative survival curves are isolated in `exports/owid_gapminder/` and built transparently by `build_indicators.py`. Every derived indicator uses an **exact internal denominator** from the same primary source (e.g., proportional urban mortality `%` rather than dividing urban deaths by national population; bilateral trade `%` shares rather than unadjusted nominal currency across regimes).
 
 ## 6. Cross-DOI Reconciliation with Companion Statistical Yearbooks Archive (`1880–1942`)
 

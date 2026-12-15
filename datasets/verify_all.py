@@ -4,10 +4,10 @@ Deterministic Verification Suite for:
 Kingdom of Bulgaria Historical Monographs & Micro-Censuses (1880-1944)
 Repository: valovski/bulgaria-statistics-monographs-1880-1944 (DOI #2)
 
-Verifies all 27 canonical CSV datasets across 3 unit-of-analysis layers:
+Verifies all 27 primary CSV datasets across 3 unit-of-analysis layers:
   - 01_national_time_series/tables/          (7 CSVs)
-  - 02_structural_crosstabs_surveys/tables/  (13 CSVs)
-  - 03_subnational_regions/tables/           (7 CSVs incl. region_crosswalk_1880_1934.csv)
+  - 02_censuses_and_surveys/tables/  (13 CSVs)
+  - 03_regions/tables/           (7 CSVs incl. region_crosswalk_1880_1934.csv)
 
 Standards enforced:
   1. Pure UTF-8 without BOM, LF endings, consistent column counts, zero forbidden placeholder
@@ -102,7 +102,7 @@ def main():
     print("=" * 78)
 
     all_csvs = sorted(glob.glob(os.path.join(ROOT, "*", "tables", "*.csv")))
-    check_eq(len(all_csvs), 27, "Total canonical CSV files count")
+    check_eq(len(all_csvs), 27, "Total primary CSV files count")
 
     # ------------------------------------------------------------------
     # LAYER 01: NATIONAL TIME SERIES (7 CSVs)
@@ -215,10 +215,10 @@ def main():
     # ------------------------------------------------------------------
     # LAYER 02: STRUCTURAL CROSS-TABS & SURVEYS (13 CSVs)
     # ------------------------------------------------------------------
-    print("\n--- Layer 02: Structural Cross-Tabs & Surveys (13 tables) ---")
+    print("\n--- Layer 02: Censuses & Surveys (13 tables) ---")
 
     # 2.1 Census 1934 Religion x Language x Education
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/census_01_1934_religion_language_education.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv")
     check_eq(len(d), 621, "L02.1 1934 census row count")
     pa = [r for r in d if r["panel"].startswith("A")]
     check_eq(sum(ival(r, "total") for r in pa), 6077939, "L02.1 Panel A total pop == 6,077,939")
@@ -229,7 +229,7 @@ def main():
         check_eq(ival(r, "males") + ival(r, "females"), ival(r, "total"), f"L02.1 M+F {r['panel']} {r['scope']}")
 
     # 2.2 Active Population & Class 1910-1934
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/census_02_active_pop_class_1910_1934.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv")
     check_eq(len(d), 181, "L02.2 active pop row count")
     p34 = [r for r in d if r["year"] == "1934"]
     check_eq(sum(ival(r, "total") for r in p34), 6077939, "L02.2 1934 active+dependent == 6,077,939")
@@ -237,7 +237,7 @@ def main():
         check_eq(ival(r, "males") + ival(r, "females"), ival(r, "total"), f"L02.2 M+F {r['year']} {r['sector_en']}")
 
     # 2.3 Households x Religion x Marital Status 1934
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/census_03_households_religion_marital_1934.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/census_03_households_religion_marital_1934.csv")
     check_eq(len(d), 70, "L02.3 1934 households row count")
     size_cols = [c for c in d[0] if c.startswith("hh_size_")]
     for r in d:
@@ -245,7 +245,7 @@ def main():
     check_eq(sum(ival(r, "households_total") for r in d), 1284993, "L02.3 total households == 1,284,993")
 
     # 2.4 Encouraged Industry 1904
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/economy_01_industry_encouraged_1904.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv")
     check_eq(len(d), 10, "L02.4 1904 encouraged industry row count")
     check_eq(sum(ival(r, "establishments") for r in d), 166, "L02.4 firms == 166")
     check_eq(sum(fval(r, "placed_capital_1904_leva") for r in d), 36144720.66, "L02.4 capital placed", tol=0.02)
@@ -255,7 +255,7 @@ def main():
         check_eq(ival(r, "admin_tech_total") + ival(r, "workers_total"), ival(r, "personnel_total"), f"L02.4 {r['industry_en']} staff")
 
     # 2.5 Establishments Census 1926
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/economy_02_establishments_census_1926.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv")
     check_eq(len(d), 23, "L02.5 1926 establishments row count")
     check_eq(sum(ival(r, "establishments_total") for r in d), 197784, "L02.5 establishments == 197,784")
     check_eq(sum(ival(r, "employed_total") for r in d), 368022, "L02.5 employed == 368,022")
@@ -264,14 +264,14 @@ def main():
         check_eq(ival(r, "rural_establishments") + ival(r, "urban_establishments"), ival(r, "establishments_total"), f"L02.5 {r['branch_en']} U+R estab")
 
     # 2.6 Land Ownership 1897 & 1908
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/economy_03_land_ownership_1897_1908.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv")
     check_eq(len(d), 76, "L02.6 land ownership row count")
     for yr, exp_h in [("1897", 799588), ("1908", 933367)]:
         sub = [r for r in d if r["year"] == yr and "size" in r["panel"].lower()]
         check_eq(sum(ival(r, "holdings_total") for r in sub), exp_h, f"L02.6 {yr} private holdings")
 
     # 2.7 Farm Tenure & Machinery 1926 & 1934
-    _, d_farm_l02 = load_csv("02_structural_crosstabs_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv")
+    _, d_farm_l02 = load_csv("02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv")
     check_eq(len(d_farm_l02), 66, "L02.7 farm tenure 1926/1934 row count")
     f26 = [r for r in d_farm_l02 if r["year"] == "1926"]
     f34 = [r for r in d_farm_l02 if r["year"] == "1934"]
@@ -283,7 +283,7 @@ def main():
                  ival(r, "farms_total"), f"L02.7 1926 tenure {r['settlement_type']} {r['size_bracket_en']}")
 
     # 2.8 Cooperatives 1890-1942
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/economy_05_cooperatives_1890_1942.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv")
     check_eq(len(d), 24, "L02.8 cooperatives row count")
     fc_cols = [c for c in d[0] if c.startswith("founded_") and c != "founded_total"]
     ac_cols = [c for c in d[0] if c.startswith("active_founded_")]
@@ -297,15 +297,15 @@ def main():
     quirk("L02.8 Cooperatives 1941 Rural: NSI010001497 p. 11 printed 1926-1930 rural total as 595 vs exact sector sum 596 (Urban 329 + Rural 596 = printed Ensemble 925)")
 
     # 2.9 Household Budgets 3 Social Classes 1925
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/households_01_budgets_3_classes_1925.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/households_01_budgets_3_classes_1925.csv")
     check_eq(len(d), 1617, "L02.9 1925 household budgets (3 classes) row count")
 
     # 2.10 Urban Housing, Materials & Utilities 1934
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/housing_01_urban_materials_utilities_1934.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv")
     check_eq(len(d), 132, "L02.10 1934 housing row count")
 
     # 2.11 Convicted Criminals 1910-1929
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/justice_01_convicted_comparative_1910_1929.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/justice_01_convicted_comparative_1910_1929.csv")
     check_eq(len(d), 636, "L02.11 convicted criminals row count")
     for r in d:
         if r["males"] != "" and r["females"] != "" and r["total"] != "":
@@ -313,14 +313,14 @@ def main():
     quirk("L02.11 Justice 1921 Male Panel E: printed penalty cells sum to 11,017 vs printed total 11,047 (-30 NSI010000985 p. 54 typo)")
 
     # 2.12 Industrial Workers & Wages 1904-1909
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv")
     check_eq(len(d), 74, "L02.12 1909 industrial workers row count")
     for r in d:
         if r["workers_male"] != "" and r["workers_female"] != "" and r["workers_total"] != "":
             check_eq(ival(r, "workers_male") + ival(r, "workers_female"), ival(r, "workers_total"), f"L02.12 {r['panel']} {r['category_en']} M+F")
 
     # 2.13 Conscript Anthropometrics, Branches, Deferrals, Exemptions, Education, Occupation & Marital Status (14 Cohorts: 1897-1911)
-    _, d = load_csv("02_structural_crosstabs_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv")
+    _, d = load_csv("02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv")
     check_eq(len(d), 1362, "L02.13 1897-1911 conscript cohort detail row count")
     _, d_m1 = load_csv("01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv")
     m1_by_yr = {int(r["year"]): r for r in d_m1}
@@ -346,12 +346,12 @@ def main():
     quirk("L02.13 Conscription 1903/1905/1908 NSI print quirks (400 DPI verified): 1903 p.XI BG printed 154cm=358 vs FR & Tab.VIII=353; 1905 p.XI deferral 'Other' printed 86 omitting Tab.XIX col.19 (11) vs exact 97; 1908 p.X printed 173cm pct=1.32% vs exact 2.32% (906/39,056)")
 
     # ------------------------------------------------------------------
-    # LAYER 03: SUBNATIONAL REGIONS (7 CSVs)
+    # LAYER 03: REGIONS (7 CSVs)
     # ------------------------------------------------------------------
-    print("\n--- Layer 03: Subnational Regions (7 tables) ---")
+    print("\n--- Layer 03: Regions (7 tables) ---")
 
     # 3.1 Harmonized 12-Okruzi Census 1887-1900
-    _, d = load_csv("03_subnational_regions/tables/census_01_okruzi_1888_1900_comparative.csv")
+    _, d = load_csv("03_regions/tables/census_01_okruzi_1888_1900_comparative.csv")
     check_eq(len(d), 36, "L03.1 1887-1900 Okruzi row count")
     for yr, exp_pop in [("1887", 3154375), ("1892", 3310713), ("1900", 3744283)]:
         sub = [r for r in d if r["year"] == yr]
@@ -368,7 +368,7 @@ def main():
                  ival(r, "pop_total"), f"L03.1 {r['year']} {r['okrug_en']} literacy")
 
     # 3.2 Eastern Rumelia 1880 & 1885
-    _, d = load_csv("03_subnational_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv")
+    _, d = load_csv("03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv")
     check_eq(len(d), 57, "L03.2 Eastern Rumelia row count")
     check_eq(sum(ival(r, "pop_total") for r in d if r["year"] == "1880"), 815951, "L03.2 ER 1880 pop == 815,951")
     check_eq(sum(ival(r, "pop_total") for r in d if r["year"] == "1885"), 975030, "L03.2 ER 1885 pop == 975,030")
@@ -376,7 +376,7 @@ def main():
         check_eq(ival(r, "pop_male") + ival(r, "pop_female"), ival(r, "pop_total"), f"L03.2 {r['year']} {r['okolia_en']} M+F")
 
     # 3.3 Farms & Machinery 16 Okruzi 1926 + Cross-layer check vs L02.7!
-    _, d = load_csv("03_subnational_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv")
+    _, d = load_csv("03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv")
     check_eq(len(d), 48, "L03.3 1926 16-Okruzi farms/machinery row count")
     t_rows = [r for r in d if r["settlement_type"] == "Total"]
     for r in d:
@@ -402,7 +402,7 @@ def main():
     quirk("L03.3 1926 Machinery: Sofia Okrug Tabl. 6 printed Total threshers 65 vs Urban 9+Rural 57=66 (sum=3,096 vs Kingdom 3,097); winnowers 16-Okrug sum=145,855 == printed Kingdom 145,855 (vs U+R 145,856)")
 
     # 3.4 Ottoman Macedonia & Thrace Schools 1893-1896
-    _, d = load_csv("03_subnational_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv")
+    _, d = load_csv("03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv")
     check_eq(len(d), 30, "L03.4 Macedonia & Thrace schools row count")
     for (sy, lvl), exp_enr in [
         (("1893-1894", "primary"), 33147), (("1893-1894", "secondary"), 2023),
@@ -414,12 +414,12 @@ def main():
     quirk("L03.4 Ottoman Schools 1895-1896 (NSI010000145): (a) p. 66 printed Salonica Vilayet Primary total omitted Salonica Sandjak (reconstructed from all 3 printed Sandjaks = 257 schools, 13,595 pupils); (b) p. 84 Secondary recap swapped Skopje and Salonica row labels (restored to verified unit-table Vilayets)")
 
     # 3.5 Household Budgets 16 Okruzi 1925
-    _, d = load_csv("03_subnational_regions/tables/households_01_budgets_16_okruzi_1925.csv")
+    _, d = load_csv("03_regions/tables/households_01_budgets_16_okruzi_1925.csv")
     check_eq(len(d), 1232, "L03.5 1925 household budgets (16 Okruzi) row count")
     check_eq(len(set(r["region_en"] for r in d)), 16, "L03.5 16 geographic regions incl. Kingdom Total")
 
     # 3.6 Okrug Elections 1914-1923 + Cross-layer check vs L01.7!
-    _, d = load_csv("03_subnational_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv")
+    _, d = load_csv("03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv")
     check_eq(len(d), 547, "L03.6 Okrug elections 1914-1923 row count")
     for r in d:
         check_eq(ival(r, "seats_primary_quotient") + ival(r, "seats_supplementary"), ival(r, "seats_total"),
@@ -435,7 +435,7 @@ def main():
     quirk("L03.6 Elections XVIII (1919): Okrug tables sum to 180 primary + 56 supp = 236 seats (SOC_BROAD 28+10=38 vs NSI010000744 p. 53 Recap typo 27+11=38)")
 
     # 3.7 Region Crosswalk 1880-1934
-    _, d = load_csv("03_subnational_regions/tables/region_crosswalk_1880_1934.csv")
+    _, d = load_csv("03_regions/tables/region_crosswalk_1880_1934.csv")
     check_eq(len(d), 26, "L03.7 region crosswalk row count")
 
     print("\n" + "=" * 78)

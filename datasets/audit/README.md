@@ -6,7 +6,7 @@ In strict compliance with open-data licensing hygiene, **no scanned page images 
 
 ## How to Independently Audit Any Cell
 
-Every canonical row in `datasets/` includes explicit provenance columns (`source_nsi_id` / `source_ref` / `source_volume` and `source_pages` / `source_page`). To audit any value against the original printed NSI monograph:
+Every primary row in `datasets/` includes explicit provenance columns (`source_nsi_id` / `source_ref` / `source_volume` and `source_pages` / `source_page`). To audit any value against the original printed NSI monograph:
 
 1. Look up the NSI identifier (`NSI01000xxxx`) in [`../../catalog.csv`](../../catalog.csv).
 2. Open the direct NSI Digital Library link (`https://statlib.nsi.bg/bg/lister.php?iid=NSI01000xxxx`).

@@ -1,10 +1,10 @@
 # IBM SPSS Statistics — User Guide & Variable Specification (`v1.0.0`, 27 `.sav` Files)
 
-All **27 `.sav` files** across `01_national_time_series/spss/`, `02_structural_crosstabs_surveys/spss/`, and `03_subnational_regions/spss/` are native UTF-8 IBM SPSS datasets built and read-back verified via `pyreadstat`.
+All **27 `.sav` files** across `01_national_time_series/spss/`, `02_censuses_and_surveys/spss/`, and `03_regions/spss/` are native UTF-8 IBM SPSS datasets built and read-back verified via `pyreadstat`.
 
 ## 1. Exact Variable Naming, DDI Labels, Types & `SYSMIS` Guarantees
 
-- **1:1 Variable-Name Parity (Zero Truncation):** Every single column across all 27 `.sav` files preserves its **exact canonical CSV variable name** (`0` columns renamed or truncated for SPSS 64-byte limits).
+- **1:1 Variable-Name Parity (Zero Truncation):** Every single column across all 27 `.sav` files preserves its **exact primary CSV variable name** (`0` columns renamed or truncated for SPSS 64-byte limits).
 - **Rich DDI Variable Labels & Measurement Levels:** Every variable carries a descriptive English DDI label with explicit measurement units (`Gold Leva`, `decares; 1 da = 0.1 ha`, `persons`, `%`, `units`, `cm`, `sq. km`, etc.) and native SPSS measurement level (`SCALE` for numeric counts/rates/amounts; `NOMINAL` for codes/categories/text).
 - **Strict Missingness Semantics (`SYSMIS`, All Rows Preserved Intact):**
   - Original NSI print **`—` (em-dash)** = true numeric **`0`**.
@@ -28,7 +28,7 @@ Because this archive preserves official multi-panel historical tables without lo
 6. `military_01_conscription_cohorts_1897_1911.sav` (`15 × 38`) — 1 row = 1 conscript cohort year.
 7. `politics_01_elections_national_parties_1908_1923.sav` (`168 × 15`) — Filter `candidacy_type = 'regular'` for official party lists (excludes non-registered minor lists).
 
-**Layer 03 (`03_subnational_regions/spss/`, 7 files):**
+**Layer 03 (`03_regions/spss/`, 7 files):**
 1. `census_01_okruzi_1888_1900_comparative.sav` (`36 × 33`) — Filter 1 `year` (`1887`, `1892`, or `1900`); 12 boundary-harmonized Okruzi sum to exact Kingdom totals.
 2. `demography_01_eastern_rumelia_okruzi_1880_1885.sav` (`57 × 34`) — Filter 1 `year` (`1880` = 29 okolii; `1885` = 28 okolii).
 3. `economy_01_farms_machinery_16_okruzi_1926.sav` (`48 × 45`) — **MANDATORY FILTER:** Contains `Urban`, `Rural`, AND `Total` rows for each of the 16 Okruzi! Filter `settlement_type = 'Total'` for Okrug-level totals & machinery (machinery columns are `SYSMIS` on Urban/Rural rows), OR `settlement_type <> 'Total'` for Urban/Rural tenure comparisons.
@@ -37,7 +37,7 @@ Because this archive preserves official multi-panel historical tables without lo
 6. `politics_01_elections_okrug_votes_1914_1923.sav` (`547 × 17`) — Filter 1 `assembly` (`XVII`, `XVIII`, `XIX`, `XX`, or `XXI`).
 7. `region_crosswalk_1880_1934.sav` (`26 × 9`) — Administrative boundary lookup table.
 
-### Group 2 — Structural Cross-Tabs & Surveys (`02_structural_crosstabs_surveys/spss/`, 13 files)
+### Group 2 — Censuses & Surveys (`02_censuses_and_surveys/spss/`, 13 files)
 
 **Frequency-Cell Cross-Tabs (REQUIRE `WEIGHT BY` + Mandatory Panel Filter):**
 1. `census_01_1934_religion_language_education.sav` (`621 × 14`) — **`WEIGHT BY total.`** **MANDATORY FILTER:** Select ONE `panel` (`Panel_A_Lang_x_Rel` OR `Panel_B_Lang_x_Lit_UrbanRural` OR `Panel_C_Lang_x_Lit_Oblasti`) AND ONE `age_group` (`All ages` vs `Age 10+`) before running `CROSSTABS`.
@@ -62,7 +62,7 @@ Because this archive preserves official multi-panel historical tables without lo
 
 ```spss
 * Example 1: Chi-Square test of Mother Tongue x Religion (1934 Census, N = 6,077,939).
-GET FILE='02_structural_crosstabs_surveys/spss/census_01_1934_religion_language_education.sav'.
+GET FILE='02_censuses_and_surveys/spss/census_01_1934_religion_language_education.sav'.
 TEMPORARY.
 SELECT IF (panel = 'Panel_A_Lang_x_Rel').
 WEIGHT BY total.
@@ -70,7 +70,7 @@ CROSSTABS /TABLES=language_en BY attribute_en /STATISTICS=CHISQ PHI /CELLS=COUNT
 WEIGHT OFF.
 
 * Example 2: Regional agricultural mechanization across 16 interwar Okruzi (1926).
-GET FILE='03_subnational_regions/spss/economy_01_farms_machinery_16_okruzi_1926.sav'.
+GET FILE='03_regions/spss/economy_01_farms_machinery_16_okruzi_1926.sav'.
 TEMPORARY.
 SELECT IF (settlement_type = 'Total').
 COMPUTE iron_plow_share = 100 * mach_iron_plows / (mach_wooden_ards + mach_wooden_plows_trupitsi + mach_iron_plows).

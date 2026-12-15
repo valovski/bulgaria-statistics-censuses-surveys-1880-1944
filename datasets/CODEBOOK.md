@@ -27,7 +27,11 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | L03.4 `education_01_ottoman_macedonia_thrace_1893_1896.csv` | 1895–1896 | `NSI010000145` pp. 64–67, 84–85 | (a) p. 66 printed Salonica Vilayet Primary total (`124` schools, `6,381` pupils) erroneously omitted Salonica Sandjak (`133` schools, `7,214` pupils) — reconstructed from all 3 printed Sandjaks (`257` schools, `13,595` pupils); (b) p. 84 Secondary recap transposed Skopje & Salonica labels (restored to verified unit-table Vilayets). |
 | L03.6 `politics_01_elections_okrug_votes_1914_1923.csv` | XVIII (1919) | `NSI010000744` pp. 50–53 | Okrug tables sum to `180` primary + `56` supplementary = `236` seats (Broad Socialists `28+10=38`), whereas p. 53 Recap misprinted `27+11=38` (`179+57=236`). |
 
-## 3. Complete Variable Inventory (All 27 Canonical CSVs)
+## 2b. Summary / Total Rows Mixed with Breakdowns (Double-Count Prevention)
+
+Three tables retain published aggregate/Total rows alongside breakdown rows for diplomatic fidelity (`census_01_1934_religion_language_education.csv` [`scope`], `economy_01_farms_machinery_16_okruzi_1926.csv` [`settlement_type = 'Total'`], and `households_01_budgets_16_okruzi_1925.csv` [`region_en = 'Kingdom Total'`]). Always apply the mandatory filter rules in [`README_SPSS.md`](README_SPSS.md) and [`spss_excel_format_manifest.csv`](spss_excel_format_manifest.csv) before aggregating.
+
+## 3. Complete Variable Inventory (All 27 Primary CSVs)
 
 *(Every variable description & measurement level below is auto-synced 1:1 with the embedded DDI metadata of the corresponding native SPSS `.sav` file.)*
 
@@ -36,51 +40,51 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1886`, `1887`, `1888` |
-| `divorces_urban` | integer | `scale` | Divorces urban | 0 | `125`, `105`, `119` |
-| `divorces_rural` | integer | `scale` | Divorces rural | 0 | `136`, `99`, `115` |
-| `divorces_total` | integer | `scale` | Divorces total | 0 | `261`, `204`, `234` |
-| `prior_bachelor_maiden` | integer | `scale` | Prior bachelor maiden | 0 | `226`, `170`, `194` |
-| `prior_bachelor_widow` | integer | `scale` | Prior bachelor widow | 0 | `6`, `4`, `10` |
-| `prior_widower_maiden` | integer | `scale` | Prior widower maiden | 0 | `7`, `10`, `6` |
-| `prior_widower_widow` | integer | `scale` | Prior widower widow | 0 | `22`, `20`, `24` |
-| `children_0` | integer | `scale` | Children 0 | 0 | `111`, `63`, `104` |
-| `children_1` | integer | `scale` | Children 1 | 0 | `54`, `36`, `45` |
-| `children_2` | integer | `scale` | Children 2 | 0 | `24`, `18`, `32` |
-| `children_3` | integer | `scale` | Children 3 | 0 | `0`, `8`, `10` |
-| `children_4` | integer | `scale` | Children 4 | 0 | `2`, `4`, `12` |
-| `children_5` | integer | `scale` | Children 5 | 0 | `1`, `3`, `0` |
-| `children_over5` | integer | `scale` | Children over5 | 0 | `1`, `0`, `3` |
-| `children_unknown` | integer | `scale` | Children unknown | 0 | `68`, `74`, `57` |
+| `divorces_urban` | integer | `scale` | Orthodox divorces: urban (count) | 0 | `125`, `105`, `119` |
+| `divorces_rural` | integer | `scale` | Orthodox divorces: rural (count) | 0 | `136`, `99`, `115` |
+| `divorces_total` | integer | `scale` | Orthodox divorces: total (count) | 0 | `261`, `204`, `234` |
+| `prior_bachelor_maiden` | integer | `scale` | Prior marital status of divorced spouses: bachelor maiden (divorces) | 0 | `226`, `170`, `194` |
+| `prior_bachelor_widow` | integer | `scale` | Prior marital status of divorced spouses: bachelor widow (divorces) | 0 | `6`, `4`, `10` |
+| `prior_widower_maiden` | integer | `scale` | Prior marital status of divorced spouses: widower maiden (divorces) | 0 | `7`, `10`, `6` |
+| `prior_widower_widow` | integer | `scale` | Prior marital status of divorced spouses: widower widow (divorces) | 0 | `22`, `20`, `24` |
+| `children_0` | integer | `scale` | Divorced couples with 0 surviving children (count) | 0 | `111`, `63`, `104` |
+| `children_1` | integer | `scale` | Divorced couples with 1 surviving children (count) | 0 | `54`, `36`, `45` |
+| `children_2` | integer | `scale` | Divorced couples with 2 surviving children (count) | 0 | `24`, `18`, `32` |
+| `children_3` | integer | `scale` | Divorced couples with 3 surviving children (count) | 0 | `0`, `8`, `10` |
+| `children_4` | integer | `scale` | Divorced couples with 4 surviving children (count) | 0 | `2`, `4`, `12` |
+| `children_5` | integer | `scale` | Divorced couples with 5 surviving children (count) | 0 | `1`, `3`, `0` |
+| `children_over5` | integer | `scale` | Divorced couples with over5 surviving children (count) | 0 | `1`, `0`, `3` |
+| `children_unknown` | integer | `scale` | Divorced couples with unknown surviving children (count) | 0 | `68`, `74`, `57` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Orthodox Bulgarian popula...` |
-| `source_ref` | string | `nominal` | Source ref | 0 | `NSI010000270_pIV_pdf004` |
+| `source_ref` | string | `nominal` | Source ref (category/text) | 0 | `NSI010000270_pIV_pdf004` |
 
 ### `datasets/01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv` (`10` rows × `23` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1893`, `1894`, `1895` |
-| `families_n` | integer | `scale` | Families n | 0 | `2509`, `1925`, `1195` |
-| `emigrants_male` | integer | `scale` | Emigrants male | 0 | `5861`, `4487`, `2586` |
-| `emigrants_female` | integer | `scale` | Emigrants female | 0 | `5758`, `4445`, `2658` |
-| `emigrants_total` | integer | `scale` | Emigrants total | 0 | `11619`, `8932`, `5244` |
-| `rel_orthodox` | integer | `scale` | Rel orthodox | 0 | `191`, `145`, `185` |
-| `rel_muslim` | integer | `scale` | Rel muslim | 0 | `11412`, `8747`, `5006` |
-| `rel_jewish` | integer | `scale` | Rel jewish | 0 | `1`, `30`, `24` |
-| `rel_armenian_gregorian` | integer | `scale` | Rel armenian gregorian | 0 | `0`, `2`, `9` |
-| `rel_catholic` | integer | `scale` | Rel catholic | 0 | `6`, `8`, `29` |
-| `rel_protestant` | integer | `scale` | Rel protestant | 0 | `9`, `0`, `3` |
-| `dest_turkey_male` | integer | `scale` | Dest turkey male | 0 | `5771`, `4422`, `2492` |
-| `dest_turkey_female` | integer | `scale` | Dest turkey female | 0 | `5689`, `4415`, `2603` |
-| `dest_serbia_male` | integer | `scale` | Dest serbia male | 0 | `59`, `18`, `46` |
-| `dest_serbia_female` | integer | `scale` | Dest serbia female | 0 | `47`, `17`, `23` |
-| `dest_romania_male` | integer | `scale` | Dest romania male | 0 | `23`, `18`, `65` |
-| `dest_romania_female` | integer | `scale` | Dest romania female | 0 | `16`, `13`, `24` |
-| `dest_austria_hungary_male` | integer | `scale` | Dest austria hungary male | 0 | `6`, `13`, `17` |
-| `dest_austria_hungary_female` | integer | `scale` | Dest austria hungary female | 0 | `4`, `0`, `3` |
-| `dest_other_male` | integer | `scale` | Dest other male | 0 | `2`, `18`, `12` |
-| `dest_other_female` | integer | `scale` | Dest other female | 0 | `2`, `0`, `5` |
+| `families_n` | integer | `scale` | Families n (count/value) | 0 | `2509`, `1925`, `1195` |
+| `emigrants_male` | integer | `scale` | Recorded emigrants: male (persons) | 0 | `5861`, `4487`, `2586` |
+| `emigrants_female` | integer | `scale` | Recorded emigrants: female (persons) | 0 | `5758`, `4445`, `2658` |
+| `emigrants_total` | integer | `scale` | Recorded emigrants: total (persons) | 0 | `11619`, `8932`, `5244` |
+| `rel_orthodox` | integer | `scale` | Religion breakdown: orthodox (persons) | 0 | `191`, `145`, `185` |
+| `rel_muslim` | integer | `scale` | Religion breakdown: muslim (persons) | 0 | `11412`, `8747`, `5006` |
+| `rel_jewish` | integer | `scale` | Religion breakdown: jewish (persons) | 0 | `1`, `30`, `24` |
+| `rel_armenian_gregorian` | integer | `scale` | Religion breakdown: armenian gregorian (persons) | 0 | `0`, `2`, `9` |
+| `rel_catholic` | integer | `scale` | Religion breakdown: catholic (persons) | 0 | `6`, `8`, `29` |
+| `rel_protestant` | integer | `scale` | Religion breakdown: protestant (persons) | 0 | `9`, `0`, `3` |
+| `dest_turkey_male` | integer | `scale` | Emigration destination: turkey male (persons) | 0 | `5771`, `4422`, `2492` |
+| `dest_turkey_female` | integer | `scale` | Emigration destination: turkey female (persons) | 0 | `5689`, `4415`, `2603` |
+| `dest_serbia_male` | integer | `scale` | Emigration destination: serbia male (persons) | 0 | `59`, `18`, `46` |
+| `dest_serbia_female` | integer | `scale` | Emigration destination: serbia female (persons) | 0 | `47`, `17`, `23` |
+| `dest_romania_male` | integer | `scale` | Emigration destination: romania male (persons) | 0 | `23`, `18`, `65` |
+| `dest_romania_female` | integer | `scale` | Emigration destination: romania female (persons) | 0 | `16`, `13`, `24` |
+| `dest_austria_hungary_male` | integer | `scale` | Emigration destination: austria hungary male (persons) | 0 | `6`, `13`, `17` |
+| `dest_austria_hungary_female` | integer | `scale` | Emigration destination: austria hungary female (persons) | 0 | `4`, `0`, `3` |
+| `dest_other_male` | integer | `scale` | Emigration destination: other male (persons) | 0 | `2`, `18`, `12` |
+| `dest_other_female` | integer | `scale` | Emigration destination: other female (persons) | 0 | `2`, `0`, `5` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 9 | `Original 1905 print quirk...` |
-| `source_ref` | string | `nominal` | Source ref | 0 | `NSI010000247_pIV-V_pdf004...` |
+| `source_ref` | string | `nominal` | Source ref (category/text) | 0 | `NSI010000247_pIV-V_pdf004...` |
 
 ### `datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv` (`20` rows × `45` cols)
 
@@ -137,61 +141,61 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1939`, `1940`, `1941` |
-| `mining_estab_total` | integer | `scale` | Mining estab total | 0 | `58`, `63`, `73` |
-| `mining_estab_reporting` | integer | `scale` | Mining estab reporting | 0 | `58`, `63`, `72` |
-| `mining_employed_total` | integer | `scale` | Mining employed total | 0 | `11355`, `13621`, `16373` |
-| `mining_employed_paid` | integer | `scale` | Mining employed paid | 0 | `11331`, `13602`, `16349` |
-| `mining_workers_n` | integer | `scale` | Mining workers n | 0 | `10268`, `12494`, `15072` |
-| `mining_workdays` | integer | `scale` | Mining workdays | 0 | `2985168`, `3705565`, `4499342` |
-| `mining_payroll_total_1000_lv` | integer | `scale` | Mining payroll total 1000 lv | 0 | `306906`, `394572`, `546695` |
-| `mining_payroll_workers_1000_lv` | integer | `scale` | Mining payroll workers 1000 lv | 0 | `249816`, `334058`, `466688` |
-| `mining_hp_primary` | integer | `scale` | Mining hp primary | 0 | `2391`, `2498`, `4586` |
-| `mining_hp_electric` | integer | `scale` | Mining hp electric | 0 | `13605`, `15963`, `19905` |
-| `mining_materials_1000_lv` | integer | `scale` | Mining materials 1000 lv | 0 | `45222`, `51389`, `61048` |
-| `mining_fuel_1000_lv` | integer | `scale` | Mining fuel 1000 lv | 0 | `15263`, `20384`, `38909` |
-| `mining_elec_bought_1000_lv` | integer | `scale` | Mining elec bought 1000 lv | 0 | `14081`, `18997`, `25360` |
-| `mining_output_1000_lv` | integer | `scale` | Mining output 1000 lv | 0 | `734099`, `955875`, `1218372` |
-| `mining_sales_1000_lv` | integer | `scale` | Mining sales 1000 lv | 0 | `713722`, `936600`, `1126300` |
-| `manuf_estab_total` | integer | `scale` | Manuf estab total | 0 | `3297`, `3462`, `3799` |
-| `manuf_estab_reporting` | integer | `scale` | Manuf estab reporting | 0 | `3282`, `3436`, `3795` |
-| `manuf_employed_total` | integer | `scale` | Manuf employed total | 0 | `92686`, `93954`, `100246` |
-| `manuf_employed_paid` | integer | `scale` | Manuf employed paid | 0 | `89742`, `90819`, `96858` |
-| `manuf_workers_n` | integer | `scale` | Manuf workers n | 0 | `82858`, `83631`, `89219` |
-| `manuf_workdays` | integer | `scale` | Manuf workdays | 0 | `21912742`, `22220908`, `23626726` |
-| `manuf_payroll_total_1000_lv` | integer | `scale` | Manuf payroll total 1000 lv | 0 | `1459391`, `1640345`, `2073674` |
-| `manuf_payroll_workers_1000_lv` | integer | `scale` | Manuf payroll workers 1000 lv | 0 | `1147562`, `1296814`, `1652825` |
-| `manuf_hp_primary` | integer | `scale` | Manuf hp primary | 0 | `244916`, `251830`, `259821` |
-| `manuf_hp_electric` | integer | `scale` | Manuf hp electric | 0 | `119036`, `127654`, `139413` |
-| `manuf_materials_1000_lv` | integer | `scale` | Manuf materials 1000 lv | 0 | `7335453`, `8953103`, `11802995` |
-| `manuf_fuel_1000_lv` | integer | `scale` | Manuf fuel 1000 lv | 0 | `356945`, `432583`, `551373` |
-| `manuf_elec_bought_1000_lv` | integer | `scale` | Manuf elec bought 1000 lv | 0 | `196015`, `222172`, `247584` |
-| `manuf_output_1000_lv` | integer | `scale` | Manuf output 1000 lv | 0 | `11932975`, `14565332`, `18458444` |
-| `manuf_sales_1000_lv` | integer | `scale` | Manuf sales 1000 lv | 0 | `20625098`, `13653463`, `18448718` |
-| `total_estab_calc` | integer | `scale` | Total estab calc | 0 | `3355`, `3525`, `3872` |
-| `total_estab_reporting_calc` | integer | `scale` | Total estab reporting calc | 0 | `3340`, `3499`, `3867` |
-| `total_employed_calc` | integer | `scale` | Total employed calc | 0 | `104041`, `107575`, `116619` |
-| `total_employed_paid_calc` | integer | `scale` | Total employed paid calc | 0 | `101073`, `104421`, `113207` |
-| `total_workers_calc` | integer | `scale` | Total workers calc | 0 | `93126`, `96125`, `104291` |
-| `total_workdays_calc` | integer | `scale` | Total workdays calc | 0 | `24897910`, `25926473`, `28126068` |
-| `total_payroll_1000_lv_calc` | integer | `scale` | Total payroll 1000 lv calc | 0 | `1766297`, `2034917`, `2620369` |
-| `total_payroll_workers_1000_lv_calc` | integer | `scale` | Total payroll workers 1000 lv calc | 0 | `1397378`, `1630872`, `2119513` |
-| `total_hp_primary_calc` | integer | `scale` | Total hp primary calc | 0 | `247307`, `254328`, `264407` |
-| `total_hp_electric_calc` | integer | `scale` | Total hp electric calc | 0 | `132641`, `143617`, `159318` |
-| `total_materials_1000_lv_calc` | integer | `scale` | Total materials 1000 lv calc | 0 | `7380675`, `9004492`, `11864043` |
-| `total_fuel_1000_lv_calc` | integer | `scale` | Total fuel 1000 lv calc | 0 | `372208`, `452967`, `590282` |
-| `total_elec_bought_1000_lv_calc` | integer | `scale` | Total elec bought 1000 lv calc | 0 | `210096`, `241169`, `272944` |
-| `total_output_1000_lv_calc` | integer | `scale` | Total output 1000 lv calc | 0 | `12667074`, `15521207`, `19676816` |
-| `total_sales_1000_lv_calc` | integer | `scale` | Total sales 1000 lv calc | 0 | `21338820`, `14590063`, `19575018` |
+| `mining_estab_total` | integer | `scale` | Wartime industry indicator: mining estab total (count/value) | 0 | `58`, `63`, `73` |
+| `mining_estab_reporting` | integer | `scale` | Wartime industry indicator: mining estab reporting (count/value) | 0 | `58`, `63`, `72` |
+| `mining_employed_total` | integer | `scale` | Wartime industry indicator: mining employed total (count/value) | 0 | `11355`, `13621`, `16373` |
+| `mining_employed_paid` | integer | `scale` | Wartime industry indicator: mining employed paid (count/value) | 0 | `11331`, `13602`, `16349` |
+| `mining_workers_n` | integer | `scale` | Wartime industry indicator: mining workers n (count/value) | 0 | `10268`, `12494`, `15072` |
+| `mining_workdays` | integer | `scale` | Wartime industry indicator: mining workdays (count/value) | 0 | `2985168`, `3705565`, `4499342` |
+| `mining_payroll_total_1000_lv` | integer | `scale` | Wartime industry indicator: mining payroll total 1000 lv (count/value) | 0 | `306906`, `394572`, `546695` |
+| `mining_payroll_workers_1000_lv` | integer | `scale` | Wartime industry indicator: mining payroll workers 1000 lv (count/value) | 0 | `249816`, `334058`, `466688` |
+| `mining_hp_primary` | integer | `scale` | Wartime industry indicator: mining hp primary (count/value) | 0 | `2391`, `2498`, `4586` |
+| `mining_hp_electric` | integer | `scale` | Wartime industry indicator: mining hp electric (count/value) | 0 | `13605`, `15963`, `19905` |
+| `mining_materials_1000_lv` | integer | `scale` | Wartime industry indicator: mining materials 1000 lv (count/value) | 0 | `45222`, `51389`, `61048` |
+| `mining_fuel_1000_lv` | integer | `scale` | Wartime industry indicator: mining fuel 1000 lv (count/value) | 0 | `15263`, `20384`, `38909` |
+| `mining_elec_bought_1000_lv` | integer | `scale` | Wartime industry indicator: mining elec bought 1000 lv (count/value) | 0 | `14081`, `18997`, `25360` |
+| `mining_output_1000_lv` | integer | `scale` | Wartime industry indicator: mining output 1000 lv (count/value) | 0 | `734099`, `955875`, `1218372` |
+| `mining_sales_1000_lv` | integer | `scale` | Wartime industry indicator: mining sales 1000 lv (count/value) | 0 | `713722`, `936600`, `1126300` |
+| `manuf_estab_total` | integer | `scale` | Wartime industry indicator: manuf estab total (count/value) | 0 | `3297`, `3462`, `3799` |
+| `manuf_estab_reporting` | integer | `scale` | Wartime industry indicator: manuf estab reporting (count/value) | 0 | `3282`, `3436`, `3795` |
+| `manuf_employed_total` | integer | `scale` | Wartime industry indicator: manuf employed total (count/value) | 0 | `92686`, `93954`, `100246` |
+| `manuf_employed_paid` | integer | `scale` | Wartime industry indicator: manuf employed paid (count/value) | 0 | `89742`, `90819`, `96858` |
+| `manuf_workers_n` | integer | `scale` | Wartime industry indicator: manuf workers n (count/value) | 0 | `82858`, `83631`, `89219` |
+| `manuf_workdays` | integer | `scale` | Wartime industry indicator: manuf workdays (count/value) | 0 | `21912742`, `22220908`, `23626726` |
+| `manuf_payroll_total_1000_lv` | integer | `scale` | Wartime industry indicator: manuf payroll total 1000 lv (count/value) | 0 | `1459391`, `1640345`, `2073674` |
+| `manuf_payroll_workers_1000_lv` | integer | `scale` | Wartime industry indicator: manuf payroll workers 1000 lv (count/value) | 0 | `1147562`, `1296814`, `1652825` |
+| `manuf_hp_primary` | integer | `scale` | Wartime industry indicator: manuf hp primary (count/value) | 0 | `244916`, `251830`, `259821` |
+| `manuf_hp_electric` | integer | `scale` | Wartime industry indicator: manuf hp electric (count/value) | 0 | `119036`, `127654`, `139413` |
+| `manuf_materials_1000_lv` | integer | `scale` | Wartime industry indicator: manuf materials 1000 lv (count/value) | 0 | `7335453`, `8953103`, `11802995` |
+| `manuf_fuel_1000_lv` | integer | `scale` | Wartime industry indicator: manuf fuel 1000 lv (count/value) | 0 | `356945`, `432583`, `551373` |
+| `manuf_elec_bought_1000_lv` | integer | `scale` | Wartime industry indicator: manuf elec bought 1000 lv (count/value) | 0 | `196015`, `222172`, `247584` |
+| `manuf_output_1000_lv` | integer | `scale` | Wartime industry indicator: manuf output 1000 lv (count/value) | 0 | `11932975`, `14565332`, `18458444` |
+| `manuf_sales_1000_lv` | integer | `scale` | Wartime industry indicator: manuf sales 1000 lv (count/value) | 0 | `20625098`, `13653463`, `18448718` |
+| `total_estab_calc` | integer | `scale` | Conscription cohort count: total estab calc (persons) | 0 | `3355`, `3525`, `3872` |
+| `total_estab_reporting_calc` | integer | `scale` | Conscription cohort count: total estab reporting calc (persons) | 0 | `3340`, `3499`, `3867` |
+| `total_employed_calc` | integer | `scale` | Conscription cohort count: total employed calc (persons) | 0 | `104041`, `107575`, `116619` |
+| `total_employed_paid_calc` | integer | `scale` | Conscription cohort count: total employed paid calc (persons) | 0 | `101073`, `104421`, `113207` |
+| `total_workers_calc` | integer | `scale` | Conscription cohort count: total workers calc (persons) | 0 | `93126`, `96125`, `104291` |
+| `total_workdays_calc` | integer | `scale` | Conscription cohort count: total workdays calc (persons) | 0 | `24897910`, `25926473`, `28126068` |
+| `total_payroll_1000_lv_calc` | integer | `scale` | Conscription cohort count: total payroll 1000 lv calc (persons) | 0 | `1766297`, `2034917`, `2620369` |
+| `total_payroll_workers_1000_lv_calc` | integer | `scale` | Conscription cohort count: total payroll workers 1000 lv calc (persons) | 0 | `1397378`, `1630872`, `2119513` |
+| `total_hp_primary_calc` | integer | `scale` | Conscription cohort count: total hp primary calc (persons) | 0 | `247307`, `254328`, `264407` |
+| `total_hp_electric_calc` | integer | `scale` | Conscription cohort count: total hp electric calc (persons) | 0 | `132641`, `143617`, `159318` |
+| `total_materials_1000_lv_calc` | integer | `scale` | Conscription cohort count: total materials 1000 lv calc (persons) | 0 | `7380675`, `9004492`, `11864043` |
+| `total_fuel_1000_lv_calc` | integer | `scale` | Conscription cohort count: total fuel 1000 lv calc (persons) | 0 | `372208`, `452967`, `590282` |
+| `total_elec_bought_1000_lv_calc` | integer | `scale` | Conscription cohort count: total elec bought 1000 lv calc (persons) | 0 | `210096`, `241169`, `272944` |
+| `total_output_1000_lv_calc` | integer | `scale` | Conscription cohort count: total output 1000 lv calc (persons) | 0 | `12667074`, `15521207`, `19676816` |
+| `total_sales_1000_lv_calc` | integer | `scale` | Conscription cohort count: total sales 1000 lv calc (persons) | 0 | `21338820`, `14590063`, `19575018` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 3 | `Revised final 1939 figure...`, `From 1941 onward, include...`, `1944 sales include specia...` |
-| `source_ref` | string | `nominal` | Source ref | 0 | `NSI010001531_p2-5_pdf014-017` |
+| `source_ref` | string | `nominal` | Source ref (category/text) | 0 | `NSI010001531_p2-5_pdf014-017` |
 
 ### `datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv` (`18` rows × `48` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1927`, `1928`, `1929` |
-| `icd_revision` | string | `nominal` | Icd revision | 0 | `ICD-3 (1920)`, `ICD-4 (1929)`, `ICD-5 (1938)` |
-| `cities_covered` | integer | `scale` | Cities covered | 0 | `80`, `97`, `104` |
+| `icd_revision` | string | `nominal` | Icd revision (category/text) | 0 | `ICD-3 (1920)`, `ICD-4 (1929)`, `ICD-5 (1938)` |
+| `cities_covered` | integer | `scale` | Cities covered (count/value) | 0 | `80`, `97`, `104` |
 | `deaths_total` | integer | `scale` | Urban deaths: total (deaths) | 0 | `19094`, `18373`, `18865` |
 | `deaths_male` | integer | `scale` | Urban deaths: male (deaths) | 0 | `9938`, `9733`, `9909` |
 | `deaths_female` | integer | `scale` | Urban deaths: female (deaths) | 0 | `9156`, `8640`, `8956` |
@@ -222,19 +226,19 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `deaths_violent_homicide_accidental` | integer | `scale` | Urban deaths: violent homicide accidental (deaths) | 0 | `453`, `532`, `565` |
 | `deaths_other_defined_diseases` | integer | `scale` | Urban deaths: other defined diseases (deaths) | 0 | `1845`, `1833`, `2012` |
 | `deaths_ill_defined_unspecified` | integer | `scale` | Urban deaths: ill defined unspecified (deaths) | 0 | `541`, `485`, `537` |
-| `tb_respiratory_male` | integer | `scale` | Tb respiratory male | 0 | `1399`, `1391`, `1357` |
-| `tb_respiratory_female` | integer | `scale` | Tb respiratory female | 0 | `1338`, `1283`, `1232` |
-| `cancer_malignant_male` | integer | `scale` | Cancer malignant male | 0 | `354`, `330`, `370` |
-| `cancer_malignant_female` | integer | `scale` | Cancer malignant female | 0 | `356`, `335`, `385` |
-| `heart_diseases_male` | integer | `scale` | Heart diseases male | 0 | `793`, `920`, `991` |
-| `heart_diseases_female` | integer | `scale` | Heart diseases female | 0 | `771`, `830`, `942` |
-| `suicides_male` | integer | `scale` | Suicides male | 0 | `129`, `161`, `140` |
-| `suicides_female` | integer | `scale` | Suicides female | 0 | `53`, `44`, `43` |
-| `violent_homicide_accidental_male` | integer | `scale` | Violent homicide accidental male | 0 | `325`, `412`, `429` |
-| `violent_homicide_accidental_female` | integer | `scale` | Violent homicide accidental female | 0 | `128`, `120`, `136` |
-| `memo_syphilis` | integer | `scale` | Memo syphilis | 4 | `22`, `38`, `32` |
-| `memo_homicides` | integer | `scale` | Memo homicides | 4 | `125`, `168`, `162` |
-| `memo_auto_accidents` | integer | `scale` | Memo auto accidents | 13 | `32`, `80`, `43` |
+| `tb_respiratory_male` | integer | `scale` | Tb respiratory male (count/value) | 0 | `1399`, `1391`, `1357` |
+| `tb_respiratory_female` | integer | `scale` | Tb respiratory female (count/value) | 0 | `1338`, `1283`, `1232` |
+| `cancer_malignant_male` | integer | `scale` | Cancer malignant male (count/value) | 0 | `354`, `330`, `370` |
+| `cancer_malignant_female` | integer | `scale` | Cancer malignant female (count/value) | 0 | `356`, `335`, `385` |
+| `heart_diseases_male` | integer | `scale` | Heart diseases male (count/value) | 0 | `793`, `920`, `991` |
+| `heart_diseases_female` | integer | `scale` | Heart diseases female (count/value) | 0 | `771`, `830`, `942` |
+| `suicides_male` | integer | `scale` | Suicides male (count/value) | 0 | `129`, `161`, `140` |
+| `suicides_female` | integer | `scale` | Suicides female (count/value) | 0 | `53`, `44`, `43` |
+| `violent_homicide_accidental_male` | integer | `scale` | Violent homicide accidental male (count/value) | 0 | `325`, `412`, `429` |
+| `violent_homicide_accidental_female` | integer | `scale` | Violent homicide accidental female (count/value) | 0 | `128`, `120`, `136` |
+| `memo_syphilis` | integer | `scale` | Memo syphilis (count/value) | 4 | `22`, `38`, `32` |
+| `memo_homicides` | integer | `scale` | Memo homicides (count/value) | 4 | `125`, `168`, `162` |
+| `memo_auto_accidents` | integer | `scale` | Memo auto accidents (count/value) | 13 | `32`, `80`, `43` |
 | `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000896_p125`, `NSI010000897_p127`, `NSI010000898_p127` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `80 towns; ICD-3 1920 abri...`, `97 towns; ICD-4 1929 abri...`, `97 towns; ICD-4 1929 abri...` |
 
@@ -244,42 +248,42 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1897`, `1898`, `1899` |
 | `cohort_roman` | string | `nominal` | Military conscription cohort number (Roman numerals) | 0 | `XXI`, `XXII`, `XXIII` |
-| `conscripts_presented_total` | integer | `scale` | Conscripts presented total | 0 | `46209`, `43968`, `52110` |
-| `nat_bulgarians` | integer | `scale` | Nat bulgarians | 0 | `36104`, `34250`, `41742` |
-| `nat_turks` | integer | `scale` | Nat turks | 0 | `7198`, `6807`, `6602` |
-| `nat_greeks` | integer | `scale` | Nat greeks | 0 | `655`, `805`, `1114` |
-| `nat_jews` | integer | `scale` | Nat jews | 0 | `417`, `391`, `394` |
-| `nat_armenians` | integer | `scale` | Nat armenians | 0 | `96`, `90`, `97` |
-| `nat_roma` | integer | `scale` | Nat roma | 0 | `567`, `712`, `1142` |
-| `nat_other_unknown` | integer | `scale` | Nat other unknown | 0 | `1172`, `913`, `1019` |
-| `bg_illiterate` | integer | `scale` | Bg illiterate | 0 | `15729`, `13281`, `13495` |
-| `bg_literate` | integer | `scale` | Bg literate | 0 | `20343`, `20960`, `28173` |
-| `turk_illiterate` | integer | `scale` | Turk illiterate | 0 | `6843`, `6420`, `6185` |
-| `turk_literate` | integer | `scale` | Turk literate | 0 | `354`, `382`, `406` |
-| `greek_illiterate` | integer | `scale` | Greek illiterate | 0 | `294`, `377`, `561` |
-| `greek_literate` | integer | `scale` | Greek literate | 0 | `360`, `428`, `552` |
-| `jew_illiterate` | integer | `scale` | Jew illiterate | 0 | `72`, `34`, `43` |
-| `jew_literate` | integer | `scale` | Jew literate | 0 | `345`, `355`, `350` |
-| `armenian_illiterate` | integer | `scale` | Armenian illiterate | 0 | `19`, `12`, `11` |
-| `armenian_literate` | integer | `scale` | Armenian literate | 0 | `77`, `78`, `86` |
-| `roma_illiterate` | integer | `scale` | Roma illiterate | 0 | `544`, `686`, `1080` |
-| `roma_literate` | integer | `scale` | Roma literate | 0 | `23`, `26`, `62` |
-| `other_illiterate` | integer | `scale` | Other illiterate | 0 | `830`, `604`, `696` |
-| `other_literate` | integer | `scale` | Other literate | 0 | `342`, `309`, `319` |
-| `literacy_unknown` | integer | `scale` | Literacy unknown | 0 | `34`, `16`, `91` |
-| `total_illiterate` | integer | `scale` | Total illiterate | 0 | `24331`, `21414`, `22071` |
-| `total_literate` | integer | `scale` | Total literate | 0 | `21844`, `22538`, `29948` |
-| `fit_regular` | integer | `scale` | Fit regular | 0 | `18571`, `23751`, `21867` |
-| `fit_with_dispensation` | integer | `scale` | Fit with dispensation | 0 | `4256`, `3981`, `3719` |
-| `fit_total` | integer | `scale` | Fit total | 0 | `22827`, `27732`, `25586` |
-| `deferred_next_year` | integer | `scale` | Deferred next year | 0 | `19574`, `11645`, `21933` |
-| `exempt_permanent` | integer | `scale` | Exempt permanent | 0 | `3765`, `4589`, `4590` |
-| `result_unknown` | integer | `scale` | Result unknown | 0 | `43`, `2`, `1` |
-| `bg_literacy_pct_calc` | number | `scale` | Bg literacy pct calc | 0 | `56.4`, `61.21`, `67.61` |
-| `total_literacy_pct_calc` | number | `scale` | Total literacy pct calc | 0 | `47.31`, `51.28`, `57.57` |
-| `fit_pct_calc` | number | `scale` | Fit pct calc | 0 | `49.4`, `63.07`, `49.1` |
+| `conscripts_presented_total` | integer | `scale` | Conscripts presented total (count/value) | 0 | `46209`, `43968`, `52110` |
+| `nat_bulgarians` | integer | `scale` | Nationality breakdown: bulgarians (persons) | 0 | `36104`, `34250`, `41742` |
+| `nat_turks` | integer | `scale` | Nationality breakdown: turks (persons) | 0 | `7198`, `6807`, `6602` |
+| `nat_greeks` | integer | `scale` | Nationality breakdown: greeks (persons) | 0 | `655`, `805`, `1114` |
+| `nat_jews` | integer | `scale` | Nationality breakdown: jews (persons) | 0 | `417`, `391`, `394` |
+| `nat_armenians` | integer | `scale` | Nationality breakdown: armenians (persons) | 0 | `96`, `90`, `97` |
+| `nat_roma` | integer | `scale` | Nationality breakdown: roma (persons) | 0 | `567`, `712`, `1142` |
+| `nat_other_unknown` | integer | `scale` | Nationality breakdown: other unknown (persons) | 0 | `1172`, `913`, `1019` |
+| `bg_illiterate` | integer | `scale` | Conscription cohort count: bg illiterate (persons) | 0 | `15729`, `13281`, `13495` |
+| `bg_literate` | integer | `scale` | Conscription cohort count: bg literate (persons) | 0 | `20343`, `20960`, `28173` |
+| `turk_illiterate` | integer | `scale` | Conscription cohort count: turk illiterate (persons) | 0 | `6843`, `6420`, `6185` |
+| `turk_literate` | integer | `scale` | Conscription cohort count: turk literate (persons) | 0 | `354`, `382`, `406` |
+| `greek_illiterate` | integer | `scale` | Conscription cohort count: greek illiterate (persons) | 0 | `294`, `377`, `561` |
+| `greek_literate` | integer | `scale` | Conscription cohort count: greek literate (persons) | 0 | `360`, `428`, `552` |
+| `jew_illiterate` | integer | `scale` | Conscription cohort count: jew illiterate (persons) | 0 | `72`, `34`, `43` |
+| `jew_literate` | integer | `scale` | Conscription cohort count: jew literate (persons) | 0 | `345`, `355`, `350` |
+| `armenian_illiterate` | integer | `scale` | Conscription cohort count: armenian illiterate (persons) | 0 | `19`, `12`, `11` |
+| `armenian_literate` | integer | `scale` | Conscription cohort count: armenian literate (persons) | 0 | `77`, `78`, `86` |
+| `roma_illiterate` | integer | `scale` | Conscription cohort count: roma illiterate (persons) | 0 | `544`, `686`, `1080` |
+| `roma_literate` | integer | `scale` | Conscription cohort count: roma literate (persons) | 0 | `23`, `26`, `62` |
+| `other_illiterate` | integer | `scale` | Conscription cohort count: other illiterate (persons) | 0 | `830`, `604`, `696` |
+| `other_literate` | integer | `scale` | Conscription cohort count: other literate (persons) | 0 | `342`, `309`, `319` |
+| `literacy_unknown` | integer | `scale` | Conscription cohort count: literacy unknown (persons) | 0 | `34`, `16`, `91` |
+| `total_illiterate` | integer | `scale` | Conscription cohort count: total illiterate (persons) | 0 | `24331`, `21414`, `22071` |
+| `total_literate` | integer | `scale` | Conscription cohort count: total literate (persons) | 0 | `21844`, `22538`, `29948` |
+| `fit_regular` | integer | `scale` | Conscription cohort count: fit regular (persons) | 0 | `18571`, `23751`, `21867` |
+| `fit_with_dispensation` | integer | `scale` | Conscription cohort count: fit with dispensation (persons) | 0 | `4256`, `3981`, `3719` |
+| `fit_total` | integer | `scale` | Conscription cohort count: fit total (persons) | 0 | `22827`, `27732`, `25586` |
+| `deferred_next_year` | integer | `scale` | Conscription cohort count: deferred next year (persons) | 0 | `19574`, `11645`, `21933` |
+| `exempt_permanent` | integer | `scale` | Conscription cohort count: exempt permanent (persons) | 0 | `3765`, `4589`, `4590` |
+| `result_unknown` | integer | `scale` | Conscription cohort count: result unknown (persons) | 0 | `43`, `2`, `1` |
+| `bg_literacy_pct_calc` | number | `scale` | Conscription cohort count: bg literacy pct calc (persons) | 0 | `56.4`, `61.21`, `67.61` |
+| `total_literacy_pct_calc` | number | `scale` | Conscription cohort count: total literacy pct calc (persons) | 0 | `47.31`, `51.28`, `57.57` |
+| `fit_pct_calc` | number | `scale` | Conscription cohort count: fit pct calc (persons) | 0 | `49.4`, `63.07`, `49.1` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Exemption-buyout law (190...` |
-| `source_ref` | string | `nominal` | Source ref | 0 | `NSI010000466_p2-3_pdf012-013` |
+| `source_ref` | string | `nominal` | Source ref (category/text) | 0 | `NSI010000466_p2-3_pdf012-013` |
 
 ### `datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv` (`168` rows × `15` cols)
 
@@ -288,57 +292,57 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `election_year` | integer | `scale` | Election calendar year | 0 | `1908`, `1911`, `1914` |
 | `election_date` | string | `nominal` | Exact election date (ISO 8601 YYYY-MM-DD) | 0 | `1908-05-25`, `1911-06-05`, `1911-09-04` |
 | `assembly` | string | `nominal` | Bulgarian National Assembly number (Roman numerals) | 0 | `XIV Ordinary National Ass...`, `V Grand National Assembly`, `XV Ordinary National Asse...` |
-| `candidacy_type` | string | `nominal` | Candidacy type | 0 | `registered`, `unregistered_30plus` |
+| `candidacy_type` | string | `nominal` | Candidacy type (category/text) | 0 | `registered`, `unregistered_30plus` |
 | `party_bg` | string | `nominal` | Party (Bulgarian) | 0 | `Демократическа`, `Земеделчески съюз`, `Либерална` |
 | `party_en` | string | `nominal` | Party (English) | 0 | `Democratic Party`, `Bulgarian Agrarian Nation...`, `Liberal Party (Radoslavist)` |
-| `candidates_elected` | integer | `scale` | Candidates elected | 0 | `166`, `23`, `5` |
-| `candidates_supplementary` | integer | `scale` | Candidates supplementary | 104 | `114`, `112`, `29` |
-| `candidates_not_elected` | integer | `scale` | Candidates not elected | 0 | `41`, `30`, `43` |
-| `candidates_total` | integer | `scale` | Candidates total | 0 | `207`, `53`, `48` |
-| `votes_with_mandates` | integer | `scale` | Votes with mandates | 0 | `531901`, `70249`, `17927` |
-| `votes_without_mandates` | integer | `scale` | Votes without mandates | 0 | `54451`, `34730`, `28504` |
-| `votes_total` | integer | `scale` | Votes total | 0 | `586352`, `104979`, `46431` |
+| `candidates_elected` | integer | `scale` | Parliamentary election tally: candidates elected (count) | 0 | `166`, `23`, `5` |
+| `candidates_supplementary` | integer | `scale` | Parliamentary election tally: candidates supplementary (count) | 104 | `114`, `112`, `29` |
+| `candidates_not_elected` | integer | `scale` | Parliamentary election tally: candidates not elected (count) | 0 | `41`, `30`, `43` |
+| `candidates_total` | integer | `scale` | Parliamentary election tally: candidates total (count) | 0 | `207`, `53`, `48` |
+| `votes_with_mandates` | integer | `scale` | Parliamentary election tally: votes with mandates (count) | 0 | `531901`, `70249`, `17927` |
+| `votes_without_mandates` | integer | `scale` | Parliamentary election tally: votes without mandates (count) | 0 | `54451`, `34730`, `28504` |
+| `votes_total` | integer | `scale` | Parliamentary election tally: votes total (count) | 0 | `586352`, `104979`, `46431` |
 | `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000337_pXIV`, `NSI010000440_pXV`, `NSI010000440_pXVI` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Pre-PR / mixed candidacy ...`, `Proportional representati...` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/census_01_1934_religion_language_education.csv` (`621` rows × `14` cols)
+### `datasets/02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv` (`621` rows × `14` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1934` |
 | `panel` | string | `nominal` | Sub-table / panel identifier (filter to avoid double counting) | 0 | `A_religion_x_language_nat...`, `B_literacy_x_language_set...`, `C_literacy_x_language_oblast` |
 | `scope` | string | `nominal` | Geographic or institutional scope | 0 | `Kingdom Total`, `Urban`, `Rural` |
-| `age_group` | string | `nominal` | Age group | 0 | `All ages`, `Age 10+` |
+| `age_group` | string | `nominal` | Age group (category/text) | 0 | `All ages`, `Age 10+` |
 | `language_bg` | string | `nominal` | Language (Bulgarian) | 0 | `Български`, `Полски`, `Руски` |
 | `language_en` | string | `nominal` | Language (English) | 0 | `Bulgarian`, `Polish`, `Russian` |
-| `attribute_domain` | string | `nominal` | Attribute domain | 0 | `Religion`, `Literacy` |
+| `attribute_domain` | string | `nominal` | Attribute domain (category/text) | 0 | `Religion`, `Literacy` |
 | `attribute_bg` | string | `nominal` | Attribute (Bulgarian) | 0 | `Източноправославно`, `Католическо`, `Протестантско` |
 | `attribute_en` | string | `nominal` | Attribute (English) | 0 | `Eastern Orthodox`, `Catholic`, `Protestant` |
-| `males` | integer | `scale` | Males | 0 | `2543938`, `20116`, `2445` |
-| `females` | integer | `scale` | Females | 0 | `2528670`, `20563`, `2538` |
-| `total` | integer | `scale` | Total | 0 | `5072608`, `40679`, `4983` |
+| `males` | integer | `scale` | Population / frequency count: males (persons/units) | 0 | `2543938`, `20116`, `2445` |
+| `females` | integer | `scale` | Population / frequency count: females (persons/units) | 0 | `2528670`, `20563`, `2538` |
+| `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `5072608`, `40679`, `4983` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000901` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 22-23`, `pp. 46-47` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/census_02_active_pop_class_1910_1934.csv` (`181` rows × `13` cols)
+### `datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv` (`181` rows × `13` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `panel` | string | `nominal` | Sub-table / panel identifier (filter to avoid double counting) | 0 | `A_active_6_sectors_1910_1926`, `B_active_10_divisions_192...`, `C_total_pop_9_domains_1934` |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1910`, `1920`, `1926` |
-| `activity_status` | string | `nominal` | Activity status | 0 | `Active`, `Inactive_Dependent` |
+| `activity_status` | string | `nominal` | Activity status (category/text) | 0 | `Active`, `Inactive_Dependent` |
 | `sector_bg` | string | `nominal` | Economic / cooperative sector (Bulgarian) | 0 | `Земеделие и селско стопан...`, `Индустрия, занаяти и тран...`, `Търговия (отдел V и гр. 484)` |
 | `sector_en` | string | `nominal` | Economic / cooperative sector (English) | 0 | `Agriculture, livestock, f...`, `Industry, crafts, mining ...`, `Trade and commerce` |
-| `social_position_code` | string | `nominal` | Social position code | 0 | `ind`, `aid_sal`, `wrk` |
+| `social_position_code` | string | `nominal` | Social position code (category/text) | 0 | `ind`, `aid_sal`, `wrk` |
 | `social_position_bg` | string | `nominal` | Social position (Bulgarian) | 0 | `Самостоятелни`, `Помощници и служащи`, `Работници` |
 | `social_position_en` | string | `nominal` | Social position (English) | 0 | `Independent / self-employed`, `Assisting family members ...`, `Wage workers` |
-| `males` | integer | `scale` | Males | 0 | `465827`, `357031`, `106092` |
-| `females` | integer | `scale` | Females | 0 | `9623`, `827300`, `54928` |
-| `total` | integer | `scale` | Total | 0 | `475450`, `1184331`, `161020` |
+| `males` | integer | `scale` | Population / frequency count: males (persons/units) | 0 | `465827`, `357031`, `106092` |
+| `females` | integer | `scale` | Population / frequency count: females (persons/units) | 0 | `9623`, `827300`, `54928` |
+| `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `475450`, `1184331`, `161020` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000989`, `NSI010001322` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-3`, `pp. 2-10` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/census_03_households_religion_marital_1934.csv` (`70` rows × `40` cols)
+### `datasets/02_censuses_and_surveys/tables/census_03_households_religion_marital_1934.csv` (`70` rows × `40` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -348,7 +352,7 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `religion_en` | string | `nominal` | Religion (English) | 0 | `Eastern Orthodox`, `Muslim`, `Jewish` |
 | `marital_status_bg` | string | `nominal` | Marital status (Bulgarian) | 0 | `неженени`, `женени`, `овдовели` |
 | `marital_status_en` | string | `nominal` | Marital status (English) | 0 | `Single`, `Married`, `Widowed` |
-| `households_total` | integer | `scale` | Households total | 0 | `52041`, `218870`, `40129` |
+| `households_total` | integer | `scale` | Households total (count/value) | 0 | `52041`, `218870`, `40129` |
 | `hh_size_1` | integer | `scale` | Households of size 1 (households) | 0 | `38773`, `9185`, `10021` |
 | `hh_size_2` | integer | `scale` | Households of size 2 (households) | 0 | `7887`, `30351`, `9800` |
 | `hh_size_3` | integer | `scale` | Households of size 3 (households) | 0 | `3058`, `48680`, `8467` |
@@ -383,84 +387,84 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001323` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-5` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/economy_01_industry_encouraged_1904.csv` (`10` rows × `35` cols)
+### `datasets/02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv` (`10` rows × `35` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1904` |
-| `industry_code` | string | `nominal` | Industry code | 0 | `I`, `II`, `III` |
+| `industry_code` | string | `nominal` | Industry code (category/text) | 0 | `I`, `II`, `III` |
 | `industry_bg` | string | `nominal` | Industry (Bulgarian) | 0 | `Минни индустрии`, `Метални индустрии`, `Керамически индустрии` |
 | `industry_en` | string | `nominal` | Industry (English) | 0 | `Mining industries`, `Metal industries`, `Ceramic industries (brick...` |
-| `establishments` | integer | `scale` | Establishments | 0 | `3`, `8`, `6` |
+| `establishments` | integer | `scale` | Establishments (count/value) | 0 | `3`, `8`, `6` |
 | `initial_capital_leva` | number | `scale` | Initial capital (leva) | 0 | `66750.92`, `191641.84`, `1730237.16` |
 | `placed_capital_1904_leva` | number | `scale` | Placed capital 1904 (leva) | 0 | `1463399.68`, `399083.50`, `2490540.39` |
 | `inventory_value_1904_leva` | number | `scale` | Inventory value 1904 (leva) | 0 | `774077.52`, `369698.34`, `1926898.87` |
-| `admin_tech_male` | integer | `scale` | Admin tech male | 0 | `72`, `28`, `37` |
-| `admin_tech_female` | integer | `scale` | Admin tech female | 0 | `0`, `1`, `3` |
-| `admin_tech_total` | integer | `scale` | Admin tech total | 0 | `72`, `28`, `37` |
-| `workers_male` | integer | `scale` | Workers male | 0 | `1347`, `238`, `170` |
-| `workers_female` | integer | `scale` | Workers female | 0 | `0`, `65`, `106` |
-| `workers_total` | integer | `scale` | Workers total | 0 | `1347`, `238`, `170` |
-| `personnel_total` | integer | `scale` | Personnel total | 0 | `1419`, `266`, `207` |
-| `establishments_with_motors` | integer | `scale` | Establishments with motors | 0 | `2`, `6`, `5` |
-| `motors_steam_stationary_n` | integer | `scale` | Motors steam stationary n | 0 | `2`, `4`, `3` |
+| `admin_tech_male` | integer | `scale` | Industrial workforce: admin tech male (persons) | 0 | `72`, `28`, `37` |
+| `admin_tech_female` | integer | `scale` | Industrial workforce: admin tech female (persons) | 0 | `0`, `1`, `3` |
+| `admin_tech_total` | integer | `scale` | Industrial workforce: admin tech total (persons) | 0 | `72`, `28`, `37` |
+| `workers_male` | integer | `scale` | Industrial workforce: workers male (persons) | 0 | `1347`, `238`, `170` |
+| `workers_female` | integer | `scale` | Industrial workforce: workers female (persons) | 0 | `0`, `65`, `106` |
+| `workers_total` | integer | `scale` | Industrial workforce: workers total (persons) | 0 | `1347`, `238`, `170` |
+| `personnel_total` | integer | `scale` | Industrial workforce: personnel total (persons) | 0 | `1419`, `266`, `207` |
+| `establishments_with_motors` | integer | `scale` | Establishments with motors (count/value) | 0 | `2`, `6`, `5` |
+| `motors_steam_stationary_n` | integer | `scale` | Motors steam stationary n (count/value) | 0 | `2`, `4`, `3` |
 | `motors_steam_stationary_hp` | number | `scale` | Motors steam stationary (horsepower) | 0 | `70.0`, `22.0`, `142.0` |
-| `motors_locomobiles_n` | integer | `scale` | Motors locomobiles n | 0 | `0`, `1`, `7` |
+| `motors_locomobiles_n` | integer | `scale` | Motors locomobiles n (count/value) | 0 | `0`, `1`, `7` |
 | `motors_locomobiles_hp` | number | `scale` | Motors locomobiles (horsepower) | 0 | `0.0`, `3.0`, `64.0` |
-| `motors_turbines_n` | integer | `scale` | Motors turbines n | 0 | `0`, `9`, `7` |
+| `motors_turbines_n` | integer | `scale` | Motors turbines n (count/value) | 0 | `0`, `9`, `7` |
 | `motors_turbines_hp` | integer | `scale` | Motors turbines (horsepower) | 0 | `0.0`, `321.0`, `182.0` |
-| `motors_waterwheels_n` | integer | `scale` | Motors waterwheels n | 0 | `0`, `11`, `4` |
+| `motors_waterwheels_n` | integer | `scale` | Motors waterwheels n (count/value) | 0 | `0`, `11`, `4` |
 | `motors_waterwheels_hp` | number | `scale` | Motors waterwheels (horsepower) | 0 | `0.0`, `29.0`, `65.0` |
-| `motors_oil_benzine_n` | integer | `scale` | Motors oil benzine n | 0 | `0`, `2`, `1` |
+| `motors_oil_benzine_n` | integer | `scale` | Motors oil benzine n (count/value) | 0 | `0`, `2`, `1` |
 | `motors_oil_benzine_hp` | integer | `scale` | Motors oil benzine (horsepower) | 0 | `0.0`, `16.0`, `3.0` |
-| `motors_electric_n` | integer | `scale` | Motors electric n | 0 | `1`, `0`, `4` |
+| `motors_electric_n` | integer | `scale` | Motors electric n (count/value) | 0 | `1`, `0`, `4` |
 | `motors_electric_hp` | number | `scale` | Motors electric (horsepower) | 0 | `1.25`, `2.0`, `0.0` |
-| `motors_other_n` | integer | `scale` | Motors other n | 0 | `0`, `1`, `4` |
+| `motors_other_n` | integer | `scale` | Motors other n (count/value) | 0 | `0`, `1`, `4` |
 | `motors_other_hp` | integer | `scale` | Motors other (horsepower) | 0 | `0.0`, `12.0`, `7.0` |
-| `motors_total_n` | integer | `scale` | Motors total n | 0 | `3`, `8`, `11` |
+| `motors_total_n` | integer | `scale` | Motors total n (count/value) | 0 | `3`, `8`, `11` |
 | `motors_total_hp` | number | `scale` | Motors total (horsepower) | 0 | `71.25`, `43.0`, `218.0` |
 | `annual_production_value_1904_leva` | number | `scale` | Annual production value 1904 (leva) | 0 | `1367924.29`, `502287.19`, `440390.20` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000255` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-5, 10-13, 26-29, 42-45` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/economy_02_establishments_census_1926.csv` (`23` rows × `32` cols)
+### `datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv` (`23` rows × `32` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1926` |
-| `division_code` | string | `nominal` | Division code | 0 | `A`, `B`, `C` |
+| `division_code` | string | `nominal` | Division code (category/text) | 0 | `A`, `B`, `C` |
 | `division_en` | string | `nominal` | Division (English) | 0 | `Non-agricultural horticul...`, `Mining, quarrying and sal...`, `Industry and handicrafts` |
-| `class_code` | string | `nominal` | Class code | 0 | `Div_A`, `Div_B`, `I` |
+| `class_code` | string | `nominal` | Class code (category/text) | 0 | `Div_A`, `Div_B`, `I` |
 | `branch_bg` | string | `nominal` | Branch (Bulgarian) | 0 | `Неземеделско градинарство...`, `Добиване минерални вещест...`, `Текстилна индустрия` |
 | `branch_en` | string | `nominal` | Branch (English) | 0 | `Non-agricultural horticul...`, `Mining, quarrying and sal...`, `Textile industry` |
-| `establishments_total` | integer | `scale` | Establishments total | 0 | `4346`, `499`, `9768` |
-| `employed_male` | integer | `scale` | Employed male | 0 | `6663`, `7202`, `10412` |
-| `employed_female` | integer | `scale` | Employed female | 0 | `1342`, `66`, `12772` |
-| `employed_total` | integer | `scale` | Employed total | 0 | `8005`, `7268`, `23184` |
-| `owners_male` | integer | `scale` | Owners male | 0 | `3474`, `253`, `3551` |
-| `owners_female` | integer | `scale` | Owners female | 0 | `81`, `14`, `3767` |
-| `coop_members_male` | integer | `scale` | Coop members male | 0 | `253`, `6`, `30` |
-| `coop_members_female` | integer | `scale` | Coop members female | 0 | `0`, `4`, `1` |
-| `directors_male` | integer | `scale` | Directors male | 0 | `44`, `54`, `172` |
-| `directors_female` | integer | `scale` | Directors female | 0 | `1`, `0`, `14` |
-| `clerical_male` | integer | `scale` | Clerical male | 0 | `36`, `212`, `329` |
-| `clerical_female` | integer | `scale` | Clerical female | 0 | `1`, `3`, `50` |
-| `technical_male` | integer | `scale` | Technical male | 0 | `16`, `305`, `384` |
-| `technical_female` | integer | `scale` | Technical female | 0 | `0`, `27`, `1` |
-| `workers_male` | integer | `scale` | Workers male | 0 | `1805`, `6329`, `5289` |
-| `workers_female` | integer | `scale` | Workers female | 0 | `110`, `41`, `7975` |
-| `family_members_male` | integer | `scale` | Family members male | 0 | `1035`, `43`, `657` |
-| `family_members_female` | integer | `scale` | Family members female | 0 | `1149`, `8`, `935` |
-| `rural_establishments` | integer | `scale` | Rural establishments | 0 | `2800`, `239`, `5740` |
-| `rural_employed_male` | integer | `scale` | Rural employed male | 0 | `3506`, `6782`, `3460` |
-| `rural_employed_female` | integer | `scale` | Rural employed female | 0 | `897`, `56`, `3427` |
-| `rural_employed_total` | integer | `scale` | Rural employed total | 0 | `4403`, `6838`, `6887` |
-| `urban_establishments` | integer | `scale` | Urban establishments | 0 | `1546`, `260`, `4028` |
-| `urban_employed_total` | integer | `scale` | Urban employed total | 0 | `3602`, `430`, `16297` |
+| `establishments_total` | integer | `scale` | Establishments total (count/value) | 0 | `4346`, `499`, `9768` |
+| `employed_male` | integer | `scale` | Industrial workforce: employed male (persons) | 0 | `6663`, `7202`, `10412` |
+| `employed_female` | integer | `scale` | Industrial workforce: employed female (persons) | 0 | `1342`, `66`, `12772` |
+| `employed_total` | integer | `scale` | Industrial workforce: employed total (persons) | 0 | `8005`, `7268`, `23184` |
+| `owners_male` | integer | `scale` | Owners male (count/value) | 0 | `3474`, `253`, `3551` |
+| `owners_female` | integer | `scale` | Owners female (count/value) | 0 | `81`, `14`, `3767` |
+| `coop_members_male` | integer | `scale` | Coop members male (count/value) | 0 | `253`, `6`, `30` |
+| `coop_members_female` | integer | `scale` | Coop members female (count/value) | 0 | `0`, `4`, `1` |
+| `directors_male` | integer | `scale` | Directors male (count/value) | 0 | `44`, `54`, `172` |
+| `directors_female` | integer | `scale` | Directors female (count/value) | 0 | `1`, `0`, `14` |
+| `clerical_male` | integer | `scale` | Clerical male (count/value) | 0 | `36`, `212`, `329` |
+| `clerical_female` | integer | `scale` | Clerical female (count/value) | 0 | `1`, `3`, `50` |
+| `technical_male` | integer | `scale` | Technical male (count/value) | 0 | `16`, `305`, `384` |
+| `technical_female` | integer | `scale` | Technical female (count/value) | 0 | `0`, `27`, `1` |
+| `workers_male` | integer | `scale` | Industrial workforce: workers male (persons) | 0 | `1805`, `6329`, `5289` |
+| `workers_female` | integer | `scale` | Industrial workforce: workers female (persons) | 0 | `110`, `41`, `7975` |
+| `family_members_male` | integer | `scale` | Family members male (count/value) | 0 | `1035`, `43`, `657` |
+| `family_members_female` | integer | `scale` | Family members female (count/value) | 0 | `1149`, `8`, `935` |
+| `rural_establishments` | integer | `scale` | Rural establishments (count/value) | 0 | `2800`, `239`, `5740` |
+| `rural_employed_male` | integer | `scale` | Rural employed male (count/value) | 0 | `3506`, `6782`, `3460` |
+| `rural_employed_female` | integer | `scale` | Rural employed female (count/value) | 0 | `897`, `56`, `3427` |
+| `rural_employed_total` | integer | `scale` | Rural employed total (count/value) | 0 | `4403`, `6838`, `6887` |
+| `urban_establishments` | integer | `scale` | Urban establishments (count/value) | 0 | `1546`, `260`, `4028` |
+| `urban_employed_total` | integer | `scale` | Urban employed total (count/value) | 0 | `3602`, `430`, `16297` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000921` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 34-49` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/economy_03_land_ownership_1897_1908.csv` (`76` rows × `11` cols)
+### `datasets/02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv` (`76` rows × `11` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -468,15 +472,15 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1897`, `1908` |
 | `category_bg` | string | `nominal` | Category label (original Bulgarian) | 0 | `5 и по-малко декари`, `От 5 до 10 декари`, `От 10 до 20 декари` |
 | `category_en` | string | `nominal` | Category label (English translation) | 0 | `Up to 5 decares`, `5 to 10 decares`, `10 to 20 decares` |
-| `holdings_total` | integer | `scale` | Holdings total | 40 | `166765`, `180304`, `90508` |
-| `holdings_local` | integer | `scale` | Holdings local | 40 | `65870`, `73609`, `37256` |
-| `holdings_non_local` | integer | `scale` | Holdings non local | 40 | `100895`, `106695`, `53252` |
-| `parcels` | integer | `scale` | Parcels | 24 | `248129`, `265626`, `247229` |
+| `holdings_total` | integer | `scale` | Agrarian census metric: holdings total (count) | 40 | `166765`, `180304`, `90508` |
+| `holdings_local` | integer | `scale` | Agrarian census metric: holdings local (count) | 40 | `65870`, `73609`, `37256` |
+| `holdings_non_local` | integer | `scale` | Agrarian census metric: holdings non local (count) | 40 | `100895`, `106695`, `53252` |
+| `parcels` | integer | `scale` | Parcels (count/value) | 24 | `248129`, `265626`, `247229` |
 | `area_decares` | number | `scale` | Area (decares) | 0 | `416514.5`, `462317.4`, `672997.5` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000441` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 4`, `p. 3` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv` (`66` rows × `52` cols)
+### `datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv` (`66` rows × `52` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -485,7 +489,7 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `size_bracket_bg` | string | `nominal` | Size bracket (Bulgarian) | 0 | `До 10 декари`, `10 - 20 декари`, `20 - 30 декари` |
 | `size_bracket_en` | string | `nominal` | Size bracket (English) | 0 | `Up to 10 decares`, `10 to 20 decares`, `20 to 30 decares` |
 | `farms_total` | integer | `scale` | Total agricultural holdings / farms (count) | 0 | `40076`, `14281`, `7892` |
-| `parcels_total` | integer | `scale` | Parcels total | 34 | `85171`, `70561`, `53316` |
+| `parcels_total` | integer | `scale` | Agrarian census metric: parcels total (count) | 34 | `85171`, `70561`, `53316` |
 | `exploited_area_decares` | number | `scale` | Total exploited agricultural land area (decares; 10 da = 1 ha) | 0 | `165273.1`, `198227.5`, `189439.9` |
 | `cultivated_area_decares` | number | `scale` | Cultivated area (decares) | 0 | `149651.0`, `179373.5`, `172229.4` |
 | `arable_decares` | number | `scale` | Arable (decares) | 34 | `64537.8`, `126286.3`, `129358.5` |
@@ -500,16 +504,16 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `forests_decares` | number | `scale` | Forests (decares) | 34 | `4138.2`, `9944.3`, `10695.8` |
 | `wasteland_decares` | number | `scale` | Wasteland (decares) | 34 | `6662.3`, `5770.4`, `3671.9` |
 | `other_uncultivated_decares` | number | `scale` | Other uncultivated (decares) | 34 | `132.2`, `123.2`, `165.3` |
-| `farms_own_only` | integer | `scale` | Farms own only | 0 | `35266`, `11546`, `6064` |
-| `farms_own_ge50pct` | integer | `scale` | Farms own ge50pct | 0 | `736`, `1031`, `861` |
-| `farms_own_lt50pct` | integer | `scale` | Farms own lt50pct | 0 | `548`, `596`, `440` |
-| `farms_rented_only` | integer | `scale` | Farms rented only | 0 | `3526`, `1108`, `527` |
+| `farms_own_only` | integer | `scale` | Agrarian census metric: farms own only (count) | 0 | `35266`, `11546`, `6064` |
+| `farms_own_ge50pct` | integer | `scale` | Agrarian census metric: farms own ge50pct (count) | 0 | `736`, `1031`, `861` |
+| `farms_own_lt50pct` | integer | `scale` | Agrarian census metric: farms own lt50pct (count) | 0 | `548`, `596`, `440` |
+| `farms_rented_only` | integer | `scale` | Agrarian census metric: farms rented only (count) | 0 | `3526`, `1108`, `527` |
 | `own_land_decares` | number | `scale` | Own land (decares) | 0 | `145601.3`, `173533.8`, `163693.8` |
 | `rented_land_decares` | number | `scale` | Rented / leased agricultural land area (decares) | 0 | `19671.8`, `24693.7`, `25746.1` |
 | `own_acquired_inheritance_decares` | number | `scale` | Own acquired inheritance (decares) | 32 | `85142.9`, `110180.9`, `108762.4` |
 | `own_acquired_purchase_decares` | number | `scale` | Own acquired purchase (decares) | 32 | `54054.0`, `55158.0`, `46203.0` |
 | `own_acquired_other_decares` | number | `scale` | Own acquired other (decares) | 32 | `6404.4`, `8194.9`, `8728.4` |
-| `farms_leasing_out` | integer | `scale` | Farms leasing out | 34 | `7146`, `2870`, `1367` |
+| `farms_leasing_out` | integer | `scale` | Agrarian census metric: farms leasing out (count) | 34 | `7146`, `2870`, `1367` |
 | `leased_out_decares` | number | `scale` | Leased out (decares) | 34 | `147827.2`, `60619.0`, `36268.2` |
 | `mach_wooden_ards` | integer | `scale` | Traditional wooden ards (rala) owned (units) | 32 | `1182`, `2538`, `2629` |
 | `mach_wooden_plows_trupitsi` | integer | `scale` | Traditional wooden plows (trupitsi) owned (units) | 32 | `132`, `343`, `412` |
@@ -533,7 +537,7 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001058`, `NSI010001387` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 3, 12-13`, `pp. 2-4, 8-9` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/economy_05_cooperatives_1890_1942.csv` (`24` rows × `38` cols)
+### `datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv` (`24` rows × `38` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -542,13 +546,13 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `sector_bg` | string | `nominal` | Economic / cooperative sector (Bulgarian) | 0 | `Сдружения в областта на п...`, `Сдружения в областта на т...`, `Сдружения в областта на к...` |
 | `sector_en` | string | `nominal` | Economic / cooperative sector (English) | 0 | `Production cooperatives`, `Commerce and consumer coo...`, `Credit cooperatives (incl...` |
 | `settlement_type` | string | `nominal` | Urban / Rural / Total settlement classification | 0 | `Urban`, `Rural` |
-| `coops_active` | integer | `scale` | Coops active | 0 | `282`, `619`, `277` |
-| `coops_inactive` | integer | `scale` | Coops inactive | 0 | `91`, `216`, `86` |
-| `coops_merged` | integer | `scale` | Coops merged | 0 | `27`, `42`, `28` |
-| `coops_permanently_closed` | integer | `scale` | Coops permanently closed | 0 | `631`, `252`, `660` |
-| `coops_total_registered` | integer | `scale` | Coops total registered | 0 | `1031`, `1129`, `1051` |
-| `coops_transferred_from_other` | integer | `scale` | Coops transferred from other | 0 | `42`, `29`, `46` |
-| `coops_transferred_to_other` | integer | `scale` | Coops transferred to other | 0 | `76`, `21`, `80` |
+| `coops_active` | integer | `scale` | Coops active (count/value) | 0 | `282`, `619`, `277` |
+| `coops_inactive` | integer | `scale` | Coops inactive (count/value) | 0 | `91`, `216`, `86` |
+| `coops_merged` | integer | `scale` | Coops merged (count/value) | 0 | `27`, `42`, `28` |
+| `coops_permanently_closed` | integer | `scale` | Coops permanently closed (count/value) | 0 | `631`, `252`, `660` |
+| `coops_total_registered` | integer | `scale` | Coops total registered (count/value) | 0 | `1031`, `1129`, `1051` |
+| `coops_transferred_from_other` | integer | `scale` | Coops transferred from other (count/value) | 0 | `42`, `29`, `46` |
+| `coops_transferred_to_other` | integer | `scale` | Coops transferred to other (count/value) | 0 | `76`, `21`, `80` |
 | `founded_1890_1900` | integer | `scale` | Cooperatives founded 1890-1900 (societies founded) | 0 | `0`, `7`, `1` |
 | `founded_1901_1905` | integer | `scale` | Cooperatives founded 1901-1905 (societies founded) | 0 | `7`, `2`, `13` |
 | `founded_1906_1910` | integer | `scale` | Cooperatives founded 1906-1910 (societies founded) | 0 | `27`, `15`, `14` |
@@ -572,88 +576,88 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `active_founded_1936_1940` | integer | `scale` | Active cooperatives founded 1936-1940 (societies active) | 0 | `80`, `217`, `68` |
 | `active_founded_1941` | integer | `scale` | Active cooperatives founded 1941 (societies active) | 0 | `4`, `7`, `12` |
 | `active_founded_1942` | integer | `scale` | Active cooperatives founded 1942 (societies active) | 0 | `0`, `7`, `10` |
-| `active_cohorts_total` | integer | `scale` | Active cohorts total | 0 | `282`, `619`, `277` |
+| `active_cohorts_total` | integer | `scale` | Active cohorts total (count/value) | 0 | `282`, `619`, `277` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001497` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-11` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/households_01_budgets_3_classes_1925.csv` (`1617` rows × `12` cols)
+### `datasets/02_censuses_and_surveys/tables/households_01_budgets_3_classes_1925.csv` (`1617` rows × `12` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1925` |
-| `month` | string | `nominal` | Month | 0 | `March` |
+| `month` | string | `nominal` | Month (category/text) | 0 | `March` |
 | `social_class_bg` | string | `nominal` | Social class (Bulgarian) | 0 | `Чиновници`, `Занаятчии`, `Работници` |
 | `social_class_en` | string | `nominal` | Social class (English) | 0 | `Civil Servants`, `Artisans`, `Workers` |
 | `expenditure_bracket_bg` | string | `nominal` | Expenditure bracket (Bulgarian) | 0 | `По-малко от 3,000 лв.`, `3,000-4,000 лв.`, `4,000-5,000 лв.` |
 | `expenditure_bracket_en` | string | `nominal` | Expenditure bracket (English) | 0 | `Under 3,000 leva`, `3,000-4,000 leva`, `4,000-5,000 leva` |
-| `category_group` | string | `nominal` | Category group | 0 | `Food_Drink_Tobacco`, `Clothing_Housing_Other` |
+| `category_group` | string | `nominal` | Category group (category/text) | 0 | `Food_Drink_Tobacco`, `Clothing_Housing_Other` |
 | `item_bg` | string | `nominal` | Item (Bulgarian) | 0 | `Хляб`, `Брашно`, `Макарони, фиде и др.` |
 | `item_en` | string | `nominal` | Item (English) | 0 | `Bread`, `Flour`, `Macaroni, vermicelli, etc.` |
-| `monthly_leva_per_household` | integer | `scale` | Monthly leva per household | 0 | `982`, `3`, `2` |
+| `monthly_leva_per_household` | integer | `scale` | Monthly leva per household (count/value) | 0 | `982`, `3`, `2` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014065` |
 | `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 156`, `p. 190`, `p. 230` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/housing_01_urban_materials_utilities_1934.csv` (`132` rows × `11` cols)
+### `datasets/02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv` (`132` rows × `11` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1934` |
 | `panel` | string | `nominal` | Sub-table / panel identifier (filter to avoid double counting) | 0 | `A_kingdom_buildings_by_use`, `B_urban_construction_era`, `C_urban_wall_materials` |
 | `scope` | string | `nominal` | Geographic or institutional scope | 0 | `Urban`, `Rural` |
-| `stories_group` | string | `nominal` | Stories group | 0 | `All stories`, `1 story`, `2 stories` |
-| `attribute_domain` | string | `nominal` | Attribute domain | 0 | `Building_Use`, `Construction_Era`, `Wall_Material` |
+| `stories_group` | string | `nominal` | Stories group (category/text) | 0 | `All stories`, `1 story`, `2 stories` |
+| `attribute_domain` | string | `nominal` | Attribute domain (category/text) | 0 | `Building_Use`, `Construction_Era`, `Wall_Material` |
 | `category_bg` | string | `nominal` | Category label (original Bulgarian) | 0 | `Жилищни — обикновени къщи`, `Жилищни — други сгради за...`, `Жилищни — обслужващи дома...` |
 | `category_en` | string | `nominal` | Category label (English translation) | 0 | `Residential only — ordina...`, `Residential only — other ...`, `Residential only — househ...` |
-| `value` | integer | `scale` | Value | 0 | `211255`, `2327`, `18720` |
-| `unit` | string | `nominal` | Unit | 0 | `buildings`, `dwellings`, `rooms` |
+| `value` | integer | `scale` | Value (count/value) | 0 | `211255`, `2327`, `18720` |
+| `unit` | string | `nominal` | Unit (category/text) | 0 | `buildings`, `dwellings`, `rooms` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010007969` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 8-9`, `p. 63`, `p. 147` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/justice_01_convicted_comparative_1910_1929.csv` (`636` rows × `12` cols)
+### `datasets/02_censuses_and_surveys/tables/justice_01_convicted_comparative_1910_1929.csv` (`636` rows × `12` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `panel` | string | `nominal` | Sub-table / panel identifier (filter to avoid double counting) | 0 | `A_offenses_by_crime_category`, `B_convicted_by_education`, `C_convicted_by_religion` |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1910`, `1911`, `1920` |
-| `legal_basis` | string | `nominal` | Legal basis | 0 | `Penal Code`, `Special Laws`, `Total (Penal Code + Speci...` |
-| `unit` | string | `nominal` | Unit | 0 | `offenses`, `convicted_persons` |
+| `legal_basis` | string | `nominal` | Legal basis (category/text) | 0 | `Penal Code`, `Special Laws`, `Total (Penal Code + Speci...` |
+| `unit` | string | `nominal` | Unit (category/text) | 0 | `offenses`, `convicted_persons` |
 | `category_bg` | string | `nominal` | Category label (original Bulgarian) | 0 | `Престъпления против държа...`, `Престъпления против лично...`, `Престъпления против имота` |
 | `category_en` | string | `nominal` | Category label (English translation) | 0 | `Crimes against the state,...`, `Crimes against persons`, `Crimes against property` |
-| `males` | integer | `scale` | Males | 96 | `3361`, `4385`, `1034` |
-| `females` | integer | `scale` | Females | 96 | `737`, `132`, `36` |
-| `total` | integer | `scale` | Total | 0 | `481`, `3776`, `4436` |
+| `males` | integer | `scale` | Population / frequency count: males (persons/units) | 96 | `3361`, `4385`, `1034` |
+| `females` | integer | `scale` | Population / frequency count: females (persons/units) | 96 | `737`, `132`, `36` |
+| `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `481`, `3776`, `4436` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000985` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 4-5`, `pp. 18-19`, `pp. 40-41` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 625 | `Diplomatic [QUIRK]: print...` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv` (`74` rows × `42` cols)
+### `datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv` (`74` rows × `42` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `panel` | string | `nominal` | Sub-table / panel identifier (filter to avoid double counting) | 0 | `A_industry_workers_wages_...`, `B_working_day_hours_distr...`, `C_daily_wage_bracket_dist...` |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1909` |
-| `ownership_sector` | string | `nominal` | Ownership sector | 0 | `Private`, `State` |
-| `category_code` | string | `nominal` | Category code | 0 | `I`, `II`, `III` |
+| `ownership_sector` | string | `nominal` | Ownership sector (category/text) | 0 | `Private`, `State` |
+| `category_code` | string | `nominal` | Category code (category/text) | 0 | `I`, `II`, `III` |
 | `category_bg` | string | `nominal` | Category label (original Bulgarian) | 0 | `Мини и кариери`, `Метални индустрии`, `Керамика` |
 | `category_en` | string | `nominal` | Category label (English translation) | 0 | `Mines and quarries`, `Metal industries`, `Ceramics, brick, cement a...` |
-| `establishments` | integer | `scale` | Establishments | 62 | `4`, `16`, `10` |
-| `workshops` | integer | `scale` | Workshops | 62 | `22`, `97`, `87` |
-| `worker_housing_units` | integer | `scale` | Worker housing units | 62 | `34`, `2`, `105` |
-| `workers_male` | integer | `scale` | Workers male | 8 | `653`, `887`, `1105` |
-| `workers_female` | integer | `scale` | Workers female | 8 | `0`, `4`, `148` |
-| `workers_total` | integer | `scale` | Workers total | 0 | `653`, `891`, `1253` |
-| `workers_u15_male` | integer | `scale` | Workers u15 male | 20 | `3`, `0`, `1` |
-| `workers_u15_female` | integer | `scale` | Workers u15 female | 20 | `19`, `0`, `4` |
-| `workers_15p_male` | integer | `scale` | Workers 15p male | 20 | `268`, `730`, `19` |
-| `workers_15p_female` | integer | `scale` | Workers 15p female | 20 | `24`, `0`, `19` |
-| `literate_male` | integer | `scale` | Literate male | 62 | `424`, `845`, `673` |
-| `literate_female` | integer | `scale` | Literate female | 62 | `0`, `3`, `78` |
-| `illiterate_male` | integer | `scale` | Illiterate male | 62 | `229`, `42`, `413` |
-| `illiterate_female` | integer | `scale` | Illiterate female | 62 | `0`, `1`, `66` |
-| `lit_unspec_male` | integer | `scale` | Lit unspec male | 62 | `0`, `19`, `31` |
-| `lit_unspec_female` | integer | `scale` | Lit unspec female | 62 | `0`, `4`, `124` |
-| `admin_staff_unpaid` | integer | `scale` | Admin staff unpaid | 62 | `2`, `16`, `10` |
-| `admin_staff_paid` | integer | `scale` | Admin staff paid | 62 | `34`, `84`, `51` |
+| `establishments` | integer | `scale` | Establishments (count/value) | 62 | `4`, `16`, `10` |
+| `workshops` | integer | `scale` | Workshops (count/value) | 62 | `22`, `97`, `87` |
+| `worker_housing_units` | integer | `scale` | Worker housing units (count/value) | 62 | `34`, `2`, `105` |
+| `workers_male` | integer | `scale` | Industrial workforce: workers male (persons) | 8 | `653`, `887`, `1105` |
+| `workers_female` | integer | `scale` | Industrial workforce: workers female (persons) | 8 | `0`, `4`, `148` |
+| `workers_total` | integer | `scale` | Industrial workforce: workers total (persons) | 0 | `653`, `891`, `1253` |
+| `workers_u15_male` | integer | `scale` | Industrial workforce: workers u15 male (persons) | 20 | `3`, `0`, `1` |
+| `workers_u15_female` | integer | `scale` | Industrial workforce: workers u15 female (persons) | 20 | `19`, `0`, `4` |
+| `workers_15p_male` | integer | `scale` | Industrial workforce: workers 15p male (persons) | 20 | `268`, `730`, `19` |
+| `workers_15p_female` | integer | `scale` | Industrial workforce: workers 15p female (persons) | 20 | `24`, `0`, `19` |
+| `literate_male` | integer | `scale` | Literate male (count/value) | 62 | `424`, `845`, `673` |
+| `literate_female` | integer | `scale` | Literate female (count/value) | 62 | `0`, `3`, `78` |
+| `illiterate_male` | integer | `scale` | Illiterate male (count/value) | 62 | `229`, `42`, `413` |
+| `illiterate_female` | integer | `scale` | Illiterate female (count/value) | 62 | `0`, `1`, `66` |
+| `lit_unspec_male` | integer | `scale` | Lit unspec male (count/value) | 62 | `0`, `19`, `31` |
+| `lit_unspec_female` | integer | `scale` | Lit unspec female (count/value) | 62 | `0`, `4`, `124` |
+| `admin_staff_unpaid` | integer | `scale` | Industrial workforce: admin staff unpaid (persons) | 62 | `2`, `16`, `10` |
+| `admin_staff_paid` | integer | `scale` | Industrial workforce: admin staff paid (persons) | 62 | `34`, `84`, `51` |
 | `daily_wage_bill_male_leva` | number | `scale` | Daily wage bill male (leva) | 62 | `1768.39`, `2121.01`, `2156.32` |
 | `daily_wage_bill_female_leva` | number | `scale` | Daily wage bill female (leva) | 62 | `0.00`, `5.30`, `172.16` |
 | `mean_daily_wage_male_leva` | number | `scale` | Mean daily wage male (leva) | 62 | `2.72`, `2.49`, `1.96` |
@@ -661,19 +665,19 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `mean_daily_wage_all_leva` | number | `scale` | Mean daily wage all (leva) | 62 | `2.72`, `2.49`, `1.87` |
 | `annual_admin_salary_bill_leva` | integer | `scale` | Annual admin salary bill (leva) | 62 | `101880`, `173740`, `99390` |
 | `mean_annual_admin_salary_leva` | number | `scale` | Mean annual admin salary (leva) | 62 | `2996.00`, `2068.33`, `1948.82` |
-| `strikes_total` | integer | `scale` | Strikes total | 66 | `1`, `2`, `3` |
-| `strike_days` | integer | `scale` | Strike days | 66 | `4.0`, `9.0`, `117.0` |
-| `strikers_total` | integer | `scale` | Strikers total | 66 | `250`, `14`, `200` |
-| `strikes_won_full` | integer | `scale` | Strikes won full | 66 | `0`, `2`, `3` |
-| `strikes_won_partial` | integer | `scale` | Strikes won partial | 66 | `1`, `0`, `2` |
-| `strikes_failed` | integer | `scale` | Strikes failed | 66 | `0`, `2`, `1` |
-| `lost_worker_days` | integer | `scale` | Lost worker days | 66 | `1200`, `68`, `18630` |
+| `strikes_total` | integer | `scale` | Strikes total (count/value) | 66 | `1`, `2`, `3` |
+| `strike_days` | integer | `scale` | Strike days (count/value) | 66 | `4.0`, `9.0`, `117.0` |
+| `strikers_total` | integer | `scale` | Strikers total (count/value) | 66 | `250`, `14`, `200` |
+| `strikes_won_full` | integer | `scale` | Strikes won full (count/value) | 66 | `0`, `2`, `3` |
+| `strikes_won_partial` | integer | `scale` | Strikes won partial (count/value) | 66 | `1`, `0`, `2` |
+| `strikes_failed` | integer | `scale` | Strikes failed (count/value) | 66 | `0`, `2`, `1` |
+| `lost_worker_days` | integer | `scale` | Lost worker days (count/value) | 66 | `1200`, `68`, `18630` |
 | `lost_wages_leva` | integer | `scale` | Lost wages (leva) | 66 | `5000`, `165`, `32048` |
 | `firm_loss_leva` | integer | `scale` | Firm loss (leva) | 68 | `31459`, `1750`, `265` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014049` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-3, 20-21`, `pp. 22-23`, `pp. 24-25` |
 
-### `datasets/02_structural_crosstabs_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv` (`1362` rows × `9` cols)
+### `datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv` (`1362` rows × `9` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -687,7 +691,7 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000167_pXV`, `NSI010000167_pXVII`, `NSI010000167_pXVI` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `XXI conscription cohort f...`, `Fit conscripts without ri...`, `Temporarily deferred cons...` |
 
-### `datasets/03_subnational_regions/tables/census_01_okruzi_1888_1900_comparative.csv` (`36` rows × `33` cols)
+### `datasets/03_regions/tables/census_01_okruzi_1888_1900_comparative.csv` (`36` rows × `33` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -695,37 +699,37 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `okrug_bg` | string | `nominal` | Administrative Okrug name (original Bulgarian) | 0 | `Бургас`, `Варна`, `Видин` |
 | `okrug_en` | string | `nominal` | Administrative Okrug name (English) | 0 | `Burgas`, `Varna`, `Vidin` |
 | `area_km2` | number | `scale` | Area (sq. km) | 0 | `11856.2`, `9031.0`, `4405.0` |
-| `pop_urban_male` | integer | `scale` | Pop urban male | 0 | `34613`, `40337`, `44095` |
-| `pop_urban_female` | integer | `scale` | Pop urban female | 0 | `34504`, `37719`, `41129` |
-| `pop_urban_total` | integer | `scale` | Pop urban total | 0 | `69117`, `78056`, `85224` |
-| `pop_rural_male` | integer | `scale` | Pop rural male | 0 | `99446`, `102896`, `116327` |
-| `pop_rural_female` | integer | `scale` | Pop rural female | 0 | `96007`, `98392`, `110912` |
-| `pop_rural_total` | integer | `scale` | Pop rural total | 0 | `195453`, `201288`, `227239` |
-| `pop_male` | integer | `scale` | Pop male | 0 | `134059`, `143233`, `160422` |
-| `pop_female` | integer | `scale` | Pop female | 0 | `130511`, `136111`, `152041` |
-| `pop_total` | integer | `scale` | Pop total | 0 | `264570`, `279344`, `312463` |
+| `pop_urban_male` | integer | `scale` | Population / frequency count: pop urban male (persons/units) | 0 | `34613`, `40337`, `44095` |
+| `pop_urban_female` | integer | `scale` | Population / frequency count: pop urban female (persons/units) | 0 | `34504`, `37719`, `41129` |
+| `pop_urban_total` | integer | `scale` | Population / frequency count: pop urban total (persons/units) | 0 | `69117`, `78056`, `85224` |
+| `pop_rural_male` | integer | `scale` | Population / frequency count: pop rural male (persons/units) | 0 | `99446`, `102896`, `116327` |
+| `pop_rural_female` | integer | `scale` | Population / frequency count: pop rural female (persons/units) | 0 | `96007`, `98392`, `110912` |
+| `pop_rural_total` | integer | `scale` | Population / frequency count: pop rural total (persons/units) | 0 | `195453`, `201288`, `227239` |
+| `pop_male` | integer | `scale` | Population / frequency count: pop male (persons/units) | 0 | `134059`, `143233`, `160422` |
+| `pop_female` | integer | `scale` | Population / frequency count: pop female (persons/units) | 0 | `130511`, `136111`, `152041` |
+| `pop_total` | integer | `scale` | Population / frequency count: pop total (persons/units) | 0 | `264570`, `279344`, `312463` |
 | `pop_density_per_km2` | number | `scale` | Pop density (per sq. km) | 0 | `22.31`, `23.56`, `26.35` |
-| `orthodox_male` | integer | `scale` | Orthodox male | 0 | `104886`, `118142`, `134656` |
-| `orthodox_female` | integer | `scale` | Orthodox female | 0 | `102924`, `112430`, `128014` |
-| `muslim_male` | integer | `scale` | Muslim male | 0 | `27519`, `23010`, `22802` |
-| `muslim_female` | integer | `scale` | Muslim female | 0 | `26027`, `21644`, `21601` |
-| `jewish_male` | integer | `scale` | Jewish male | 0 | `1012`, `1338`, `1524` |
-| `jewish_female` | integer | `scale` | Jewish female | 0 | `1033`, `1418`, `1609` |
-| `catholic_male` | integer | `scale` | Catholic male | 0 | `213`, `202`, `294` |
-| `catholic_female` | integer | `scale` | Catholic female | 0 | `184`, `173`, `255` |
-| `protestant_male` | integer | `scale` | Protestant male | 0 | `80`, `60`, `143` |
-| `protestant_female` | integer | `scale` | Protestant female | 0 | `71`, `55`, `114` |
-| `other_religion_male` | integer | `scale` | Other religion male | 0 | `349`, `481`, `1003` |
-| `other_religion_female` | integer | `scale` | Other religion female | 0 | `272`, `391`, `448` |
-| `literate_male` | integer | `scale` | Literate male | 0 | `26015`, `36814`, `59229` |
-| `literate_female` | integer | `scale` | Literate female | 0 | `7625`, `11557`, `20380` |
-| `illiterate_male` | integer | `scale` | Illiterate male | 0 | `108044`, `106419`, `101193` |
-| `illiterate_female` | integer | `scale` | Illiterate female | 0 | `122886`, `124554`, `131661` |
+| `orthodox_male` | integer | `scale` | Orthodox male (count/value) | 0 | `104886`, `118142`, `134656` |
+| `orthodox_female` | integer | `scale` | Orthodox female (count/value) | 0 | `102924`, `112430`, `128014` |
+| `muslim_male` | integer | `scale` | Muslim male (count/value) | 0 | `27519`, `23010`, `22802` |
+| `muslim_female` | integer | `scale` | Muslim female (count/value) | 0 | `26027`, `21644`, `21601` |
+| `jewish_male` | integer | `scale` | Jewish male (count/value) | 0 | `1012`, `1338`, `1524` |
+| `jewish_female` | integer | `scale` | Jewish female (count/value) | 0 | `1033`, `1418`, `1609` |
+| `catholic_male` | integer | `scale` | Catholic male (count/value) | 0 | `213`, `202`, `294` |
+| `catholic_female` | integer | `scale` | Catholic female (count/value) | 0 | `184`, `173`, `255` |
+| `protestant_male` | integer | `scale` | Protestant male (count/value) | 0 | `80`, `60`, `143` |
+| `protestant_female` | integer | `scale` | Protestant female (count/value) | 0 | `71`, `55`, `114` |
+| `other_religion_male` | integer | `scale` | Conscription cohort count: other religion male (persons) | 0 | `349`, `481`, `1003` |
+| `other_religion_female` | integer | `scale` | Conscription cohort count: other religion female (persons) | 0 | `272`, `391`, `448` |
+| `literate_male` | integer | `scale` | Literate male (count/value) | 0 | `26015`, `36814`, `59229` |
+| `literate_female` | integer | `scale` | Literate female (count/value) | 0 | `7625`, `11557`, `20380` |
+| `illiterate_male` | integer | `scale` | Illiterate male (count/value) | 0 | `108044`, `106419`, `101193` |
+| `illiterate_female` | integer | `scale` | Illiterate female (count/value) | 0 | `122886`, `124554`, `131661` |
 | `literacy_rate_all_pct` | number | `scale` | Literacy rate all (%) | 0 | `12.71`, `17.32`, `25.48` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000284` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 5-15, 304-314, 488-498` |
 
-### `datasets/03_subnational_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv` (`57` rows × `34` cols)
+### `datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv` (`57` rows × `34` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -733,38 +737,38 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `department_en` | string | `nominal` | Department (English) | 0 | `Plovdiv`, `Stara Zagora`, `Haskovo` |
 | `okolia_bg` | string | `nominal` | Okolia (Bulgarian) | 0 | `гр. Пловдив`, `Пловдивска околия`, `Овчехълмска околия` |
 | `okolia_en` | string | `nominal` | Okolia (English) | 0 | `Plovdiv City`, `Plovdiv Okolia`, `Ovchehalm Okolia` |
-| `houses` | integer | `scale` | Houses | 0 | `3749`, `2510`, `4097` |
-| `shops_magazines` | integer | `scale` | Shops magazines | 29 | `2095`, `730`, `817` |
-| `households_or_families` | integer | `scale` | Households or families | 1 | `5077`, `2936`, `5258` |
-| `pop_male` | integer | `scale` | Pop male | 0 | `11989`, `7241`, `11544` |
-| `pop_female` | integer | `scale` | Pop female | 0 | `12064`, `7012`, `11297` |
-| `pop_total` | integer | `scale` | Pop total | 0 | `24053`, `14253`, `22841` |
-| `bulgarians_male` | integer | `scale` | Bulgarians male | 0 | `5450`, `5518`, `10316` |
-| `bulgarians_female` | integer | `scale` | Bulgarians female | 0 | `5459`, `5393`, `10229` |
-| `turks_male` | integer | `scale` | Turks male | 0 | `2782`, `1229`, `852` |
-| `turks_female` | integer | `scale` | Turks female | 0 | `2776`, `1175`, `714` |
-| `greeks_male` | integer | `scale` | Greeks male | 0 | `2330`, `90`, `0` |
-| `greeks_female` | integer | `scale` | Greeks female | 0 | `2451`, `80`, `0` |
-| `romani_male` | integer | `scale` | Romani male | 0 | `445`, `309`, `261` |
-| `romani_female` | integer | `scale` | Romani female | 0 | `420`, `290`, `240` |
-| `jews_male` | integer | `scale` | Jews male | 0 | `577`, `0`, `27` |
-| `jews_female` | integer | `scale` | Jews female | 0 | `557`, `0`, `24` |
-| `armenians_male` | integer | `scale` | Armenians male | 0 | `405`, `0`, `132` |
-| `armenians_female` | integer | `scale` | Armenians female | 0 | `401`, `0`, `144` |
-| `italians_total` | integer | `scale` | Italians total | 29 | `158`, `0`, `1` |
-| `russians_total` | integer | `scale` | Russians total | 29 | `66`, `2`, `0` |
-| `french_total` | integer | `scale` | French total | 29 | `81`, `0`, `12` |
-| `germans_total` | integer | `scale` | Germans total | 29 | `117`, `0`, `4` |
-| `other_nationalities_total` | integer | `scale` | Other nationalities total | 29 | `313`, `21`, `23` |
-| `bulgarian_refugees_families` | integer | `scale` | Bulgarian refugees families | 28 | `0`, `50`, `66` |
-| `bulgarian_refugees_male` | integer | `scale` | Bulgarian refugees male | 28 | `0`, `95`, `115` |
-| `bulgarian_refugees_female` | integer | `scale` | Bulgarian refugees female | 28 | `0`, `74`, `114` |
-| `greek_refugees_male` | integer | `scale` | Greek refugees male | 28 | `0`, `27`, `93` |
-| `greek_refugees_female` | integer | `scale` | Greek refugees female | 28 | `0`, `33`, `50` |
+| `houses` | integer | `scale` | Houses (count/value) | 0 | `3749`, `2510`, `4097` |
+| `shops_magazines` | integer | `scale` | Shops magazines (count/value) | 29 | `2095`, `730`, `817` |
+| `households_or_families` | integer | `scale` | Households or families (count/value) | 1 | `5077`, `2936`, `5258` |
+| `pop_male` | integer | `scale` | Population / frequency count: pop male (persons/units) | 0 | `11989`, `7241`, `11544` |
+| `pop_female` | integer | `scale` | Population / frequency count: pop female (persons/units) | 0 | `12064`, `7012`, `11297` |
+| `pop_total` | integer | `scale` | Population / frequency count: pop total (persons/units) | 0 | `24053`, `14253`, `22841` |
+| `bulgarians_male` | integer | `scale` | Bulgarians male (count/value) | 0 | `5450`, `5518`, `10316` |
+| `bulgarians_female` | integer | `scale` | Bulgarians female (count/value) | 0 | `5459`, `5393`, `10229` |
+| `turks_male` | integer | `scale` | Turks male (count/value) | 0 | `2782`, `1229`, `852` |
+| `turks_female` | integer | `scale` | Turks female (count/value) | 0 | `2776`, `1175`, `714` |
+| `greeks_male` | integer | `scale` | Greeks male (count/value) | 0 | `2330`, `90`, `0` |
+| `greeks_female` | integer | `scale` | Greeks female (count/value) | 0 | `2451`, `80`, `0` |
+| `romani_male` | integer | `scale` | Romani male (count/value) | 0 | `445`, `309`, `261` |
+| `romani_female` | integer | `scale` | Romani female (count/value) | 0 | `420`, `290`, `240` |
+| `jews_male` | integer | `scale` | Jews male (count/value) | 0 | `577`, `0`, `27` |
+| `jews_female` | integer | `scale` | Jews female (count/value) | 0 | `557`, `0`, `24` |
+| `armenians_male` | integer | `scale` | Armenians male (count/value) | 0 | `405`, `0`, `132` |
+| `armenians_female` | integer | `scale` | Armenians female (count/value) | 0 | `401`, `0`, `144` |
+| `italians_total` | integer | `scale` | Italians total (count/value) | 29 | `158`, `0`, `1` |
+| `russians_total` | integer | `scale` | Russians total (count/value) | 29 | `66`, `2`, `0` |
+| `french_total` | integer | `scale` | French total (count/value) | 29 | `81`, `0`, `12` |
+| `germans_total` | integer | `scale` | Germans total (count/value) | 29 | `117`, `0`, `4` |
+| `other_nationalities_total` | integer | `scale` | Conscription cohort count: other nationalities total (persons) | 29 | `313`, `21`, `23` |
+| `bulgarian_refugees_families` | integer | `scale` | Bulgarian refugees families (count/value) | 28 | `0`, `50`, `66` |
+| `bulgarian_refugees_male` | integer | `scale` | Bulgarian refugees male (count/value) | 28 | `0`, `95`, `115` |
+| `bulgarian_refugees_female` | integer | `scale` | Bulgarian refugees female (count/value) | 28 | `0`, `74`, `114` |
+| `greek_refugees_male` | integer | `scale` | Conscription cohort count: greek refugees male (persons) | 28 | `0`, `27`, `93` |
+| `greek_refugees_female` | integer | `scale` | Conscription cohort count: greek refugees female (persons) | 28 | `0`, `33`, `50` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000002`, `NSI010000033` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 88`, `pp. 4-9` |
 
-### `datasets/03_subnational_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv` (`48` rows × `45` cols)
+### `datasets/03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv` (`48` rows × `45` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -775,13 +779,13 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `settlement_type` | string | `nominal` | Urban / Rural / Total settlement classification | 0 | `Urban`, `Rural`, `Total` |
 | `farms_total` | integer | `scale` | Total agricultural holdings / farms (count) | 0 | `13103`, `52334`, `65437` |
 | `exploited_area_decares` | number | `scale` | Total exploited agricultural land area (decares; 10 da = 1 ha) | 0 | `382318.8`, `4374894.3`, `4757213.1` |
-| `farms_own_only` | integer | `scale` | Farms own only | 0 | `11546`, `40486`, `52032` |
+| `farms_own_only` | integer | `scale` | Agrarian census metric: farms own only (count) | 0 | `11546`, `40486`, `52032` |
 | `own_only_area_decares` | number | `scale` | Own only area (decares) | 0 | `253236.9`, `3429529.4`, `3682766.3` |
-| `farms_own_ge50pct` | integer | `scale` | Farms own ge50pct | 0 | `574`, `7289`, `7863` |
+| `farms_own_ge50pct` | integer | `scale` | Agrarian census metric: farms own ge50pct (count) | 0 | `574`, `7289`, `7863` |
 | `own_ge50pct_area_decares` | number | `scale` | Own ge50pct area (decares) | 0 | `33507.8`, `567260.9`, `600768.7` |
-| `farms_own_lt50pct` | integer | `scale` | Farms own lt50pct | 0 | `379`, `2213`, `2592` |
+| `farms_own_lt50pct` | integer | `scale` | Agrarian census metric: farms own lt50pct (count) | 0 | `379`, `2213`, `2592` |
 | `own_lt50pct_area_decares` | number | `scale` | Own lt50pct area (decares) | 0 | `12098.1`, `39946.3`, `52044.4` |
-| `farms_rented_only` | integer | `scale` | Farms rented only | 0 | `604`, `2346`, `2950` |
+| `farms_rented_only` | integer | `scale` | Agrarian census metric: farms rented only (count) | 0 | `604`, `2346`, `2950` |
 | `rented_only_area_decares` | number | `scale` | Rented only area (decares) | 0 | `16055.1`, `93948.4`, `110003.5` |
 | `rented_by_ge50pct_decares` | number | `scale` | Rented by ge50pct (decares) | 0 | `12119.1`, `131295.4`, `143414.5` |
 | `rented_by_lt50pct_decares` | number | `scale` | Rented by lt50pct (decares) | 0 | `55301.8`, `112913.9`, `168215.7` |
@@ -814,71 +818,71 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 18`, `pp. 18, 146-147`, `p. 19` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 47 | `[QUIRK] Tabl. 6 Sofia Okr...` |
 
-### `datasets/03_subnational_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv` (`30` rows × `40` cols)
+### `datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv` (`30` rows × `40` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
-| `school_year` | string | `nominal` | School year | 0 | `1893-1894`, `1894-1895`, `1895-1896` |
+| `school_year` | string | `nominal` | School year (category/text) | 0 | `1893-1894`, `1894-1895`, `1895-1896` |
 | `vilayet_bg` | string | `nominal` | Vilayet (Bulgarian) | 0 | `Солунски вилаетъ`, `Битолски вилаетъ`, `Скопски вилаетъ` |
 | `vilayet_en` | string | `nominal` | Vilayet (English) | 0 | `Salonica Vilayet`, `Bitola (Monastir) Vilayet`, `Skopje (Uskub) Vilayet` |
-| `school_level` | string | `nominal` | School level | 0 | `primary`, `secondary` |
-| `schools_boys` | integer | `scale` | Schools boys | 0 | `105`, `85`, `73` |
-| `schools_girls` | integer | `scale` | Schools girls | 0 | `10`, `23`, `9` |
-| `schools_mixed` | integer | `scale` | Schools mixed | 0 | `96`, `90`, `23` |
-| `schools_total` | integer | `scale` | Schools total | 0 | `211`, `198`, `105` |
-| `enrolled_kindergarten_m` | integer | `scale` | Enrolled kindergarten m | 15 | `2827`, `2671`, `1059` |
-| `enrolled_kindergarten_f` | integer | `scale` | Enrolled kindergarten f | 15 | `1119`, `1270`, `489` |
-| `enrolled_grade1_m` | integer | `scale` | Enrolled grade1 m | 3 | `2694`, `2367`, `1545` |
-| `enrolled_grade1_f` | integer | `scale` | Enrolled grade1 f | 3 | `548`, `731`, `316` |
-| `enrolled_grade2_m` | integer | `scale` | Enrolled grade2 m | 3 | `1900`, `1527`, `855` |
-| `enrolled_grade2_f` | integer | `scale` | Enrolled grade2 f | 3 | `298`, `445`, `170` |
-| `enrolled_grade3_m` | integer | `scale` | Enrolled grade3 m | 3 | `1372`, `1036`, `523` |
-| `enrolled_grade3_f` | integer | `scale` | Enrolled grade3 f | 3 | `184`, `244`, `98` |
-| `enrolled_grade4_m` | integer | `scale` | Enrolled grade4 m | 3 | `804`, `535`, `298` |
-| `enrolled_grade4_f` | integer | `scale` | Enrolled grade4 f | 3 | `112`, `156`, `76` |
-| `enrolled_total_m` | integer | `scale` | Enrolled total m | 0 | `9597`, `8136`, `4280` |
-| `enrolled_total_f` | integer | `scale` | Enrolled total f | 0 | `2261`, `2846`, `1149` |
-| `enrolled_total` | integer | `scale` | Enrolled total | 0 | `11858`, `10982`, `5429` |
-| `examined_kindergarten_m` | integer | `scale` | Examined kindergarten m | 15 | `1630`, `1465`, `626` |
-| `examined_kindergarten_f` | integer | `scale` | Examined kindergarten f | 15 | `618`, `698`, `322` |
-| `examined_grade1_m` | integer | `scale` | Examined grade1 m | 3 | `1487`, `1645`, `1078` |
-| `examined_grade1_f` | integer | `scale` | Examined grade1 f | 3 | `320`, `556`, `239` |
-| `examined_grade2_m` | integer | `scale` | Examined grade2 m | 3 | `1204`, `1103`, `668` |
-| `examined_grade2_f` | integer | `scale` | Examined grade2 f | 3 | `237`, `352`, `145` |
-| `examined_grade3_m` | integer | `scale` | Examined grade3 m | 3 | `921`, `704`, `432` |
-| `examined_grade3_f` | integer | `scale` | Examined grade3 f | 3 | `136`, `196`, `85` |
-| `examined_grade4_m` | integer | `scale` | Examined grade4 m | 3 | `506`, `348`, `244` |
-| `examined_grade4_f` | integer | `scale` | Examined grade4 f | 3 | `94`, `118`, `69` |
-| `examined_total_m` | integer | `scale` | Examined total m | 0 | `5748`, `5265`, `3048` |
-| `examined_total_f` | integer | `scale` | Examined total f | 0 | `1405`, `1920`, `860` |
-| `examined_total` | integer | `scale` | Examined total | 0 | `7153`, `7185`, `3908` |
-| `teachers_m` | integer | `scale` | Teachers m | 0 | `270`, `219`, `134` |
-| `teachers_f` | integer | `scale` | Teachers f | 0 | `42`, `50`, `30` |
-| `teachers_total` | integer | `scale` | Teachers total | 0 | `312`, `269`, `164` |
-| `source_id` | string | `nominal` | Source id | 0 | `NSI010000130`, `NSI010000139`, `NSI010000145` |
+| `school_level` | string | `nominal` | School level (category/text) | 0 | `primary`, `secondary` |
+| `schools_boys` | integer | `scale` | Education count: schools boys (count) | 0 | `105`, `85`, `73` |
+| `schools_girls` | integer | `scale` | Education count: schools girls (count) | 0 | `10`, `23`, `9` |
+| `schools_mixed` | integer | `scale` | Education count: schools mixed (count) | 0 | `96`, `90`, `23` |
+| `schools_total` | integer | `scale` | Education count: schools total (count) | 0 | `211`, `198`, `105` |
+| `enrolled_kindergarten_m` | integer | `scale` | Enrolled kindergarten m (count/value) | 15 | `2827`, `2671`, `1059` |
+| `enrolled_kindergarten_f` | integer | `scale` | Enrolled kindergarten f (count/value) | 15 | `1119`, `1270`, `489` |
+| `enrolled_grade1_m` | integer | `scale` | Enrolled grade1 m (count/value) | 3 | `2694`, `2367`, `1545` |
+| `enrolled_grade1_f` | integer | `scale` | Enrolled grade1 f (count/value) | 3 | `548`, `731`, `316` |
+| `enrolled_grade2_m` | integer | `scale` | Enrolled grade2 m (count/value) | 3 | `1900`, `1527`, `855` |
+| `enrolled_grade2_f` | integer | `scale` | Enrolled grade2 f (count/value) | 3 | `298`, `445`, `170` |
+| `enrolled_grade3_m` | integer | `scale` | Enrolled grade3 m (count/value) | 3 | `1372`, `1036`, `523` |
+| `enrolled_grade3_f` | integer | `scale` | Enrolled grade3 f (count/value) | 3 | `184`, `244`, `98` |
+| `enrolled_grade4_m` | integer | `scale` | Enrolled grade4 m (count/value) | 3 | `804`, `535`, `298` |
+| `enrolled_grade4_f` | integer | `scale` | Enrolled grade4 f (count/value) | 3 | `112`, `156`, `76` |
+| `enrolled_total_m` | integer | `scale` | Enrolled total m (count/value) | 0 | `9597`, `8136`, `4280` |
+| `enrolled_total_f` | integer | `scale` | Enrolled total f (count/value) | 0 | `2261`, `2846`, `1149` |
+| `enrolled_total` | integer | `scale` | Enrolled total (count/value) | 0 | `11858`, `10982`, `5429` |
+| `examined_kindergarten_m` | integer | `scale` | Examined kindergarten m (count/value) | 15 | `1630`, `1465`, `626` |
+| `examined_kindergarten_f` | integer | `scale` | Examined kindergarten f (count/value) | 15 | `618`, `698`, `322` |
+| `examined_grade1_m` | integer | `scale` | Examined grade1 m (count/value) | 3 | `1487`, `1645`, `1078` |
+| `examined_grade1_f` | integer | `scale` | Examined grade1 f (count/value) | 3 | `320`, `556`, `239` |
+| `examined_grade2_m` | integer | `scale` | Examined grade2 m (count/value) | 3 | `1204`, `1103`, `668` |
+| `examined_grade2_f` | integer | `scale` | Examined grade2 f (count/value) | 3 | `237`, `352`, `145` |
+| `examined_grade3_m` | integer | `scale` | Examined grade3 m (count/value) | 3 | `921`, `704`, `432` |
+| `examined_grade3_f` | integer | `scale` | Examined grade3 f (count/value) | 3 | `136`, `196`, `85` |
+| `examined_grade4_m` | integer | `scale` | Examined grade4 m (count/value) | 3 | `506`, `348`, `244` |
+| `examined_grade4_f` | integer | `scale` | Examined grade4 f (count/value) | 3 | `94`, `118`, `69` |
+| `examined_total_m` | integer | `scale` | Examined total m (count/value) | 0 | `5748`, `5265`, `3048` |
+| `examined_total_f` | integer | `scale` | Examined total f (count/value) | 0 | `1405`, `1920`, `860` |
+| `examined_total` | integer | `scale` | Examined total (count/value) | 0 | `7153`, `7185`, `3908` |
+| `teachers_m` | integer | `scale` | Education count: teachers m (count) | 0 | `270`, `219`, `134` |
+| `teachers_f` | integer | `scale` | Education count: teachers f (count) | 0 | `42`, `50`, `30` |
+| `teachers_total` | integer | `scale` | Education count: teachers total (count) | 0 | `312`, `269`, `164` |
+| `source_id` | string | `nominal` | Source id (category/text) | 0 | `NSI010000130`, `NSI010000139`, `NSI010000145` |
 | `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 50-51`, `pp. 66-67`, `pp. 60-61` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Recap by Vilayet (По вила...`, `Totals include Salonica B...`, `Constantinople Ecclesiast...` |
 
-### `datasets/03_subnational_regions/tables/households_01_budgets_16_okruzi_1925.csv` (`1232` rows × `14` cols)
+### `datasets/03_regions/tables/households_01_budgets_16_okruzi_1925.csv` (`1232` rows × `14` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `year` | integer | `scale` | Reference calendar or census year | 0 | `1925` |
-| `month` | string | `nominal` | Month | 0 | `March` |
-| `region_level` | string | `nominal` | Region level | 0 | `Okrug_or_Territory`, `Kingdom_Total` |
-| `region_bg` | string | `nominal` | Subnational region name (Bulgarian) | 0 | `Гр. София`, `Окръг Бургас`, `Окръг Варна` |
-| `region_en` | string | `nominal` | Subnational region name (English) | 0 | `Sofia City`, `Burgas`, `Varna` |
-| `category_group` | string | `nominal` | Category group | 0 | `Food_Drink_Tobacco`, `Clothing_Housing_Other` |
+| `month` | string | `nominal` | Month (category/text) | 0 | `March` |
+| `region_level` | string | `nominal` | Region level (category/text) | 0 | `Okrug_or_Territory`, `Kingdom_Total` |
+| `region_bg` | string | `nominal` | Regional administrative unit name (Bulgarian) | 0 | `Гр. София`, `Окръг Бургас`, `Окръг Варна` |
+| `region_en` | string | `nominal` | Regional administrative unit name (English) | 0 | `Sofia City`, `Burgas`, `Varna` |
+| `category_group` | string | `nominal` | Category group (category/text) | 0 | `Food_Drink_Tobacco`, `Clothing_Housing_Other` |
 | `item_bg` | string | `nominal` | Item (Bulgarian) | 0 | `Хляб`, `Брашно`, `Макарони, фиде и др.` |
 | `item_en` | string | `nominal` | Item (English) | 0 | `Bread`, `Flour`, `Macaroni, vermicelli, etc.` |
-| `monthly_leva_per_household` | integer | `scale` | Monthly leva per household | 0 | `778`, `27`, `18` |
+| `monthly_leva_per_household` | integer | `scale` | Monthly leva per household (count/value) | 0 | `778`, `27`, `18` |
 | `region_total_hh_leva` | integer | `scale` | Region total hh (leva) | 0 | `5194`, `4421`, `4141` |
 | `region_total_per_cu_leva` | number | `scale` | Region total per cu (leva) | 0 | `1548.32`, `1337.17`, `1284.01` |
 | `region_food_share_pct` | number | `scale` | Region food share (%) | 0 | `49.34`, `47.66`, `48.51` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014065` |
 | `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 254`, `p. 255`, `p. 256` |
 
-### `datasets/03_subnational_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv` (`547` rows × `17` cols)
+### `datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv` (`547` rows × `17` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
@@ -886,30 +890,30 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | `election_date` | string | `nominal` | Exact election date (ISO 8601 YYYY-MM-DD) | 0 | `1914-02-23`, `1919-08-17`, `1920-03-28` |
 | `okrug_bg` | string | `nominal` | Administrative Okrug name (original Bulgarian) | 0 | `Бургазъ`, `Варна`, `Видинъ` |
 | `okrug_en` | string | `nominal` | Administrative Okrug name (English) | 0 | `Burgas`, `Varna`, `Vidin` |
-| `party_code` | string | `nominal` | Party code | 0 | `LIB_COAL`, `NAT`, `PROGLIB` |
+| `party_code` | string | `nominal` | Party code (category/text) | 0 | `LIB_COAL`, `NAT`, `PROGLIB` |
 | `party_bg` | string | `nominal` | Party (Bulgarian) | 0 | `Коалирани либерали`, `Народна`, `Прогресивно-либерална` |
 | `party_en` | string | `nominal` | Party (English) | 0 | `Coalition Liberals (Rados...`, `People's Party (Narodna)`, `Progressive Liberal Party` |
-| `party_family` | string | `nominal` | Party family | 0 | `Liberal`, `Conservative/Centre-Right`, `Centre-Right` |
-| `votes` | integer | `scale` | Votes | 0 | `19413`, `4168`, `1466` |
-| `okrug_total_valid_votes` | integer | `scale` | Okrug total valid votes | 0 | `53079`, `27727`, `37364` |
+| `party_family` | string | `nominal` | Party family (category/text) | 0 | `Liberal`, `Conservative/Centre-Right`, `Centre-Right` |
+| `votes` | integer | `scale` | Votes (count/value) | 0 | `19413`, `4168`, `1466` |
+| `okrug_total_valid_votes` | integer | `scale` | Okrug total valid votes (count/value) | 0 | `53079`, `27727`, `37364` |
 | `vote_share_pct` | number | `scale` | Vote share (%) | 0 | `36.57`, `7.85`, `2.76` |
-| `seats_primary_quotient` | integer | `scale` | Seats primary quotient | 0 | `6`, `1`, `0` |
-| `seats_supplementary` | integer | `scale` | Seats supplementary | 0 | `2`, `0`, `1` |
-| `seats_total` | integer | `scale` | Seats total | 0 | `8`, `1`, `0` |
+| `seats_primary_quotient` | integer | `scale` | Parliamentary election tally: seats primary quotient (count) | 0 | `6`, `1`, `0` |
+| `seats_supplementary` | integer | `scale` | Parliamentary election tally: seats supplementary (count) | 0 | `2`, `0`, `1` |
+| `seats_total` | integer | `scale` | Parliamentary election tally: seats total (count) | 0 | `8`, `1`, `0` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000744`, `NSI010000702`, `NSI010000745` |
 | `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 17`, `p. 18`, `p. 19` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 536 | `All 4 BZNS seats in Sofia...`, `Political Union 'Kambana'`, `Republican Party` |
 
-### `datasets/03_subnational_regions/tables/region_crosswalk_1880_1934.csv` (`26` rows × `9` cols)
+### `datasets/03_regions/tables/region_crosswalk_1880_1934.csv` (`26` rows × `9` cols)
 
 | Column | Type | SPSS Measure | DDI Description & Unit | Missing Cells | Sample Non-Empty Values |
 | :--- | :--- | :---: | :--- | ---: | :--- |
 | `okrug_1888_1900_bg` | string | `nominal` | Okrug 1888 1900 (Bulgarian) | 3 | `Бургас`, `Сливен`, `Варна` |
 | `okrug_1888_1900_en` | string | `nominal` | Okrug 1888 1900 (English) | 3 | `Burgas`, `Sliven`, `Varna` |
-| `eastern_rumelia_dept_1880_1885` | string | `nominal` | Eastern rumelia dept 1880 1885 | 20 | `Burgas Department`, `Sliven Department`, `Plovdiv Department` |
+| `eastern_rumelia_dept_1880_1885` | string | `nominal` | Eastern rumelia dept 1880 1885 (category/text) | 20 | `Burgas Department`, `Sliven Department`, `Plovdiv Department` |
 | `okrug_1901_1912_en` | string | `nominal` | Okrug 1901 1912 (English) | 3 | `Burgas`, `Varna`, `Vidin` |
 | `okrug_1920_1934_bg` | string | `nominal` | Okrug 1920 1934 (Bulgarian) | 0 | `Бургаски`, `Варненски`, `Видински` |
 | `okrug_1920_1934_en` | string | `nominal` | Okrug 1920 1934 (English) | 0 | `Burgas`, `Varna`, `Vidin` |
 | `oblast_1934_bg` | string | `nominal` | Oblast 1934 (Bulgarian) | 0 | `Бургас`, `Шумен`, `Враца` |
 | `oblast_1934_en` | string | `nominal` | Oblast 1934 (English) | 0 | `Burgas`, `Shumen`, `Vratsa` |
-| `territory_regime_note` | string | `nominal` | Territory regime note | 0 | `Eastern Rumelia (unified ...`, `Eastern Rumelia (unified ...`, `Principality of Bulgaria;...` |
+| `territory_regime_note` | string | `nominal` | Territory regime note (category/text) | 0 | `Eastern Rumelia (unified ...`, `Eastern Rumelia (unified ...`, `Principality of Bulgaria;...` |
