@@ -22,7 +22,7 @@ For Excel users (especially on Windows where double-clicking a no-BOM UTF-8 CSV 
 | Layer | Excel Workbook | Sheets | Contents |
 | :--- | :--- | ---: | :--- |
 | **Layer 01** | `datasets/01_national_time_series/bulgaria_1880_1944_national_time_series.xlsx` | `Summary` + 7 tables | National time series (`1886–1944`) |
-| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_1880_1944_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Structural micro-censuses, budgets, cooperatives, justice & labor |
+| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_1880_1944_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Censuses, budgets, cooperatives, justice & labor |
 | **Layer 03** | `datasets/03_regions/bulgaria_1880_1944_regions.xlsx` | `Summary` + 7 tables | Regional Okruzi/Okolii/Vilayets + 1880–1934 crosswalk |
 
 **Excel Formatting & Missing-Value Guarantee:**

@@ -213,7 +213,7 @@ def main():
             check_eq(ival(r, "votes_with_mandates") + ival(r, "votes_without_mandates"), ival(r, "votes_total"), f"L01.7 {r['assembly']} {r['party_en']} votes")
 
     # ------------------------------------------------------------------
-    # LAYER 02: STRUCTURAL CROSS-TABS & SURVEYS (13 CSVs)
+    # LAYER 02: CENSUSES & SURVEYS (13 CSVs)
     # ------------------------------------------------------------------
     print("\n--- Layer 02: Censuses & Surveys (13 tables) ---")
 
