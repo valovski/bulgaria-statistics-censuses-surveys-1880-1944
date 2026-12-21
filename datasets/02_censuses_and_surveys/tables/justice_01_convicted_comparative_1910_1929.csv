@@ -246,12 +246,12 @@ C_convicted_by_religion,1922,Special Laws,convicted_persons,Израилтянс
 C_convicted_by_religion,1922,Special Laws,convicted_persons,Армено-григорианско,Armenian-Gregorian,3,0,3,NSI010000985,pp. 40-41,
 C_convicted_by_religion,1922,Special Laws,convicted_persons,Друго и непоказано,Other and unspecified,0,0,0,NSI010000985,pp. 40-41,
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Българи,Bulgarians,10442,1289,11731,NSI010000985,p. 48,
-D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Турци,Turks,794,78,872,NSI010000985,p. 48,
+D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Турци,Turks,794,81,875,NSI010000985,p. 48,"Corrected per official NSI010000985 Errata (PDF p.71, p.48 col 5): printed females=78 (total=872) corrected to 81 (total=875), matching sub-tables pp.47-48 (0+24+57+0=81)."
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Гърци,Greeks,66,4,70,NSI010000985,p. 48,
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Румъни,Romanians,77,8,85,NSI010000985,p. 48,
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Арменци,Armenians,23,1,24,NSI010000985,p. 48,
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Евреи,Jews,61,4,65,NSI010000985,p. 48,
-D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Цигани,Romani,414,77,491,NSI010000985,p. 48,
+D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Цигани,Romani,414,74,488,NSI010000985,p. 48,"Corrected per official NSI010000985 Errata (PDF p.71, p.48 col 15): printed females=77 (total=491) corrected to 74 (total=488); grand total across nationalities unchanged (+3/-3 swap with Turks)."
 D_convicted_by_nationality,1922,Total (Penal Code + Special Laws),convicted_persons,Други и непоказани,Other and unspecified,132,9,141,NSI010000985,p. 48,
 E_convicted_by_sentence,1922,Total (Penal Code + Special Laws),convicted_persons,На смърт,Death penalty,2,0,2,NSI010000985,p. 54,
 E_convicted_by_sentence,1922,Total (Penal Code + Special Laws),convicted_persons,Доживотен строг тъмничен затвор,Life hard labor (penal servitude),44,1,45,NSI010000985,p. 54,

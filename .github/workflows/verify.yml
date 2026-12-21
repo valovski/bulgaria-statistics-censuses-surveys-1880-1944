@@ -71,3 +71,45 @@ jobs:
 
       - name: Run permanent hostile-reviewer integrity audit
         run: python datasets/audit_integrity.py
+
+  r-interop:
+    name: R & SPSS (.sav) Interoperability (27 files + load_datasets.R)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install R & haven
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-haven
+
+      - name: Run load_datasets.R and verify all 27 CSVs & OWID/Gapminder loaders
+        run: |
+          Rscript -e '
+            source("load_datasets.R")
+            tbls <- list_tables()
+            stopifnot(nrow(tbls) == 27)
+            for (t in tbls$table) {
+              df <- load_table(t)
+              stopifnot(nrow(df) > 0, ncol(df) > 0)
+            }
+            stopifnot(nrow(load_owid_national()) > 0)
+            stopifnot(nrow(load_gapminder_12_okruzi_census()) > 0)
+            stopifnot(nrow(load_gapminder_16_okruzi_elections()) > 0)
+            stopifnot(nrow(load_gapminder_16_okruzi_profile()) > 0)
+            cat("[OK] load_datasets.R loaded all 27 CSVs + 4 derived OWID/Gapminder exports!\n")
+          '
+
+      - name: Verify haven::read_sav() loads all 27 SPSS .sav files cleanly
+        run: |
+          Rscript -e '
+            library(haven)
+            savs <- sort(Sys.glob("datasets/0*/spss/*.sav"))
+            stopifnot(length(savs) == 27)
+            for (f in savs) {
+              df <- read_sav(f)
+              stopifnot(nrow(df) > 0, ncol(df) > 0)
+            }
+            cat("[OK] haven::read_sav() cleanly loaded all", length(savs), "SPSS .sav files!\n")
+          '
