@@ -1,6 +1,6 @@
 # Data Coverage Matrix (1880–1944)
 
-Summary of thematic, temporal, and geographic coverage across all **27 primary datasets** in `bulgaria-statistics-monographs-1880-1944`.
+Summary of thematic, temporal, and geographic coverage across all **27 primary datasets** in `bulgaria-statistics-censuses-surveys-1880-1944`.
 
 | Layer | File | Theme | Years Covered | Geographic Unit | Rows | Cols | Primary NSI Source IDs |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |

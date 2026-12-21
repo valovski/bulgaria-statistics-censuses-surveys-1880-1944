@@ -1,6 +1,6 @@
 # CSV, Excel, R, Python & Frictionless Data Guide (`v1.0.0`)
 
-This document transparently specifies every file format, encoding, missing-value representation, Excel worksheet mapping, and programmatic loading workflow in `bulgaria-statistics-monographs-1880-1944`.
+This document transparently specifies every file format, encoding, missing-value representation, Excel worksheet mapping, and programmatic loading workflow in `bulgaria-statistics-censuses-surveys-1880-1944`.
 
 ---
 
@@ -21,9 +21,9 @@ For Excel users (especially on Windows where double-clicking a no-BOM UTF-8 CSV 
 
 | Layer | Excel Workbook | Sheets | Contents |
 | :--- | :--- | ---: | :--- |
-| **Layer 01** | `datasets/01_national_time_series/bulgaria_monographs_national_time_series.xlsx` | `Summary` + 7 tables | National time series (`1886–1944`) |
-| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_monographs_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Structural micro-censuses, budgets, cooperatives, justice & labor |
-| **Layer 03** | `datasets/03_regions/bulgaria_monographs_regions.xlsx` | `Summary` + 7 tables | Regional Okruzi/Okolii/Vilayets + 1880–1934 crosswalk |
+| **Layer 01** | `datasets/01_national_time_series/bulgaria_1880_1944_national_time_series.xlsx` | `Summary` + 7 tables | National time series (`1886–1944`) |
+| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_1880_1944_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Structural micro-censuses, budgets, cooperatives, justice & labor |
+| **Layer 03** | `datasets/03_regions/bulgaria_1880_1944_regions.xlsx` | `Summary` + 7 tables | Regional Okruzi/Okolii/Vilayets + 1880–1934 crosswalk |
 
 **Excel Formatting & Missing-Value Guarantee:**
 - **True Blanks (`None`):** Missing values are written as genuine empty Excel cells (`None`), never as `"NA"` text strings and never as `0`. Excel `AVERAGE()`, `COUNT()`, `SUM()`, and PivotTables automatically ignore true blanks.

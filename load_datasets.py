@@ -1,6 +1,6 @@
 """
 Quick Python loader for:
-Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880-1944)
+Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880-1944)
 
 Usage:
     from load_datasets import load_table, list_tables, load_owid_national, load_gapminder_regional

@@ -1,6 +1,6 @@
 {
   "profile": "tabular-data-package",
-  "name": "bulgaria-statistics-monographs-1880-1944",
+  "name": "bulgaria-statistics-censuses-surveys-1880-1944",
   "title": "Historical Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880-1944)",
   "version": "0.9.0-alpha",
   "licenses": [

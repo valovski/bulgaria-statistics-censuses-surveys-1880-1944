@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Reproducible Derived Indicator Builder (OWID / Gapminder Format)
-Repository: valovski/bulgaria-statistics-monographs-1880-1944 (DOI #2)
+Repository: valovski/bulgaria-statistics-censuses-surveys-1880-1944 (DOI #2)
 
 Design Principle (2026 Historical Data Standards):
   - Primary raw counts remain untouched inside datasets/.

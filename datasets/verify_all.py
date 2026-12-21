@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 Deterministic Verification Suite for:
-Kingdom of Bulgaria Historical Monographs & Micro-Censuses (1880-1944)
-Repository: valovski/bulgaria-statistics-monographs-1880-1944 (DOI #2)
+Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880-1944)
+Repository: valovski/bulgaria-statistics-censuses-surveys-1880-1944 (DOI #2)
 
 Verifies all 27 primary CSV datasets across 3 unit-of-analysis layers:
   - 01_national_time_series/tables/          (7 CSVs)
@@ -98,7 +98,7 @@ def check_eq(actual, expected, label, tol=0):
 
 def main():
     print("=" * 78)
-    print("VERIFYING DOI #2: Kingdom of Bulgaria Historical Monographs (1880-1944)")
+    print("VERIFYING DOI #2: Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880-1944)")
     print("=" * 78)
 
     all_csvs = sorted(glob.glob(os.path.join(ROOT, "*", "tables", "*.csv")))
@@ -342,7 +342,7 @@ def main():
         for pan, tgt in targets.items():
             psub = [r for r in sub if r["panel_section"] == pan]
             check_eq(sum(ival(r, "conscripts_count") for r in psub), tgt, f"L02.13 cross-layer {yr} {pan} == military_01 ({tgt})")
-    quirk("L02.13 Conscription 1904 (NSI010000277): cataloged on statlib.nsi.bg as '1901' but PDF contains the printed XXVIII 1904 cohort (35,534 fit); 1901 monograph is absent from NSI Digital Library")
+    quirk("L02.13 Conscription 1904 (NSI010000277): cataloged on statlib.nsi.bg as '1901' but PDF contains the printed XXVIII 1904 cohort (35,534 fit); 1901 conscription volume is absent from NSI Digital Library")
     quirk("L02.13 Conscription 1903/1905/1908 NSI print quirks (400 DPI verified): 1903 p.XI BG printed 154cm=358 vs FR & Tab.VIII=353; 1905 p.XI deferral 'Other' printed 86 omitting Tab.XIX col.19 (11) vs exact 97; 1908 p.X printed 173cm pct=1.32% vs exact 2.32% (906/39,056)")
 
     # ------------------------------------------------------------------

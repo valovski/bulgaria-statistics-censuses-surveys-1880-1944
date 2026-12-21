@@ -1,5 +1,5 @@
 # Quick R loader for:
-# Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880-1944)
+# Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880-1944)
 #
 # Usage:
 #   source("load_datasets.R")
