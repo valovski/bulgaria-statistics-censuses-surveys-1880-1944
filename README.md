@@ -1,5 +1,7 @@
 # Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)
 
+> **Release Candidate (`v0.9.0-rc1`):** All 27 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 61 NSI monographs and passed `3,308` deterministic checks (`verify_all.py`, `0` errors) plus `1,945` automated integrity checks (`audit_integrity.py`, `0` errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and full manual rewrite ahead of the frozen `v1.0.0` Zenodo release.
+
 > **Documentation Status Note:** Core architecture, verification rules, and data curation were directed by the curator (Vladimir Valovski, Sofia University "St. Kliment Ohridski"), with AI-assisted visual transcription and initial documentation drafting (Google Gemini multimodal vision, December 2026). Per-table prose in `datasets/CODEBOOK.md` and `datasets/METHODOLOGY_EN.md` is undergoing final manual historical audit ahead of formal Zenodo release and data paper submission.
 
 A curated, deterministically verified historical statistics archive extracted visually (**0% raw OCR for numeric cells**) from **48 original thematic monographs, micro-censuses, and social surveys** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
@@ -108,3 +110,8 @@ gap <- load_gapminder_regional()
 ## Citation
 
 > Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 1.0.0) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.
+
+---
+
+### Cross-DOI Companion Guide (`1880–1991`)
+See [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md) for the domain-by-domain table mapping across all three companion repositories (`DOI #1` Yearbooks `1880–1942`, `DOI #2` Monographs `1880–1944`, and `DOI #3` PRB `1943–1991`) and key regime/currency/boundary bridging rules.
