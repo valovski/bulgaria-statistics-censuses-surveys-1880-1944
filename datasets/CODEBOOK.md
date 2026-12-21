@@ -1,6 +1,6 @@
 # Codebook & Variable Dictionary (`bulgaria-statistics-monographs-1880-1944`)
 
-> **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with AI assistance (December 2026). All `27` primary CSVs passed deterministic verification (`verify_all.py`: `3,308` checks, `0` errors) and a full archival preface and cell-level footnote audit across all `61` monographs. **Pending prior to frozen `v1.0.0`:** manual curator rewrite of all prose documentation and execution of the stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI).
+> **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with AI assistance (December 2026). All `27` primary CSVs passed deterministic verification (`verify_all.py`: `3,308` checks, `0` errors) and a full archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Pending prior to frozen `v1.0.0`:** manual curator rewrite of all prose documentation and execution of the stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI).
 
 ## 1. Missingness & Zero-Value Convention
 
@@ -21,7 +21,7 @@ All discrepancies below were visually re-verified on `400–600 DPI` crops of th
 | L01.5 `health_01_urban_causes_of_death_1927_1944.csv` | 1934 | `NSI010001147` | Male cause-of-death cells sum to `8,906` vs printed Male total `8,916` (`-10`, making total cause sum `16,743` vs printed `16,753`). |
 | L02.8 `economy_05_cooperatives_1890_1942.csv` | 1941 Rural | `NSI010001497` p. 11 | Printed `1926–1930` rural founded total is `595` vs exact sum of the 6 sectors `596` (`Urban 329 + Rural 596 = 925`, matching printed Ensemble `925`). |
 | L02.11 `justice_01_convicted_comparative_1910_1929.csv` | 1921 Male Panel E | `NSI010000985` p. 54 | Printed penalty cells sum to `11,017` vs printed total `11,047` (`-30` original addition typo). |
-| L02.13 `military_02_conscript_cohorts_detail_1897_1911.csv` | 1904 (XXVIII) | `NSI010000277` | NSI Digital Library (`statlib.nsi.bg`) mislabels `NSI010000277` as '1901', whereas the scanned PDF is the printed **XXVIII 1904** monograph (`35,534` fit); the 1901 monograph is absent from NSI's digital upload. |
+| L02.13 `military_02_conscript_cohorts_detail_1897_1911.csv` | 1904 (XXVIII) | `NSI010000277` | NSI Digital Library (`statlib.nsi.bg`) mislabels `NSI010000277` as '1901', whereas the scanned PDF is the printed **XXVIII 1904** thematic statistical volume (`35,534` fit); the 1901 conscription volume is absent from NSI's digital upload. |
 | L02.13 `military_02_conscript_cohorts_detail_1897_1911.csv` | 1903, 1905, 1908 | `NSI010000360`, `0362`, `0403` | 400-DPI verified print quirks: `1903` p.XI BG printed `154 cm = 358` vs FR & Tab. VIII exact `353`; `1905` p.XI deferral 'Other' printed `86` omitting Tab. XIX col. 19 (`11`) vs exact `97`; `1908` p.X printed `173 cm` share as `1.32%` vs exact `2.32%` (`906 / 39,056`). |
 | L03.3 `economy_01_farms_machinery_16_okruzi_1926.csv` | 1926 Sofia & Kingdom | `NSI010001058` pp. 13, 169 | (a) Sofia Okrug Tabl. 6 printed Total threshers `65` vs Urban `9` + Rural `57` = `66` (16-Okrug sum = `3,096` vs Kingdom `3,097`); (b) 16-Okrug winnowers sum = `145,855`, matching printed Kingdom Total `145,855` verbatim (vs Urban `2,673` + Rural `143,183` = `145,856`). |
 | L03.4 `education_01_ottoman_macedonia_thrace_1893_1896.csv` | 1895–1896 | `NSI010000145` pp. 64–67, 84–85 | (a) p. 66 printed Salonica Vilayet Primary total (`124` schools, `6,381` pupils) erroneously omitted Salonica Sandjak (`133` schools, `7,214` pupils) — reconstructed from all 3 printed Sandjaks (`257` schools, `13,595` pupils); (b) p. 84 Secondary recap transposed Skopje & Salonica labels (restored to verified unit-table Vilayets). |
@@ -133,7 +133,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `exports_crete_leva` | integer | `scale` | Exports crete (leva) | 14 | `0`, `9774`, `3722` |
 | `exports_other_countries_leva` | integer | `scale` | Exports other countries (leva) | 10 | `4836573`, `2911877`, `818528` |
 | `exports_indeterminate_leva` | integer | `scale` | Exports indeterminate (leva) | 4 | `477378`, `2106115`, `4316149` |
-| `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000269_pp10-15`, `NSI010000411_pp10-15` |
+| `source_volume` | string | `nominal` | Primary NSI source volume & printed page reference | 0 | `NSI010000269_pp10-15`, `NSI010000411_pp10-15` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Gold leva (1 lev = 1 Fren...`, `Gold leva; Imports Spain/...`, `Gold leva; Imports Spain/...` |
 
 ### `datasets/01_national_time_series/tables/economy_02_industry_output_1939_1944.csv` (`6` rows × `48` cols)
@@ -239,7 +239,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `memo_syphilis` | integer | `scale` | Memo syphilis (count/value) | 4 | `22`, `38`, `32` |
 | `memo_homicides` | integer | `scale` | Memo homicides (count/value) | 4 | `125`, `168`, `162` |
 | `memo_auto_accidents` | integer | `scale` | Memo auto accidents (count/value) | 13 | `32`, `80`, `43` |
-| `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000896_p125`, `NSI010000897_p127`, `NSI010000898_p127` |
+| `source_volume` | string | `nominal` | Primary NSI source volume & printed page reference | 0 | `NSI010000896_p125`, `NSI010000897_p127`, `NSI010000898_p127` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `80 towns; ICD-3 1920 abri...`, `97 towns; ICD-4 1929 abri...`, `97 towns; ICD-4 1929 abri...` |
 
 ### `datasets/01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv` (`15` rows × `38` cols)
@@ -302,7 +302,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `votes_with_mandates` | integer | `scale` | Parliamentary election tally: votes with mandates (count) | 0 | `531901`, `70249`, `17927` |
 | `votes_without_mandates` | integer | `scale` | Parliamentary election tally: votes without mandates (count) | 0 | `54451`, `34730`, `28504` |
 | `votes_total` | integer | `scale` | Parliamentary election tally: votes total (count) | 0 | `586352`, `104979`, `46431` |
-| `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000337_pXIV`, `NSI010000440_pXV`, `NSI010000440_pXVI` |
+| `source_volume` | string | `nominal` | Primary NSI source volume & printed page reference | 0 | `NSI010000337_pXIV`, `NSI010000440_pXV`, `NSI010000440_pXVI` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Pre-PR / mixed candidacy ...`, `Proportional representati...` |
 
 ### `datasets/02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv` (`621` rows × `14` cols)
@@ -322,7 +322,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `females` | integer | `scale` | Population / frequency count: females (persons/units) | 0 | `2528670`, `20563`, `2538` |
 | `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `5072608`, `40679`, `4983` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000901` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 22-23`, `pp. 46-47` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 22-23`, `pp. 46-47` |
 
 ### `datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv` (`181` rows × `13` cols)
 
@@ -340,7 +340,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `females` | integer | `scale` | Population / frequency count: females (persons/units) | 0 | `9623`, `827300`, `54928` |
 | `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `475450`, `1184331`, `161020` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000989`, `NSI010001322` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-3`, `pp. 2-10` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 2-3`, `pp. 2-10` |
 
 ### `datasets/02_censuses_and_surveys/tables/census_03_households_religion_marital_1934.csv` (`70` rows × `40` cols)
 
@@ -385,7 +385,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `hh_size_30` | integer | `scale` | Households of size 30 (households) | 0 | `0`, `4`, `2` |
 | `hh_size_31_plus` | integer | `scale` | Households of size 31+ (households) | 0 | `2`, `0`, `1` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001323` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-5` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 2-5` |
 
 ### `datasets/02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv` (`10` rows × `35` cols)
 
@@ -425,7 +425,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `motors_total_hp` | number | `scale` | Motors total (horsepower) | 0 | `71.25`, `43.0`, `218.0` |
 | `annual_production_value_1904_leva` | number | `scale` | Annual production value 1904 (leva) | 0 | `1367924.29`, `502287.19`, `440390.20` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000255` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-5, 10-13, 26-29, 42-45` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 2-5, 10-13, 26-29, 42-45` |
 
 ### `datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv` (`23` rows × `32` cols)
 
@@ -462,7 +462,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `urban_establishments` | integer | `scale` | Urban establishments (count/value) | 0 | `1546`, `260`, `4028` |
 | `urban_employed_total` | integer | `scale` | Urban employed total (count/value) | 0 | `3602`, `430`, `16297` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000921` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 34-49` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 34-49` |
 
 ### `datasets/02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv` (`76` rows × `11` cols)
 
@@ -478,7 +478,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `parcels` | integer | `scale` | Parcels (count/value) | 24 | `248129`, `265626`, `247229` |
 | `area_decares` | number | `scale` | Area (decares) | 0 | `416514.5`, `462317.4`, `672997.5` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000441` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 4`, `p. 3` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `p. 4`, `p. 3` |
 
 ### `datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv` (`66` rows × `52` cols)
 
@@ -535,7 +535,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `mach_sprayers` | integer | `scale` | Agricultural machinery: sprayers (units) | 32 | `4079`, `2516`, `1547` |
 | `mach_other` | integer | `scale` | Agricultural machinery: other (units) | 32 | `19`, `13`, `12` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001058`, `NSI010001387` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 3, 12-13`, `pp. 2-4, 8-9` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 3, 12-13`, `pp. 2-4, 8-9` |
 
 ### `datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv` (`24` rows × `38` cols)
 
@@ -578,7 +578,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `active_founded_1942` | integer | `scale` | Active cooperatives founded 1942 (societies active) | 0 | `0`, `7`, `10` |
 | `active_cohorts_total` | integer | `scale` | Active cohorts total (count/value) | 0 | `282`, `619`, `277` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001497` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-11` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 2-11` |
 
 ### `datasets/02_censuses_and_surveys/tables/households_01_budgets_3_classes_1925.csv` (`1617` rows × `12` cols)
 
@@ -595,7 +595,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `item_en` | string | `nominal` | Item (English) | 0 | `Bread`, `Flour`, `Macaroni, vermicelli, etc.` |
 | `monthly_leva_per_household` | integer | `scale` | Monthly leva per household (count/value) | 0 | `982`, `3`, `2` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014065` |
-| `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 156`, `p. 190`, `p. 230` |
+| `source_page` | string | `nominal` | Printed page reference in source volume | 0 | `p. 156`, `p. 190`, `p. 230` |
 
 ### `datasets/02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv` (`132` rows × `11` cols)
 
@@ -611,7 +611,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `value` | integer | `scale` | Value (count/value) | 0 | `211255`, `2327`, `18720` |
 | `unit` | string | `nominal` | Unit (category/text) | 0 | `buildings`, `dwellings`, `rooms` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010007969` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 8-9`, `p. 63`, `p. 147` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 8-9`, `p. 63`, `p. 147` |
 
 ### `datasets/02_censuses_and_surveys/tables/justice_01_convicted_comparative_1910_1929.csv` (`636` rows × `12` cols)
 
@@ -627,7 +627,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `females` | integer | `scale` | Population / frequency count: females (persons/units) | 96 | `737`, `132`, `36` |
 | `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `481`, `3776`, `4436` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000985` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 4-5`, `pp. 18-19`, `pp. 40-41` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 4-5`, `pp. 18-19`, `pp. 40-41` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 625 | `Diplomatic [QUIRK]: print...` |
 
 ### `datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv` (`74` rows × `42` cols)
@@ -675,7 +675,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `lost_wages_leva` | integer | `scale` | Lost wages (leva) | 66 | `5000`, `165`, `32048` |
 | `firm_loss_leva` | integer | `scale` | Firm loss (leva) | 68 | `31459`, `1750`, `265` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014049` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 2-3, 20-21`, `pp. 22-23`, `pp. 24-25` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 2-3, 20-21`, `pp. 22-23`, `pp. 24-25` |
 
 ### `datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv` (`1362` rows × `9` cols)
 
@@ -688,7 +688,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `height_cm` | integer | `scale` | Conscript stature bin lower/exact value (centimeters) | 895 | `154`, `155`, `156` |
 | `conscripts_count` | integer | `scale` | Number of conscripts in category (persons; SPSS weight variable) | 0 | `247`, `293`, `365` |
 | `pct_of_panel` | number | `scale` | Published share within panel section (%) | 0 | `1.08`, `1.28`, `1.60` |
-| `source_volume` | string | `nominal` | Primary NSI source monograph & printed page reference | 0 | `NSI010000167_pXV`, `NSI010000167_pXVII`, `NSI010000167_pXVI` |
+| `source_volume` | string | `nominal` | Primary NSI source volume & printed page reference | 0 | `NSI010000167_pXV`, `NSI010000167_pXVII`, `NSI010000167_pXVI` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `XXI conscription cohort f...`, `Fit conscripts without ri...`, `Temporarily deferred cons...` |
 
 ### `datasets/03_regions/tables/census_01_okruzi_1888_1900_comparative.csv` (`36` rows × `33` cols)
@@ -727,7 +727,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `illiterate_female` | integer | `scale` | Illiterate female (count/value) | 0 | `122886`, `124554`, `131661` |
 | `literacy_rate_all_pct` | number | `scale` | Literacy rate all (%) | 0 | `12.71`, `17.32`, `25.48` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000284` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 5-15, 304-314, 488-498` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 5-15, 304-314, 488-498` |
 
 ### `datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv` (`57` rows × `34` cols)
 
@@ -766,7 +766,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `greek_refugees_male` | integer | `scale` | Conscription cohort count: greek refugees male (persons) | 28 | `0`, `27`, `93` |
 | `greek_refugees_female` | integer | `scale` | Conscription cohort count: greek refugees female (persons) | 28 | `0`, `33`, `50` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000002`, `NSI010000033` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 88`, `pp. 4-9` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `p. 88`, `pp. 4-9` |
 
 ### `datasets/03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv` (`48` rows × `45` cols)
 
@@ -815,7 +815,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `mach_sprayers` | integer | `scale` | Agricultural machinery: sprayers (units) | 32 | `5405`, `1716`, `8448` |
 | `mach_other` | integer | `scale` | Agricultural machinery: other (units) | 32 | `87`, `14`, `54` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010001058` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 18`, `pp. 18, 146-147`, `p. 19` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `p. 18`, `pp. 18, 146-147`, `p. 19` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 47 | `[QUIRK] Tabl. 6 Sofia Okr...` |
 
 ### `datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv` (`30` rows × `40` cols)
@@ -860,7 +860,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `teachers_f` | integer | `scale` | Education count: teachers f (count) | 0 | `42`, `50`, `30` |
 | `teachers_total` | integer | `scale` | Education count: teachers total (count) | 0 | `312`, `269`, `164` |
 | `source_id` | string | `nominal` | Source id (category/text) | 0 | `NSI010000130`, `NSI010000139`, `NSI010000145` |
-| `source_pages` | string | `nominal` | Printed page reference in source monograph | 0 | `pp. 50-51`, `pp. 66-67`, `pp. 60-61` |
+| `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 50-51`, `pp. 66-67`, `pp. 60-61` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 0 | `Recap by Vilayet (По вила...`, `Totals include Salonica B...`, `Constantinople Ecclesiast...` |
 
 ### `datasets/03_regions/tables/households_01_budgets_16_okruzi_1925.csv` (`1232` rows × `14` cols)
@@ -880,7 +880,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `region_total_per_cu_leva` | number | `scale` | Region total per cu (leva) | 0 | `1548.32`, `1337.17`, `1284.01` |
 | `region_food_share_pct` | number | `scale` | Region food share (%) | 0 | `49.34`, `47.66`, `48.51` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010014065` |
-| `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 254`, `p. 255`, `p. 256` |
+| `source_page` | string | `nominal` | Printed page reference in source volume | 0 | `p. 254`, `p. 255`, `p. 256` |
 
 ### `datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv` (`547` rows × `17` cols)
 
@@ -901,7 +901,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `seats_supplementary` | integer | `scale` | Parliamentary election tally: seats supplementary (count) | 0 | `2`, `0`, `1` |
 | `seats_total` | integer | `scale` | Parliamentary election tally: seats total (count) | 0 | `8`, `1`, `0` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000744`, `NSI010000702`, `NSI010000745` |
-| `source_page` | string | `nominal` | Printed page reference in source monograph | 0 | `p. 17`, `p. 18`, `p. 19` |
+| `source_page` | string | `nominal` | Printed page reference in source volume | 0 | `p. 17`, `p. 18`, `p. 19` |
 | `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 536 | `All 4 BZNS seats in Sofia...`, `Political Union 'Kambana'`, `Republican Party` |
 
 ### `datasets/03_regions/tables/region_crosswalk_1880_1934.csv` (`26` rows × `9` cols)
