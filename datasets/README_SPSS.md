@@ -15,7 +15,7 @@ All **27 `.sav` files** across `01_national_time_series/spss/`, `02_censuses_and
 
 ## 2. CRITICAL: Unweighted vs. Weighted Files & Multi-Panel Filter Rules
 
-Because this archive preserves official multi-panel historical tables without loss of detail, **always check the weighting and filter rule below before running `SUM`, `FREQUENCIES`, `CROSSTABS`, or `CHI-SQUARE`** to prevent double-counting.
+Because this collection preserves official multi-panel historical tables without loss of detail, **always check the weighting and filter rule below before running `SUM`, `FREQUENCIES`, `CROSSTABS`, or `CHI-SQUARE`** to prevent double-counting.
 
 ### Group 1 — Unweighted Time Series & Regional Panels (Do NOT use `WEIGHT BY`)
 

@@ -4,7 +4,7 @@
 
 All 27 primary datasets in this repository derive exclusively from official statistical thematic statistical publications published between `1880` and `1947` (covering data years `1880–1944`) by the Statistical Bureau / General Directorate of Statistics of the Principality and Kingdom of Bulgaria, digitized and preserved in the **National Statistical Institute of Bulgaria (NSI) Digital Library** (`https://statlib.nsi.bg/bg`).
 
-Every NSI volume used in this archive (`61` distinct thematic statistical publications) is cataloged in [`../catalog.csv`](../catalog.csv) with its official NSI identifier (`NSI01000xxxx`), publication year, title, page count, language, direct `statlib.nsi.bg` URL, and exact derived CSV mapping.
+Every NSI volume used in this collection (`61` distinct thematic statistical publications) is cataloged in [`../catalog.csv`](../catalog.csv) with its official NSI identifier (`NSI01000xxxx`), publication year, title, page count, language, direct `statlib.nsi.bg` URL, and exact derived CSV mapping.
 
 ## 2. Scope & Table Selection Criteria (Transparency Disclosure)
 

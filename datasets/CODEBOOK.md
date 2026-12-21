@@ -628,7 +628,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | `total` | integer | `scale` | Population / frequency count: total (persons/units) | 0 | `481`, `3776`, `4436` |
 | `source_nsi_id` | string | `nominal` | NSI Digital Library catalog ID (statlib.nsi.bg) | 0 | `NSI010000985` |
 | `source_pages` | string | `nominal` | Printed page reference in source volume | 0 | `pp. 4-5`, `pp. 18-19`, `pp. 40-41` |
-| `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 625 | `Diplomatic [QUIRK]: print...` |
+| `source_note` | string | `nominal` | Provenance & diplomatic transcription note (incl. [QUIRK]s) | 623 | `Diplomatic [QUIRK]: printed 1921 Male penalty`, `Diplomatic [QUIRK]: printed 1921 Male penalty`, `Diplomatic [QUIRK]: printed 1921 Male penalty` |
 
 ### `datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv` (`74` rows × `42` cols)
 

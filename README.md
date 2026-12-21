@@ -2,13 +2,13 @@
 
 > **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** All `27` primary CSV tables (`61` NSI statistical publications) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (December 2026) and passed **`3,308` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`1,948` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, and underwent a front-to-back archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Important pre-release notice:** (1) All English and Bulgarian documentation (`README.md`, `METHODOLOGY_EN.md`, `МЕТОДОЛОГИЯ.md`, `CODEBOOK.md`, `PROVENANCE_AND_EXCLUSIONS.md`) was initially drafted with AI assistance and has **not yet** been manually rewritten by the curator; (2) the curator's **stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI)** on independent non-summing numeric cells is **pending**. Accordingly, this release is published transparently as **`v0.9.0-alpha`**: researchers using it should cite this exact pre-release version (`v0.9.0-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
 
-A structured statistical archive extracted visually (**0% raw OCR for numeric cells**) from **61 original censuses, special surveys, and thematic statistical publications** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
+A structured statistical dataset collection extracted visually (**0% raw OCR for numeric cells**) from **61 original censuses, special surveys, and thematic statistical publications** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
 
-Designed as **DOI #2** of the three-part *Bulgarian Statistical Archive (`1880–1991`)*, complementing the Statistical Yearbooks archive (**DOI #1**, `valovski/bulgaria-statistics-1880-1942`, Concept DOI `10.5281/zenodo.24783494`) with national and sectoral censuses, household budget surveys, cooperative demographics, electoral geographies, and pre-Unification Eastern Rumelia & Ottoman Macedonia/Thrace records that were never tabulated in the annual Yearbooks.
+Designed as **DOI #2** of the three-part *Bulgarian Statistical Dataset Collection (`1880–1991`)*, complementing the Statistical Yearbooks collection (**DOI #1**, `valovski/bulgaria-statistics-1880-1942`, Concept DOI `10.5281/zenodo.24783494`) with national and sectoral censuses, household budget surveys, cooperative demographics, electoral geographies, and pre-Unification Eastern Rumelia & Ottoman Macedonia/Thrace records that were never tabulated in the annual Yearbooks.
 
 ---
 
-## Archive at a Glance
+## Collection at a Glance
 
 | Metric | Value |
 | :--- | :--- |
