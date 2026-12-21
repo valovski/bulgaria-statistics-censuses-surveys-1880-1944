@@ -1,6 +1,6 @@
 # Codebook & Variable Dictionary (`bulgaria-statistics-monographs-1880-1944`)
 
-> **Documentation Status Note:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with LLM assistance (December 2026). All numeric data have passed deterministic verification in `verify_all.py` (`0` errors); prose annotations are undergoing final manual historical verification by the curator ahead of data paper submission.
+> **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with AI assistance (December 2026). All `27` primary CSVs passed deterministic verification (`verify_all.py`: `3,308` checks, `0` errors) and a full archival preface and cell-level footnote audit across all `61` monographs. **Pending prior to frozen `v1.0.0`:** manual curator rewrite of all prose documentation and execution of the stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI).
 
 ## 1. Missingness & Zero-Value Convention
 

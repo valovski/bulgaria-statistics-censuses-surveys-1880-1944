@@ -1,10 +1,8 @@
 # Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)
 
-> **Release Candidate (`v0.9.0-rc1`):** All 27 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 61 NSI monographs and passed `3,308` deterministic checks (`verify_all.py`, `0` errors) plus `1,945` automated integrity checks (`audit_integrity.py`, `0` errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and full manual rewrite ahead of the frozen `v1.0.0` Zenodo release.
+> **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** All `27` primary CSV tables (`61` NSI monographs) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (December 2026) and passed **`3,308` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`1,948` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, and underwent a front-to-back archival preface and cell-level footnote audit across all `61` monographs. **Important pre-release notice:** (1) All English and Bulgarian documentation (`README.md`, `METHODOLOGY_EN.md`, `МЕТОДОЛОГИЯ.md`, `CODEBOOK.md`, `PROVENANCE_AND_EXCLUSIONS.md`) was initially drafted with AI assistance and has **not yet** been manually rewritten by the curator; (2) the curator's **stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI)** on independent non-summing numeric cells is **pending**. Accordingly, this release is published transparently as **`v0.9.0-alpha`** — do **not** cite it as a final peer-reviewed release until frozen `v1.0.0`.
 
-> **Documentation Status Note:** Core architecture, verification rules, and data curation were directed by the curator (Vladimir Valovski, Sofia University "St. Kliment Ohridski"), with AI-assisted visual transcription and initial documentation drafting (Google Gemini multimodal vision, December 2026). Per-table prose in `datasets/CODEBOOK.md` and `datasets/METHODOLOGY_EN.md` is undergoing final manual historical audit ahead of formal Zenodo release and data paper submission.
-
-A curated, deterministically verified historical statistics archive extracted visually (**0% raw OCR for numeric cells**) from **48 original thematic monographs, micro-censuses, and social surveys** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
+A curated, deterministically verified historical statistics archive extracted visually (**0% raw OCR for numeric cells**) from **61 original thematic monographs, micro-censuses, and social surveys** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
 
 Designed as **DOI #2** of the three-part *Bulgarian Historical Statistics Archive (`1880–1991`)*, complementing the Statistical Yearbooks archive (**DOI #1**, `valovski/bulgaria-statistics-1880-1942`, Concept DOI `10.5281/zenodo.24783494`) with rich multi-dimensional micro-censuses, household budget surveys, cooperative demographics, electoral geographies, and pre-Unification Eastern Rumelia & Ottoman Macedonia/Thrace records that were never tabulated in the annual Yearbooks.
 
@@ -17,10 +15,10 @@ Designed as **DOI #2** of the three-part *Bulgarian Historical Statistics Archiv
 | **Time Span** | `1880–1944` (Principality of Bulgaria, Eastern Rumelia, Ottoman Macedonia & Thrace, Kingdom of Bulgaria) |
 | **Primary CSV Tables** | **27** UTF-8 (no BOM, LF) CSVs across **3 Unit-of-Analysis layers** |
 | **Total Structured Data** | **7,120** data rows · **102,876** cells |
-| **Primary Source Monographs** | **48** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
+| **Primary Source Monographs** | **61** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
 | **Deterministic Verification** | **`3,308` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
-| **Confirmed Source Quirks** | **15** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
-| **Distribution Formats** | Primary CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v1.0.0`) |
+| **Confirmed Source Quirks** | **17** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
+| **Distribution Formats** | Primary CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v0.9.0-alpha`) |
 | **License** | **CC BY 4.0** (curated datasets, schemas, scripts & docs; original NSI volumes remain public domain under Bulgarian Copyright Act Art. 4) |
 
 ---
@@ -38,7 +36,7 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 6. `military_01_conscription_cohorts_1897_1911.csv` — Annual age-20 conscription cohorts by ethnicity, literacy & military fitness (`1897–1911`)
 7. `politics_01_elections_national_parties_1908_1923.csv` — National parliamentary election votes, candidates & seats across 8 Assemblies (`XIV 1908`–`XXI Nov 1923`)
 
-### Layer 02 — Censuses & Surveys & Thematic Surveys (`datasets/02_censuses_and_surveys/tables/`, 13 CSVs)
+### Layer 02 — Censuses & Surveys (`datasets/02_censuses_and_surveys/tables/`, 13 CSVs)
 1. `census_01_1934_religion_language_education.csv` — 1934 Census: 27 mother tongues × 7 religions (`N = 6,077,939`) + literacy by language, sex, urban/rural & 7 Oblasti (All ages & Age `10+`)
 2. `census_02_active_pop_class_1910_1934.csv` — Active & dependent population by economic sector and social class position (`1910, 1920, 1926, 1934`, `N = 6,077,939`)
 3. `census_03_households_religion_marital_1934.csv` — 1934 Households (`N = 1,284,993`) by urban/rural × 7 religions × 5 marital statuses × exact household sizes (`1..30, 31+`)
@@ -109,7 +107,7 @@ gap <- load_gapminder_regional()
 
 ## Citation
 
-> Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 1.0.0) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.
+> Valovski, V. (2026). *Historical Monographs, Micro-Censuses and Regional Surveys of the Kingdom of Bulgaria (1880–1944)* (Version 0.9.0-alpha, AI-assisted pre-release) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.
 
 ---
 
