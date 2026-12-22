@@ -109,7 +109,8 @@ gap <- load_gapminder_regional()
 
 ## Citation
 
-> Valovski, V. (2026). *Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880–1944)* (Version 0.9.0-alpha, AI-assisted pre-release) [Data set]. Sofia University "St. Kliment Ohridski". ORCID: `0009-0000-6215-0707`.
+> Valovski, V. (2026). *Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880–1944)* (0.9.0-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501203  
+> **Zenodo Community (all 3 collections):** https://zenodo.org/communities/bulgaria-statistics
 
 ---
 
