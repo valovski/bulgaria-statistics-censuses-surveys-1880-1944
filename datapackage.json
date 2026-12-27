@@ -1815,7 +1815,7 @@
           },
           {
             "name": "motors_turbines_hp",
-            "type": "integer",
+            "type": "number",
             "description": "Turbine motors, horsepower"
           },
           {
@@ -1835,7 +1835,7 @@
           },
           {
             "name": "motors_oil_benzine_hp",
-            "type": "integer",
+            "type": "number",
             "description": "Oil and benzine motors, horsepower"
           },
           {
@@ -1855,7 +1855,7 @@
           },
           {
             "name": "motors_other_hp",
-            "type": "integer",
+            "type": "number",
             "description": "Other motors, horsepower"
           },
           {
@@ -3021,7 +3021,7 @@
           },
           {
             "name": "strike_days",
-            "type": "integer",
+            "type": "number",
             "description": "Duration of strikes in days"
           },
           {
