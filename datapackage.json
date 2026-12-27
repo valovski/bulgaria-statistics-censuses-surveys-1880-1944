@@ -122,7 +122,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 2577,
+      "hash": "sha256:0aee2eb3e49588d5fd0b5d33d764d663544a373128505bdebfffb2ae494858fa"
     },
     {
       "name": "demography_02_emigration_religion_dest_1893_1902",
@@ -252,7 +254,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 1676,
+      "hash": "sha256:37d41c7837a471ef012ef8451d112a49cd58b105e06b25e93478e6fda3d0e098"
     },
     {
       "name": "economy_01_trade_partners_1886_1905",
@@ -492,7 +496,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 9924,
+      "hash": "sha256:040705f5fe9cb6c6466fbe71fa96c08371c027fe20630b47d7b147cec8d602f1"
     },
     {
       "name": "economy_02_industry_output_1939_1944",
@@ -747,7 +753,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 3662,
+      "hash": "sha256:294991c71264341ce637b8b6d2662f2186c0e881df8c806d1ab24f6cc6969670"
     },
     {
       "name": "health_01_urban_causes_of_death_1927_1944",
@@ -1002,7 +1010,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 5988,
+      "hash": "sha256:4687ef6c4af52e4b1005d769ce67588c610a3e72f3a8ef4f914bda8e8bec63b2"
     },
     {
       "name": "military_01_conscription_cohorts_1897_1911",
@@ -1207,7 +1217,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 5422,
+      "hash": "sha256:589ec8524bf1d298535da2cca6349ffeeebfecffd0c6ca4aadc5ffc2b887a6df"
     },
     {
       "name": "politics_01_elections_national_parties_1908_1923",
@@ -1297,7 +1309,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 43795,
+      "hash": "sha256:5e93938b1416b6ef83f2f8e6c9927e32b889f2a8c9877559b83b5311eef6cdc9"
     },
     {
       "name": "census_01_1934_religion_language_education",
@@ -1382,7 +1396,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 104255,
+      "hash": "sha256:f7150befb8a108d5bc7a89e3028760674afff034650b0a54b7ecb128e8df3eb7"
     },
     {
       "name": "census_02_active_pop_class_1910_1934",
@@ -1462,7 +1478,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 48585,
+      "hash": "sha256:c040783ae3d67a4e5c6baa87a8f5302479fc7c20148c5aee9de3453fda48aa09"
     },
     {
       "name": "census_03_households_religion_marital_1934",
@@ -1677,7 +1695,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 12210,
+      "hash": "sha256:fdb4137aec57fb0f3b70c517c7277bd7c7d10140d107e55630ca4b76ae1f0b0a"
     },
     {
       "name": "economy_01_industry_encouraged_1904",
@@ -1867,7 +1887,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 3153,
+      "hash": "sha256:68c015c082d1e8f04f6796a8b6a71abe6484dfeffb045b9b9908b2b900d3ccce"
     },
     {
       "name": "economy_02_establishments_census_1926",
@@ -2042,7 +2064,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 6340,
+      "hash": "sha256:da85a79ee09d547130cc1f1ce439a1a7fdee3455d57d0c4342dc28995cdcdf59"
     },
     {
       "name": "economy_03_land_ownership_1897_1908",
@@ -2112,7 +2136,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 9598,
+      "hash": "sha256:c2e6b2e7169344fdc1fa4af181707ee6092e97dfa0bf9abda6273e55c2c237d3"
     },
     {
       "name": "economy_04_farm_tenure_machinery_1926_1934",
@@ -2387,7 +2413,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 17742,
+      "hash": "sha256:8fe7d38c67018a77c745937c87d50070260148aeb6a468b50b49e77cb7240fbe"
     },
     {
       "name": "economy_05_cooperatives_1890_1942",
@@ -2592,7 +2620,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 6148,
+      "hash": "sha256:8122a004d3cd1ca2dbea5b2f110b73da76f9228767f360643c1e783437cd858b"
     },
     {
       "name": "households_01_budgets_3_classes_1925",
@@ -2667,7 +2697,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 273379,
+      "hash": "sha256:c8bc7421ba744082bf5fb204a1b892606bc9b78d3a281748dff2cf548ed9810b"
     },
     {
       "name": "housing_01_urban_materials_utilities_1934",
@@ -2737,7 +2769,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 23258,
+      "hash": "sha256:73cbba8d0e4b76fa5f440d9d10925891668f81ffd325ec4eb8c6236071f6c273"
     },
     {
       "name": "justice_01_convicted_comparative_1910_1929",
@@ -2812,7 +2846,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 106078,
+      "hash": "sha256:25171b59f4fd0e265e6174728b8b4f9907bc25a63c50b4cf12065a1e2197ef90"
     },
     {
       "name": "labor_01_industrial_workers_wages_1904_1909",
@@ -3037,7 +3073,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 13175,
+      "hash": "sha256:429b79a754848a4e82ed6c4ad0eb577d76331c5582103adbc803307aa6569919"
     },
     {
       "name": "military_02_conscript_cohorts_detail_1897_1911",
@@ -3097,7 +3135,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 294626,
+      "hash": "sha256:09e495f331cbbdea95dcd79f449f2a0abd2b36f09b68544b7d8a67367261921b"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
@@ -3277,7 +3317,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 8638,
+      "hash": "sha256:7a6258a2fd2e53f29743ef482ee41d84a9d611b1990c8c11e3c3fb2914cd6381"
     },
     {
       "name": "demography_01_eastern_rumelia_okruzi_1880_1885",
@@ -3462,7 +3504,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 10286,
+      "hash": "sha256:d1119886a6dc1b6007d417b14f7acc291f63d8c3df419903e5447ea45d956882"
     },
     {
       "name": "economy_01_farms_machinery_16_okruzi_1926",
@@ -3702,7 +3746,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 11886,
+      "hash": "sha256:7abde0458d8868a0b11d1f54dcc3e4eeb7c542dd5e448e287a4ffa59004fb6d8"
     },
     {
       "name": "education_01_ottoman_macedonia_thrace_1893_1896",
@@ -3917,7 +3963,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 9977,
+      "hash": "sha256:f339e70f82c026ceb246c481990fd6db52d846acf23a2893d3b47f286e862dd7"
     },
     {
       "name": "households_01_budgets_16_okruzi_1925",
@@ -4002,7 +4050,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 214431,
+      "hash": "sha256:9504647476587b8d60748ab7df37649a81b5aa86850ba509498a873e8a38fa05"
     },
     {
       "name": "politics_01_elections_okrug_votes_1914_1923",
@@ -4102,7 +4152,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 111363,
+      "hash": "sha256:3425904be68fb9926129a404f4737056ca1e512f87289d9984260218eeacfce7"
     },
     {
       "name": "region_crosswalk_1880_1934",
@@ -4162,7 +4214,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "bytes": 4024,
+      "hash": "sha256:42d63f889774cb9c7b8e077743e6f42559e54fea27bd1a05abcf227dcc936bad"
     }
   ]
 }
