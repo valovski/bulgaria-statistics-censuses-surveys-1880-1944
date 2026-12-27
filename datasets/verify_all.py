@@ -114,8 +114,8 @@ def main():
     check_eq(len(d), 15, "L01.1 divorces row count")
     for r in d:
         yr = r["year"]
-        tot = ival(r, "divorces_total")
-        check_eq(ival(r, "divorces_urban") + ival(r, "divorces_rural"), tot, f"L01.1 {yr} urban+rural")
+        tot = ival(r, "orthodox_divorces_total")
+        check_eq(ival(r, "orthodox_divorces_urban") + ival(r, "orthodox_divorces_rural"), tot, f"L01.1 {yr} urban+rural")
         check_eq(
             ival(r, "prior_bachelor_maiden") + ival(r, "prior_bachelor_widow") +
             ival(r, "prior_widower_maiden") + ival(r, "prior_widower_widow"),
@@ -125,7 +125,7 @@ def main():
             sum(ival(r, c) for c in ["children_0","children_1","children_2","children_3","children_4","children_5","children_over5","children_unknown"]),
             tot, f"L01.1 {yr} children distribution sum",
         )
-    check_eq(sum(ival(r, "divorces_total") for r in d), 4719, "L01.1 divorces 1886-1900 grand total")
+    check_eq(sum(ival(r, "orthodox_divorces_total") for r in d), 4719, "L01.1 divorces 1886-1900 grand total")
 
     # 1.2 Emigration 1893-1902
     _, d = load_csv("01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv")
@@ -168,10 +168,10 @@ def main():
     check_eq(len(d), 6, "L01.4 industry 1939-1944 row count")
     for r in d:
         yr = r["year"]
-        check_eq(ival(r, "mining_estab_total") + ival(r, "manuf_estab_total"), ival(r, "total_estab_calc"), f"L01.4 {yr} estab sum")
-        check_eq(ival(r, "mining_employed_total") + ival(r, "manuf_employed_total"), ival(r, "total_employed_calc"), f"L01.4 {yr} employed sum")
-        check_eq(ival(r, "mining_workers_n") + ival(r, "manuf_workers_n"), ival(r, "total_workers_calc"), f"L01.4 {yr} workers sum")
-        check_eq(ival(r, "mining_output_1000_lv") + ival(r, "manuf_output_1000_lv"), ival(r, "total_output_1000_lv_calc"), f"L01.4 {yr} output sum")
+        check_eq(ival(r, "mines_quarries_salt_estab_total") + ival(r, "manuf_estab_total"), ival(r, "total_estab_calc"), f"L01.4 {yr} estab sum")
+        check_eq(ival(r, "mines_quarries_salt_employed_total") + ival(r, "manuf_employed_total"), ival(r, "total_employed_calc"), f"L01.4 {yr} employed sum")
+        check_eq(ival(r, "mines_quarries_salt_workers_n") + ival(r, "manuf_workers_n"), ival(r, "total_workers_calc"), f"L01.4 {yr} workers sum")
+        check_eq(ival(r, "mines_quarries_salt_output_1000_lv") + ival(r, "manuf_output_1000_lv"), ival(r, "total_output_1000_lv_calc"), f"L01.4 {yr} output sum")
         if yr == "1939" and ival(r, "manuf_sales_1000_lv") == 20625098:
             quirk("L01.4 Industry 1939: manufacturing sales literally printed as 20,625,098 ths leva (+10,000,000 printing typo vs 10,625,098; NSI010001531 p. 3)")
             ok()

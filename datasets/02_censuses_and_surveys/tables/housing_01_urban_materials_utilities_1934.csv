@@ -56,19 +56,19 @@ year,panel,scope,stories_group,attribute_domain,category_bg,category_en,value,un
 1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1932,1932,356,buildings,NSI010007969,p. 63
 1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1933,1933,306,buildings,NSI010007969,p. 63
 1934,B_urban_construction_era,Urban,3+ stories,Construction_Era,1934,1934,305,buildings,NSI010007969,p. 63
-1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",79192,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone and brick, brick and concrete",79192,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),2493,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),57454,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От тухли и дърво,Brick and wood,57454,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,От дървен материал,Wood,11310,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,1 story,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",129077,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",29523,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone and brick, brick and concrete",29523,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),4743,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),15116,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От тухли и дърво,Brick and wood,15116,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,От дървен материал,Wood,1775,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,2 stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",16005,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone-brick, or brick-concrete (total)",5554,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От камък, тухли, камък и тухли, тухли и бетон","Stone, brick, stone and brick, brick and concrete",5554,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material_Memo,От тях: с железобетонна конструкция (справочно),Of which: reinforced concrete structure (memo),2917,buildings,NSI010007969,p. 147
-1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От тухли и дърво,Brick and wood (half-timbered),408,buildings,NSI010007969,p. 147
+1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От тухли и дърво,Brick and wood,408,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,От дървен материал,Wood,7,buildings,NSI010007969,p. 147
 1934,C_urban_wall_materials,Urban,3+ stories,Wall_Material,"От кирпич, плет, земя и др.","Mudbrick (adobe), wattle-and-daub, earth, etc.",62,buildings,NSI010007969,p. 147
 1934,D_urban_utilities,Urban,1 story,Utility_Combination,Без инсталации,No utility installations,192402,buildings,NSI010007969,p. 175

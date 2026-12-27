@@ -43,28 +43,28 @@ foundation_cohort,sector_en,settlement_type,coops_founded,coops_active_1942,surv
 1936-1940,Commerce and consumer cooperatives,Rural,26,13,50.0
 1941,Commerce and consumer cooperatives,Rural,2,2,100.0
 1942,Commerce and consumer cooperatives,Rural,2,0,0.0
-1890-1900,Credit cooperatives (incl. popular banks),Urban,2,0,0.0
-1901-1905,Credit cooperatives (incl. popular banks),Urban,10,4,40.0
-1906-1910,Credit cooperatives (incl. popular banks),Urban,44,24,54.55
-1911-1915,Credit cooperatives (incl. popular banks),Urban,45,24,53.33
-1916-1920,Credit cooperatives (incl. popular banks),Urban,45,27,60.0
-1921-1925,Credit cooperatives (incl. popular banks),Urban,67,38,56.72
-1926-1930,Credit cooperatives (incl. popular banks),Urban,77,35,45.45
-1931-1935,Credit cooperatives (incl. popular banks),Urban,88,51,57.95
-1936-1940,Credit cooperatives (incl. popular banks),Urban,45,35,77.78
-1941,Credit cooperatives (incl. popular banks),Urban,5,5,100.0
-1942,Credit cooperatives (incl. popular banks),Urban,4,2,50.0
-1890-1900,Credit cooperatives (incl. popular banks),Rural,12,10,83.33
-1901-1905,Credit cooperatives (incl. popular banks),Rural,126,107,84.92
-1906-1910,Credit cooperatives (incl. popular banks),Rural,532,436,81.95
-1911-1915,Credit cooperatives (incl. popular banks),Rural,193,158,81.87
-1916-1920,Credit cooperatives (incl. popular banks),Rural,380,272,71.58
-1921-1925,Credit cooperatives (incl. popular banks),Rural,460,388,84.35
-1926-1930,Credit cooperatives (incl. popular banks),Rural,380,338,88.95
-1931-1935,Credit cooperatives (incl. popular banks),Rural,248,228,91.94
-1936-1940,Credit cooperatives (incl. popular banks),Rural,338,312,92.31
-1941,Credit cooperatives (incl. popular banks),Rural,118,104,88.14
-1942,Credit cooperatives (incl. popular banks),Rural,96,71,73.96
+1890-1900,Credit cooperatives,Urban,2,0,0.0
+1901-1905,Credit cooperatives,Urban,10,4,40.0
+1906-1910,Credit cooperatives,Urban,44,24,54.55
+1911-1915,Credit cooperatives,Urban,45,24,53.33
+1916-1920,Credit cooperatives,Urban,45,27,60.0
+1921-1925,Credit cooperatives,Urban,67,38,56.72
+1926-1930,Credit cooperatives,Urban,77,35,45.45
+1931-1935,Credit cooperatives,Urban,88,51,57.95
+1936-1940,Credit cooperatives,Urban,45,35,77.78
+1941,Credit cooperatives,Urban,5,5,100.0
+1942,Credit cooperatives,Urban,4,2,50.0
+1890-1900,Credit cooperatives,Rural,12,10,83.33
+1901-1905,Credit cooperatives,Rural,126,107,84.92
+1906-1910,Credit cooperatives,Rural,532,436,81.95
+1911-1915,Credit cooperatives,Rural,193,158,81.87
+1916-1920,Credit cooperatives,Rural,380,272,71.58
+1921-1925,Credit cooperatives,Rural,460,388,84.35
+1926-1930,Credit cooperatives,Rural,380,338,88.95
+1931-1935,Credit cooperatives,Rural,248,228,91.94
+1936-1940,Credit cooperatives,Rural,338,312,92.31
+1941,Credit cooperatives,Rural,118,104,88.14
+1942,Credit cooperatives,Rural,96,71,73.96
 1890-1900,Insurance cooperatives,Urban,0,0,
 1901-1905,Insurance cooperatives,Urban,2,2,100.0
 1906-1910,Insurance cooperatives,Urban,0,0,

@@ -57,7 +57,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Обуща,Footwear,187,5194,1548.32,49.34,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,72,5194,1548.32,49.34,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Наем,Rent,320,5194,1548.32,49.34,NSI010014065,p. 254
-1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),366,5194,1548.32,49.34,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Гориво,Fuel,366,5194,1548.32,49.34,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Осветление,Lighting,62,5194,1548.32,49.34,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Мебели,Furniture,16,5194,1548.32,49.34,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Гр. София,Sofia City,Clothing_Housing_Other,Кухненски прибори,Kitchenware,4,5194,1548.32,49.34,NSI010014065,p. 254
@@ -134,7 +134,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Обуща,Footwear,169,4421,1337.17,47.66,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,75,4421,1337.17,47.66,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Наем,Rent,241,4421,1337.17,47.66,NSI010014065,p. 254
-1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),251,4421,1337.17,47.66,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Гориво,Fuel,251,4421,1337.17,47.66,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Осветление,Lighting,65,4421,1337.17,47.66,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Мебели,Furniture,61,4421,1337.17,47.66,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Бургас,Burgas,Clothing_Housing_Other,Кухненски прибори,Kitchenware,11,4421,1337.17,47.66,NSI010014065,p. 254
@@ -211,7 +211,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Обуща,Footwear,266,4141,1284.01,48.51,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,72,4141,1284.01,48.51,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Наем,Rent,127,4141,1284.01,48.51,NSI010014065,p. 254
-1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),241,4141,1284.01,48.51,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Гориво,Fuel,241,4141,1284.01,48.51,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Осветление,Lighting,50,4141,1284.01,48.51,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Мебели,Furniture,13,4141,1284.01,48.51,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Варна,Varna,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4141,1284.01,48.51,NSI010014065,p. 254
@@ -288,7 +288,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Обуща,Footwear,211,4387,1283.12,46.36,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,52,4387,1283.12,46.36,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Наем,Rent,113,4387,1283.12,46.36,NSI010014065,p. 254
-1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),431,4387,1283.12,46.36,NSI010014065,p. 254
+1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Гориво,Fuel,431,4387,1283.12,46.36,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Осветление,Lighting,69,4387,1283.12,46.36,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Мебели,Furniture,94,4387,1283.12,46.36,NSI010014065,p. 254
 1925,March,Okrug_or_Territory,Окръг Видин,Vidin,Clothing_Housing_Other,Кухненски прибори,Kitchenware,1,4387,1283.12,46.36,NSI010014065,p. 254
@@ -365,7 +365,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Обуща,Footwear,162,4168,1153.29,52.50,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,61,4168,1153.29,52.50,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Наем,Rent,83,4168,1153.29,52.50,NSI010014065,p. 255
-1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),234,4168,1153.29,52.50,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Гориво,Fuel,234,4168,1153.29,52.50,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Осветление,Lighting,55,4168,1153.29,52.50,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Мебели,Furniture,71,4168,1153.29,52.50,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Враца,Vratsa,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4168,1153.29,52.50,NSI010014065,p. 255
@@ -442,7 +442,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Обуща,Footwear,150,4168,1278.98,49.27,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,80,4168,1278.98,49.27,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Наем,Rent,162,4168,1278.98,49.27,NSI010014065,p. 255
-1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),238,4168,1278.98,49.27,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Гориво,Fuel,238,4168,1278.98,49.27,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Осветление,Lighting,58,4168,1278.98,49.27,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Мебели,Furniture,103,4168,1278.98,49.27,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Кюстендил,Kyustendil,Clothing_Housing_Other,Кухненски прибори,Kitchenware,2,4168,1278.98,49.27,NSI010014065,p. 255
@@ -519,7 +519,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Обуща,Footwear,167,5125,1499.78,48.93,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,91,5125,1499.78,48.93,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Наем,Rent,215,5125,1499.78,48.93,NSI010014065,p. 255
-1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),367,5125,1499.78,48.93,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Гориво,Fuel,367,5125,1499.78,48.93,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Осветление,Lighting,64,5125,1499.78,48.93,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Мебели,Furniture,61,5125,1499.78,48.93,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Пловдив,Plovdiv,Clothing_Housing_Other,Кухненски прибори,Kitchenware,1,5125,1499.78,48.93,NSI010014065,p. 255
@@ -596,7 +596,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Обуща,Footwear,154,3842,1219.29,50.54,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,69,3842,1219.29,50.54,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Наем,Rent,109,3842,1219.29,50.54,NSI010014065,p. 255
-1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),252,3842,1219.29,50.54,NSI010014065,p. 255
+1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Гориво,Fuel,252,3842,1219.29,50.54,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Осветление,Lighting,62,3842,1219.29,50.54,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Мебели,Furniture,9,3842,1219.29,50.54,NSI010014065,p. 255
 1925,March,Okrug_or_Territory,Окръг Плевен,Pleven,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,3842,1219.29,50.54,NSI010014065,p. 255
@@ -673,7 +673,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Обуща,Footwear,235,4675,1440.63,46.74,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,53,4675,1440.63,46.74,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Наем,Rent,189,4675,1440.63,46.74,NSI010014065,p. 256
-1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),304,4675,1440.63,46.74,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Гориво,Fuel,304,4675,1440.63,46.74,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Осветление,Lighting,75,4675,1440.63,46.74,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Мебели,Furniture,17,4675,1440.63,46.74,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Русе,Ruse,Clothing_Housing_Other,Кухненски прибори,Kitchenware,10,4675,1440.63,46.74,NSI010014065,p. 256
@@ -750,7 +750,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Обуща,Footwear,113,3481,1096.94,59.96,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Поправки на обуща,Shoe repairs,84,3481,1096.94,59.96,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Наем,Rent,26,3481,1096.94,59.96,NSI010014065,p. 256
-1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Гориво,Fuel (heating/cooking),141,3481,1096.94,59.96,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Гориво,Fuel,141,3481,1096.94,59.96,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Осветление,Lighting,28,3481,1096.94,59.96,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Мебели,Furniture,48,3481,1096.94,59.96,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг София (без гр. София),Sofia Okrug (excl. Sofia City),Clothing_Housing_Other,Кухненски прибори,Kitchenware,10,3481,1096.94,59.96,NSI010014065,p. 256
@@ -827,7 +827,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Обуща,Footwear,128,4230,1282.92,49.11,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,63,4230,1282.92,49.11,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Наем,Rent,95,4230,1282.92,49.11,NSI010014065,p. 256
-1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),308,4230,1282.92,49.11,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Гориво,Fuel,308,4230,1282.92,49.11,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Осветление,Lighting,59,4230,1282.92,49.11,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Мебели,Furniture,90,4230,1282.92,49.11,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Стара Загора,Stara Zagora,Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4230,1282.92,49.11,NSI010014065,p. 256
@@ -904,7 +904,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Обуща,Footwear,126,4149,1252.45,51.58,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,80,4149,1252.45,51.58,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Наем,Rent,125,4149,1252.45,51.58,NSI010014065,p. 256
-1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),336,4149,1252.45,51.58,NSI010014065,p. 256
+1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Гориво,Fuel,336,4149,1252.45,51.58,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Осветление,Lighting,69,4149,1252.45,51.58,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Мебели,Furniture,34,4149,1252.45,51.58,NSI010014065,p. 256
 1925,March,Okrug_or_Territory,Окръг Търново,Tarnovo,Clothing_Housing_Other,Кухненски прибори,Kitchenware,12,4149,1252.45,51.58,NSI010014065,p. 256
@@ -981,7 +981,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Обуща,Footwear,135,4124,1287.15,51.38,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,47,4124,1287.15,51.38,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Наем,Rent,105,4124,1287.15,51.38,NSI010014065,p. 257
-1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),331,4124,1287.15,51.38,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Гориво,Fuel,331,4124,1287.15,51.38,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Осветление,Lighting,54,4124,1287.15,51.38,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Мебели,Furniture,35,4124,1287.15,51.38,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Хасково,Haskovo,Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4124,1287.15,51.38,NSI010014065,p. 257
@@ -1058,7 +1058,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Обуща,Footwear,212,3855,1177.92,51.50,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,50,3855,1177.92,51.50,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Наем,Rent,92,3855,1177.92,51.50,NSI010014065,p. 257
-1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),234,3855,1177.92,51.50,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Гориво,Fuel,234,3855,1177.92,51.50,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Осветление,Lighting,44,3855,1177.92,51.50,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Мебели,Furniture,15,3855,1177.92,51.50,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,Окръг Шумен,Shumen,Clothing_Housing_Other,Кухненски прибори,Kitchenware,0,3855,1177.92,51.50,NSI010014065,p. 257
@@ -1135,7 +1135,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Обуща,Footwear,132,4551,1573.28,51.84,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Поправки на обуща,Shoe repairs,78,4551,1573.28,51.84,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Наем,Rent,155,4551,1573.28,51.84,NSI010014065,p. 257
-1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Гориво,Fuel (heating/cooking),312,4551,1573.28,51.84,NSI010014065,p. 257
+1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Гориво,Fuel,312,4551,1573.28,51.84,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Осветление,Lighting,57,4551,1573.28,51.84,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Мебели,Furniture,50,4551,1573.28,51.84,NSI010014065,p. 257
 1925,March,Okrug_or_Territory,"Новите земи (Петрички, Пашмаклийски, Мъстанлийски)","New Territories (Petrich, Pashmakli, Mastanli)",Clothing_Housing_Other,Кухненски прибори,Kitchenware,5,4551,1573.28,51.84,NSI010014065,p. 257
@@ -1212,7 +1212,7 @@ year,month,region_level,region_bg,region_en,category_group,item_bg,item_en,month
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Обуща,Footwear,181,4524,1371.57,49.37,NSI010014065,p. 257
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Поправки на обуща,Shoe repairs,69,4524,1371.57,49.37,NSI010014065,p. 257
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Наем,Rent,180,4524,1371.57,49.37,NSI010014065,p. 257
-1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Гориво,Fuel (heating/cooking),318,4524,1371.57,49.37,NSI010014065,p. 257
+1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Гориво,Fuel,318,4524,1371.57,49.37,NSI010014065,p. 257
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Осветление,Lighting,62,4524,1371.57,49.37,NSI010014065,p. 257
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Мебели,Furniture,40,4524,1371.57,49.37,NSI010014065,p. 257
 1925,March,Kingdom_Total,Изобщо за Царството,Kingdom Total,Clothing_Housing_Other,Кухненски прибори,Kitchenware,6,4524,1371.57,49.37,NSI010014065,p. 257

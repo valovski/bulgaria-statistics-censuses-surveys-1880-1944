@@ -1,4 +1,4 @@
-year,divorces_urban,divorces_rural,divorces_total,prior_bachelor_maiden,prior_bachelor_widow,prior_widower_maiden,prior_widower_widow,children_0,children_1,children_2,children_3,children_4,children_5,children_over5,children_unknown,source_note,source_ref
+year,orthodox_divorces_urban,orthodox_divorces_rural,orthodox_divorces_total,prior_bachelor_maiden,prior_bachelor_widow,prior_widower_maiden,prior_widower_widow,children_0,children_1,children_2,children_3,children_4,children_5,children_over5,children_unknown,source_note,source_ref
 1886,125,136,261,226,6,7,22,111,54,24,0,2,1,1,68,Orthodox Bulgarian population only (diocesan ecclesiastical court decisions).,NSI010000270_pIV_pdf004
 1887,105,99,204,170,4,10,20,63,36,18,8,2,3,0,74,Orthodox Bulgarian population only (diocesan ecclesiastical court decisions).,NSI010000270_pIV_pdf004
 1888,119,115,234,194,10,6,24,104,36,24,10,2,0,1,57,Orthodox Bulgarian population only (diocesan ecclesiastical court decisions).,NSI010000270_pIV_pdf004

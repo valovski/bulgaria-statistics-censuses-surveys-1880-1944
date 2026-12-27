@@ -98,8 +98,8 @@ def build_national_owid():
         by_year[yr]["exports_share_belgium_pct"] = pct(ival(r, "exports_belgium_leva"), exp)
 
     for r in load_dicts("01_national_time_series/tables/demography_01_orthodox_divorces_1886_1900.csv"):
-        yr, tot = int(r["year"]), ival(r, "divorces_total")
-        by_year[yr]["orthodox_divorces_urban_share_pct"] = pct(ival(r, "divorces_urban"), tot)
+        yr, tot = int(r["year"]), ival(r, "orthodox_divorces_total")
+        by_year[yr]["orthodox_divorces_urban_share_pct"] = pct(ival(r, "orthodox_divorces_urban"), tot)
         by_year[yr]["orthodox_divorces_childless_share_pct"] = pct(ival(r, "children_0"), tot)
 
     for r in load_dicts("01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv"):
@@ -152,7 +152,7 @@ def build_national_owid():
 
     for r in load_dicts("01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"):
         yr, tot = int(r["year"]), ival(r, "deaths_total")
-        tb = ival(r, "deaths_tb_respiratory") + ival(r, "deaths_tb_other")
+        tb = ival(r, "deaths_tb_respiratory") + ival(r, "deaths_tb_meninges_and_other")
         inf = sum(ival(r, c) for c in [
             "deaths_typhoid_paratyphoid", "deaths_typhus_exanthematic", "deaths_malaria",
             "deaths_measles", "deaths_scarlet_fever", "deaths_whooping_cough",
@@ -166,7 +166,7 @@ def build_national_owid():
 
     for r in load_dicts("01_national_time_series/tables/economy_02_industry_output_1939_1944.csv"):
         yr = int(r["year"])
-        by_year[yr]["industry_mining_employment_share_pct"] = pct(ival(r, "mining_employed_total"), ival(r, "total_employed_calc"))
+        by_year[yr]["industry_mining_employment_share_pct"] = pct(ival(r, "mines_quarries_salt_employed_total"), ival(r, "total_employed_calc"))
         by_year[yr]["industry_manuf_workers_per_estab"] = round(ival(r, "manuf_workers_n") / ival(r, "manuf_estab_reporting"), 1)
         by_year[yr]["industry_manuf_elec_hp_share_pct"] = pct(ival(r, "manuf_hp_electric"), ival(r, "manuf_hp_primary") + ival(r, "manuf_hp_electric"))
 
@@ -316,8 +316,8 @@ def build_metadata():
         ("exports_share_uk_pct", "indicators_national_owid.csv", "100 * exports_uk_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to United Kingdom (1886-1905)."),
         ("exports_share_germany_pct", "indicators_national_owid.csv", "100 * exports_germany_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to Germany (1886-1905)."),
         ("exports_share_belgium_pct", "indicators_national_owid.csv", "100 * exports_belgium_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to Belgium (1886-1905)."),
-        ("orthodox_divorces_urban_share_pct", "indicators_national_owid.csv", "100 * divorces_urban / divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Urban share of Bulgarian Orthodox divorces (1886-1900)."),
-        ("orthodox_divorces_childless_share_pct", "indicators_national_owid.csv", "100 * children_0 / divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Childless share of Bulgarian Orthodox divorces (1886-1900)."),
+        ("orthodox_divorces_urban_share_pct", "indicators_national_owid.csv", "100 * orthodox_divorces_urban / orthodox_divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Urban share of Bulgarian Orthodox divorces (1886-1900)."),
+        ("orthodox_divorces_childless_share_pct", "indicators_national_owid.csv", "100 * children_0 / orthodox_divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Childless share of Bulgarian Orthodox divorces (1886-1900)."),
         ("emigrants_female_share_pct", "indicators_national_owid.csv", "100 * emigrants_female / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Female share of recorded emigrants (1893-1902)."),
         ("emigrants_muslim_share_pct", "indicators_national_owid.csv", "100 * rel_muslim / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Muslim share of recorded emigrants (1893-1902)."),
         ("emigrants_dest_ottoman_turkey_pct", "indicators_national_owid.csv", "100 * (dest_turkey_male + dest_turkey_female) / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Ottoman Empire destination share among emigrants (1893-1902)."),
@@ -330,12 +330,12 @@ def build_metadata():
         ("election_enp_votes", "indicators_national_owid.csv", "1 / sum(vote_share_i^2)", "index", "politics_01_elections_national_parties_1908_1923.csv", "Laakso-Taagepera Effective Number of Electoral Parties (1908-1923)."),
         ("election_bzns_vote_share_pct", "indicators_national_owid.csv", "100 * votes_BZNS / votes_total", "%", "politics_01_elections_national_parties_1908_1923.csv", "BZNS national regular vote share (1908-1923)."),
         ("election_communist_vote_share_pct", "indicators_national_owid.csv", "100 * votes_COMM / votes_total", "%", "politics_01_elections_national_parties_1908_1923.csv", "Narrow Socialist / Communist national regular vote share (1908-1923)."),
-        ("urban_deaths_tb_share_pct", "indicators_national_owid.csv", "100 * (deaths_tb_respiratory + deaths_tb_other) / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "Tuberculosis proportional mortality (% of urban deaths, 1927-1944)."),
+        ("urban_deaths_tb_share_pct", "indicators_national_owid.csv", "100 * (deaths_tb_respiratory + deaths_tb_meninges_and_other) / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "Tuberculosis proportional mortality (% of urban deaths, 1927-1944)."),
         ("urban_deaths_all_infectious_share_pct", "indicators_national_owid.csv", "100 * sum(infectious_deaths) / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "All infectious/parasitic proportional mortality (% of urban deaths, 1927-1944)."),
         ("urban_deaths_cancer_share_pct", "indicators_national_owid.csv", "100 * deaths_cancer_malignant / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "Cancer proportional mortality (% of urban deaths, 1927-1944)."),
         ("urban_deaths_heart_disease_share_pct", "indicators_national_owid.csv", "100 * deaths_heart_diseases / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "Heart disease proportional mortality (% of urban deaths, 1927-1944)."),
         ("urban_deaths_suicide_share_pct", "indicators_national_owid.csv", "100 * deaths_suicides / deaths_total", "%", "health_01_urban_causes_of_death_1927_1944.csv", "Suicide proportional mortality (% of urban deaths, 1927-1944)."),
-        ("industry_mining_employment_share_pct", "indicators_national_owid.csv", "100 * mining_employed_total / total_employed_calc", "%", "economy_02_industry_output_1939_1944.csv", "Mining share of total industrial employment (1939-1944)."),
+        ("industry_mining_employment_share_pct", "indicators_national_owid.csv", "100 * mines_quarries_salt_employed_total / total_employed_calc", "%", "economy_02_industry_output_1939_1944.csv", "Mining share of total industrial employment (1939-1944)."),
         ("industry_manuf_workers_per_estab", "indicators_national_owid.csv", "manuf_workers_n / manuf_estab_reporting", "workers/firm", "economy_02_industry_output_1939_1944.csv", "Average manufacturing workers per establishment (1939-1944)."),
         ("industry_manuf_elec_hp_share_pct", "indicators_national_owid.csv", "100 * manuf_hp_electric / (manuf_hp_primary + manuf_hp_electric)", "%", "economy_02_industry_output_1939_1944.csv", "Industrial electrification share of installed HP (1939-1944)."),
         # 12-Okruzi Census Panel (8)
