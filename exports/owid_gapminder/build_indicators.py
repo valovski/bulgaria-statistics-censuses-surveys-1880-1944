@@ -39,6 +39,48 @@ def pct(num, den):
     return round(100.0 * num / den, 2) if den > 0 else ""
 
 
+READABLE_TITLES = {
+    "trade_export_import_coverage_pct": "Trade export-to-import coverage (%)",
+    "imports_share_austria_hungary_pct": "Imports share: Austria-Hungary (%)",
+    "imports_share_uk_pct": "Imports share: United Kingdom (%)",
+    "imports_share_germany_pct": "Imports share: Germany (%)",
+    "imports_share_ottoman_turkey_pct": "Imports share: Ottoman Turkey (%)",
+    "exports_share_ottoman_turkey_pct": "Exports share: Ottoman Turkey (%)",
+    "exports_share_uk_pct": "Exports share: United Kingdom (%)",
+    "exports_share_germany_pct": "Exports share: Germany (%)",
+    "exports_share_belgium_pct": "Exports share: Belgium (%)",
+    "orthodox_divorces_urban_share_pct": "Orthodox divorces: urban share (%)",
+    "orthodox_divorces_childless_share_pct": "Orthodox divorces: childless share (%)",
+    "emigrants_female_share_pct": "Emigrants: female share (%)",
+    "emigrants_muslim_share_pct": "Emigrants: Muslim share (%)",
+    "emigrants_dest_ottoman_turkey_pct": "Emigrants: Ottoman Turkey destination share (%)",
+    "conscripts_literacy_all_pct": "Conscripts literacy: all nationalities (%)",
+    "conscripts_literacy_bulgarians_pct": "Conscripts literacy: ethnic Bulgarians (%)",
+    "conscripts_military_fit_pct": "Conscripts declared fit for military service (%)",
+    "conscripts_mean_height_cm": "Conscripts mean height (cm)",
+    "conscripts_married_fit_pct": "Fit conscripts already married (%)",
+    "conscripts_agriculture_fit_pct": "Fit conscripts in agriculture (%)",
+    "election_enp_votes": "Effective number of electoral parties (ENP, index)",
+    "election_bzns_vote_share_pct": "BZNS vote share (%)",
+    "election_communist_vote_share_pct": "Communist / Narrow Socialist vote share (%)",
+    "urban_deaths_tb_share_pct": "Urban deaths: tuberculosis share (%)",
+    "urban_deaths_all_infectious_share_pct": "Urban deaths: all infectious diseases share (%)",
+    "urban_deaths_cancer_share_pct": "Urban deaths: cancer share (%)",
+    "urban_deaths_heart_disease_share_pct": "Urban deaths: heart disease share (%)",
+    "urban_deaths_suicide_share_pct": "Urban deaths: suicide share (%)",
+    "industry_mining_employment_share_pct": "Mining share of industrial employment (%)",
+    "industry_manuf_workers_per_estab": "Manufacturing workers per establishment (workers/firm)",
+    "industry_manuf_elec_hp_share_pct": "Electric horsepower share in manufacturing (%)",
+    "pop_total": "Total population (persons)",
+    "pop_density_per_km2": "Population density (persons/km2)",
+    "urban_share_pct": "Urban population share (%)",
+    "literacy_rate_all_pct": "Literacy rate, total (%)",
+    "literacy_rate_male_pct": "Literacy rate, male (%)",
+    "literacy_rate_female_pct": "Literacy rate, female (%)",
+    "orthodox_share_pct": "Eastern Orthodox population share (%)",
+    "muslim_share_pct": "Muslim population share (%)"
+}
+
 def build_national_owid():
     by_year = defaultdict(dict)
 
@@ -143,9 +185,10 @@ def build_national_owid():
         "industry_mining_employment_share_pct", "industry_manuf_workers_per_estab", "industry_manuf_elec_hp_share_pct",
     ]
     out_fp = os.path.join(HERE, "indicators_national_owid.csv")
+    hdr_owid = ["Entity", "Code", "Year"] + [READABLE_TITLES.get(c, c) for c in cols[3:]]
     with open(out_fp, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(cols)
+        w.writerow(hdr_owid)
         for yr in sorted(by_year.keys()):
             w.writerow(["Bulgaria", "BGR", yr] + [by_year[yr].get(c, "") for c in cols[3:]])
     print(f"Wrote {out_fp}: {len(by_year)} years x {len(cols)-3} national indicators")
@@ -165,7 +208,7 @@ def build_regional_gapminder_panels():
             pct(ival(r, "orthodox_male") + ival(r, "orthodox_female"), pop),
             pct(ival(r, "muslim_male") + ival(r, "muslim_female"), pop),
         ])
-    cols12 = ["region", "year", "pop_total", "pop_density_per_km2", "urban_share_pct", "literacy_rate_all_pct", "literacy_rate_male_pct", "literacy_rate_female_pct", "orthodox_share_pct", "muslim_share_pct"]
+    cols12 = ["region", "time"] + [READABLE_TITLES[c] for c in ["pop_total", "pop_density_per_km2", "urban_share_pct", "literacy_rate_all_pct", "literacy_rate_male_pct", "literacy_rate_female_pct", "orthodox_share_pct", "muslim_share_pct"]]
     fp12 = os.path.join(HERE, "gapminder_12_okruzi_census_panel_1887_1900.csv")
     with open(fp12, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
@@ -187,13 +230,13 @@ def build_regional_gapminder_panels():
         enp = round(1.0 / sum(s * s for s in shares), 2) if shares else ""
         bzns_p = pct(sum(ival(x, "votes") for x in grp if x["party_code"] == "BZNS"), tv)
         comm_p = pct(sum(ival(x, "votes") for x in grp if x["party_code"] == "COMM"), tv)
-        rows_el.append([oen, yr, asm, enp, bzns_p, comm_p])
+        rows_el.append([oen, yr, enp, bzns_p, comm_p])
         if yr == 1923:
             elec_1923_map[oen] = (enp, bzns_p, comm_p)
     fp_el = os.path.join(HERE, "gapminder_16_okruzi_elections_panel_1914_1923.csv")
     with open(fp_el, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["region", "year", "assembly", "election_enp_votes", "election_bzns_vote_share_pct", "election_communist_vote_share_pct"])
+        w.writerow(["region", "time", READABLE_TITLES["election_enp_votes"], READABLE_TITLES["election_bzns_vote_share_pct"], READABLE_TITLES["election_communist_vote_share_pct"]])
         w.writerows(sorted(rows_el, key=lambda x: (x[0], x[1])))
     print(f"Wrote {fp_el}: {len(rows_el)} rows x 3 indicators (0% dead pairs)")
 
@@ -330,8 +373,8 @@ def build_metadata():
     out_fp = os.path.join(HERE, "indicators_metadata.csv")
     with open(out_fp, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["indicator", "output_file", "formula", "unit", "source_csv", "methodological_note"])
-        w.writerows(meta)
+        w.writerow(["indicator", "readable_title", "output_file", "formula", "unit", "source_csv", "methodological_note"])
+        w.writerows([(m[0], READABLE_TITLES.get(m[0], m[0]), *m[1:]) for m in meta])
     print(f"Wrote {out_fp}: {len(meta)} exact 1:1 indicator definitions (zero wildcards)")
 
 

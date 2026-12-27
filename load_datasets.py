@@ -41,8 +41,21 @@ def load_owid_national() -> pd.DataFrame:
     return pd.read_csv(os.path.join(OWID_DIR, "indicators_national_owid.csv"), na_values=[""], keep_default_na=False)
 
 
+def load_gapminder_12_okruzi_census() -> pd.DataFrame:
+    return pd.read_csv(os.path.join(OWID_DIR, "gapminder_12_okruzi_census_panel_1887_1900.csv"), na_values=[""], keep_default_na=False)
+
+
+def load_gapminder_16_okruzi_elections() -> pd.DataFrame:
+    return pd.read_csv(os.path.join(OWID_DIR, "gapminder_16_okruzi_elections_panel_1914_1923.csv"), na_values=[""], keep_default_na=False)
+
+
+def load_gapminder_16_okruzi_profile() -> pd.DataFrame:
+    return pd.read_csv(os.path.join(OWID_DIR, "indicators_16_okruzi_interwar_profile_1923_1926.csv"), na_values=[""], keep_default_na=False)
+
+
 def load_gapminder_regional() -> pd.DataFrame:
-    return pd.read_csv(os.path.join(OWID_DIR, "indicators_regional_gapminder.csv"), na_values=[""], keep_default_na=False)
+    """Backwards-compatible alias returning the longitudinal 12-Okruzi census panel."""
+    return load_gapminder_12_okruzi_census()
 
 
 if __name__ == "__main__":

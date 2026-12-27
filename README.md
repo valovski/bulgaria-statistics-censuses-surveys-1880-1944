@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501203.svg)](https://doi.org/10.5281/zenodo.25501203) [![Verify Datasets](https://github.com/valovski/bulgaria-statistics-censuses-surveys-1880-1944/actions/workflows/verify.yml/badge.svg)](https://github.com/valovski/bulgaria-statistics-censuses-surveys-1880-1944/actions/workflows/verify.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-> **Alpha Pre-Release (`v0.9.0-alpha`) & AI-Assistance Disclosure:** All `27` primary CSV tables (`61` NSI statistical publications) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (December 2026) and passed **`3,308` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`1,948` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, and underwent a front-to-back archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Important pre-release notice:** (1) All English and Bulgarian documentation (`README.md`, `METHODOLOGY_EN.md`, `МЕТОДОЛОГИЯ.md`, `CODEBOOK.md`, `PROVENANCE_AND_EXCLUSIONS.md`) was initially drafted with AI assistance and has **not yet** been manually rewritten by the curator; (2) the curator's **stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI)** on independent non-summing numeric cells is **pending**. Accordingly, this release is published transparently as **`v0.9.0-alpha`**: researchers using it should cite this exact pre-release version (`v0.9.0-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
+> **[Българска версия / Bulgarian Overview (`README_BG.md`)](README_BG.md)** · **[Пълна методология на български (`METHODOLOGY_BG.md`)](datasets/METHODOLOGY_BG.md)**
+
+> **Alpha Pre-Release (`v0.9.1-alpha`) & AI-Assistance Disclosure:** All `27` primary CSV tables (`61` NSI statistical publications) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (Google Gemini via Google Antigravity; full component-level AI transparency matrix in `datasets/METHODOLOGY_EN.md`) (December 2026) and passed **`3,308` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`2,700+` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, and underwent a front-to-back archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Important pre-release notice:** (1) All English and Bulgarian documentation (`README.md`, `METHODOLOGY_EN.md`, `datasets/METHODOLOGY_BG.md`, `CODEBOOK.md`, `PROVENANCE_AND_EXCLUSIONS.md`) was initially drafted with AI assistance and has **not yet** been manually rewritten by the curator; (2) the curator's **stratified blind visual audit (`n = 150` / DOI (`450` pooled), `seed = 2026`, exact Clopper–Pearson 95% CI)** on independent non-summing numeric cells is **pending**. Accordingly, this release is published transparently as **`v0.9.1-alpha`**: researchers using it should cite this exact pre-release version (`v0.9.1-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
 
 A structured statistical dataset collection extracted visually (**0% raw OCR for numeric cells**) from **61 original censuses, special surveys, and thematic statistical publications** published by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria (`1880–1944`; NSI Digital Library, `statlib.nsi.bg`).
 
@@ -20,7 +22,7 @@ Designed as **DOI #2** of the three-part *Bulgarian Statistical Dataset Collecti
 | **Primary Source Thematic Statistical Publications** | **61** official NSI volumes indexed in [`catalog.csv`](catalog.csv) with direct `statlib.nsi.bg` links |
 | **Deterministic Verification** | **`3,308` automated checks passing (`0` errors)** in [`datasets/verify_all.py`](datasets/verify_all.py) |
 | **Confirmed Source Quirks** | **17** original NSI printing/addition typos preserved diplomatically & flagged `[QUIRK]` |
-| **Distribution Formats** | Primary CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v0.9.0-alpha`) |
+| **Distribution Formats** | Primary CSV · 3 multi-sheet Excel `.xlsx` · 27 DDI-labeled SPSS `.sav` · OWID/Gapminder derived indicators · Frictionless `datapackage.json` (`v0.9.1-alpha`) |
 | **License** | **CC BY 4.0** (curated datasets, schemas, scripts & docs; original NSI volumes remain public domain under Bulgarian Copyright Act Art. 4) |
 
 ---
@@ -67,8 +69,8 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 ## Derived OWID / Gapminder Exports (`exports/owid_gapminder/`)
 
 To preserve 100% diplomatic fidelity in `datasets/` while providing plug-and-play normalized indicators for visualization and cross-regional comparison, [`exports/owid_gapminder/build_indicators.py`](exports/owid_gapminder/build_indicators.py) deterministically computes:
-- `indicators_national_owid.csv` — `44` years × `31` inflation- and denominator-safe indicators (`Bulgaria`, `BGR`)
-- `indicators_regional_gapminder.csv` — `112` `(region, year)` regional bubble-chart rows (`1887–1926`)
+- `indicators_national_owid.csv` — `48` years × `31` inflation- and denominator-safe indicators (strict OWID `Entity,Code,Year` format)
+- `gapminder_12_okruzi_census_panel_1887_1900.csv` & `gapminder_16_okruzi_elections_panel_1914_1923.csv` — Gapminder regional panels (`region, time`, human-readable titles)
 - `indicators_cooperatives_survival_1890_1942.csv` — `132` 52-year cooperative survival rows by sector & foundation cohort
 - `indicators_metadata.csv` — exact formulas, denominators, units & boundary/regime caveats
 
@@ -102,14 +104,14 @@ gap <- load_gapminder_regional()
 
 ## Documentation & Format Guides
 
-- **Methodological & Archival Docs:** [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (English) · [`МЕТОДОЛОГИЯ.md`](МЕТОДОЛОГИЯ.md) (Български) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`datasets/audit/README.md`](datasets/audit/README.md)
+- **Methodological & Archival Docs:** [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (English) · [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md) (Български) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`datasets/ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`datasets/audit/README.md`](datasets/audit/README.md)
 - **Software & Format User Guides:** [`datasets/README_SPSS.md`](datasets/README_SPSS.md) (weighting, panel-filter rules & DDI labels across all 27 `.sav` files) · [`datasets/README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md) (CSV, 3 Excel workbooks, R, Python & Frictionless) · [`exports/owid_gapminder/README_GAPMINDER.md`](exports/owid_gapminder/README_GAPMINDER.md) · [`datasets/spss_excel_format_manifest.csv`](datasets/spss_excel_format_manifest.csv)
 
 ---
 
 ## Citation
 
-> Valovski, V. (2026). *Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880–1944)* (0.9.0-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501203  
+> Valovski, V. (2026). *Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (1880–1944)* (0.9.1-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501203  
 > **Zenodo Community (all 3 collections):** https://zenodo.org/communities/bulgaria-statistics
 
 ---

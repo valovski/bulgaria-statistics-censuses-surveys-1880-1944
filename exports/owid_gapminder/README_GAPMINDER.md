@@ -1,15 +1,12 @@
-# OWID & Gapminder Derived Indicators Guide (`exports/owid_gapminder/`)
+# OWID & Gapminder Visualization Exports (DOI #2, 1880–1944)
 
-> **Temporal Honesty & 100%-Mixability Policy:** Static cross-sectional observations are **never** cloned onto other years, and non-overlapping regional eras are **never** stacked into one sparse file. Every regional file below has **0% dead indicator pairs** — every indicator can be plotted directly against every other indicator in Gapminder Tools Offline, OWID Grapher, R, or Python.
+All files in this directory are derived deterministically from the primary tables in `../../datasets/` (`0` imputation, `0` duplicate entity–time rows):
 
-## Files in This Directory
-
-| File | Granularity | Rows | Description |
-| :--- | :--- | ---: | :--- |
-| [`indicators_national_owid.csv`](indicators_national_owid.csv) | `entity, code, year` (`Bulgaria`, `BGR`) | 44 years × 31 indicators | Native OWID / Gapminder national time series: bilateral trade shares (`1886–1905`), Orthodox divorce shares (`1886–1900`), emigration shares (`1893–1902`), conscript literacy, fitness, **mean height (cm), early-marriage % & agrarian share % across 14 cohorts (`1897–1911`)**, parliamentary vote shares & `ENP` (`1908–1923`), urban proportional mortality `%` (`1927–1944`), wartime industrial electrification & mining employment (`1939–1944`). |
-| [`gapminder_12_okruzi_census_panel_1887_1900.csv`](gapminder_12_okruzi_census_panel_1887_1900.csv) | `region, year` (`12` harmonized Okruzi) | 36 rows × 8 indicators | **True longitudinal Gapminder bubble panel (`1887, 1892, 1900`):** population, density, urban `%`, literacy `%` (All/M/F), Orthodox & Muslim `%` — **8/8 indicators 100% populated on every year**. |
-| [`gapminder_16_okruzi_elections_panel_1914_1923.csv`](gapminder_16_okruzi_elections_panel_1914_1923.csv) | `region, year, assembly` (`14–16` Okruzi) | 60 rows × 3 indicators | **True longitudinal PR election panel (`1914, 1919, 1920, Apr 1923`):** Laakso–Taagepera `ENP`, BZNS `%`, Communist Party `%` — **3/3 indicators 100% populated on every election**. |
-| [`indicators_16_okruzi_interwar_profile_1923_1926.csv`](indicators_16_okruzi_interwar_profile_1923_1926.csv) | `region, year` (`16` interwar Okruzi, `year = 1926`) | 16 rows × 13 indicators | **Explicit interwar cross-sectional bubble matrix (`1923–1926`):** unites `1926` farm size, rented land `%`, iron-plow share `%`, tractors/threshers/harvesters/dikani per 1,000 farms + `1925` Engel food share `%` & spending/CU + `1923` Apr election `ENP`, BZNS `%`, Communist `%` (exact year in every column name — **100% mixable**!). |
-| [`indicators_cooperatives_survival_1890_1942.csv`](indicators_cooperatives_survival_1890_1942.csv) | `foundation_cohort, sector_en, settlement_type` | 132 rows × 3 indicators | 52-year institutional survival curves of `7,353` Bulgarian cooperative societies (`1890–1942`) by sector and urban/rural status. |
-| [`indicators_metadata.csv`](indicators_metadata.csv) | 1 row = 1 indicator (exact 1:1 join) | 58 definitions | Exact mathematical formula, unit, primary source CSV, and historical/boundary caveat for every single derived indicator column across all 5 CSVs (zero wildcards). |
-| [`build_indicators.py`](build_indicators.py) | Zero-dependency Python 3 | — | Run `python exports/owid_gapminder/build_indicators.py` from repo root to deterministically regenerate all 6 CSVs from `datasets/`. |
+| File | Target Software / Format | Entities × Time | Notes |
+| :--- | :--- | :--- | :--- |
+| `indicators_national_owid.csv` | **Our World in Data (OWID Grapher)** (`Entity, Code, Year`) | Bulgaria (`BGR`), `1880–1944` | `31` human-readable indicators with explicit units |
+| `gapminder_12_okruzi_census_panel_1887_1900.csv` | **Gapminder Offline** (`region, time`) | `12` Principality Okruzi, `1887–1900` | `8` demographic/literacy indicators |
+| `gapminder_16_okruzi_elections_panel_1914_1923.csv` | **Gapminder Offline** (`region, time`) | `16` Kingdom Okruzi, `1914–1923` | `3` electoral-competition indicators (pure numeric, stray text columns removed) |
+| `indicators_16_okruzi_interwar_profile_1923_1926.csv` | **Static regional profile** (`region, year`) | `16` Okruzi cross-section (`1923–1926`) | Suitable for static scatter/bubble comparison |
+| `indicators_cooperatives_survival_1890_1942.csv` | **Derived analytical cohort table** *(not direct Gapminder/OWID import)* | Foundation cohorts × sector × settlement | Cohort survival analysis (`coops_founded`, `coops_active_1942`, survival rate) |
+| `indicators_metadata.csv` | **Indicator dictionary** | `58` rows | Maps original indicator code → readable title, exact formula, unit, and source CSV |

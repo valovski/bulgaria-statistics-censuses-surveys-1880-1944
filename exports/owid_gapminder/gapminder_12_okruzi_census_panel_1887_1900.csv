@@ -1,4 +1,4 @@
-region,year,pop_total,pop_density_per_km2,urban_share_pct,literacy_rate_all_pct,literacy_rate_male_pct,literacy_rate_female_pct,orthodox_share_pct,muslim_share_pct
+region,time,Total population (persons),Population density (persons/km2),Urban population share (%),"Literacy rate, total (%)","Literacy rate, male (%)","Literacy rate, female (%)",Eastern Orthodox population share (%),Muslim population share (%)
 Burgas,1887,264570,22.31,26.12,12.71,19.41,5.84,78.55,20.24
 Burgas,1892,279344,23.56,27.94,17.32,25.7,8.49,82.54,15.99
 Burgas,1900,312463,26.35,27.27,25.48,36.92,13.4,84.06,14.21

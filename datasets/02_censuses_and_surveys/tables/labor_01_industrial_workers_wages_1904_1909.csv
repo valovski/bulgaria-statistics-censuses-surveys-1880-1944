@@ -49,8 +49,8 @@ C_daily_wage_bracket_distribution,1909,Private,0.75-0.99 lv,0.75-0.99 lv,0.75-0.
 C_daily_wage_bracket_distribution,1909,State,0.75-0.99 lv,0.75-0.99 lv,0.75-0.99 lv,,,,1,0,1,0,0,1,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
 C_daily_wage_bracket_distribution,1909,Private,1.00-1.49 lv,1.00-1.49 lv,1.00-1.49 lv,,,,1080,1133,2213,215,229,865,904,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
 C_daily_wage_bracket_distribution,1909,State,1.00-1.49 lv,1.00-1.49 lv,1.00-1.49 lv,,,,248,0,248,8,0,240,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
-C_daily_wage_bracket_distribution,1909,Private,1.50+ lv (<=15),1.50+ lv (<=15),1.50+ lv (<=15),,,,33,33,66,33,33,0,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
-C_daily_wage_bracket_distribution,1909,State,1.50+ lv (<=15),1.50+ lv (<=15),1.50+ lv (<=15),,,,2,0,2,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
+C_daily_wage_bracket_distribution,1909,Private,1.50+ lv (<=15),"1,50+ лв. (до 15 г.)",1.50+ lv (<=15),,,,33,33,66,33,33,0,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
+C_daily_wage_bracket_distribution,1909,State,1.50+ lv (<=15),"1,50+ лв. (до 15 г.)",1.50+ lv (<=15),,,,2,0,2,2,0,0,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
 C_daily_wage_bracket_distribution,1909,Private,1.50-1.99 lv,1.50-1.99 lv,1.50-1.99 lv,,,,1589,178,1767,0,0,1589,178,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
 C_daily_wage_bracket_distribution,1909,State,1.50-1.99 lv,1.50-1.99 lv,1.50-1.99 lv,,,,834,0,834,0,0,834,0,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25
 C_daily_wage_bracket_distribution,1909,Private,2.00-2.49 lv,2.00-2.49 lv,2.00-2.49 lv,,,,2001,35,2036,0,0,2001,35,,,,,,,,,,,,,,,,,,,,,,,,,NSI010014049,pp. 24-25

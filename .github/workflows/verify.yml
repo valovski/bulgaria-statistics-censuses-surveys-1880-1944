@@ -26,7 +26,7 @@ jobs:
       - name: Re-run OWID/Gapminder derived indicator builder
         run: python exports/owid_gapminder/build_indicators.py
 
-      - name: Verify cryptographic SHA256SUMS.txt (66 files)
+      - name: Verify cryptographic SHA256SUMS.txt
         run: sha256sum -c SHA256SUMS.txt
 
       - name: Validate Frictionless datapackage.json, catalog, exports & zero third-party scan leaks
@@ -54,7 +54,10 @@ jobs:
           assert len(glob.glob("datasets/0*/*.xlsx")) == 3
           assert os.path.exists("catalog.csv")
           assert os.path.exists("datasets/spss_excel_format_manifest.csv")
-          assert os.path.exists("МЕТОДОЛОГИЯ.md")
+          assert os.path.exists("README_BG.md")
+          assert os.path.exists("datasets/METHODOLOGY_BG.md")
+          assert os.path.exists("CHANGELOG.md")
+          assert os.path.exists("datasets/ARCHIVAL_FOOTNOTES.md")
 
           # 3. Enforce zero redistributed third-party NSI images/PDFs
           bad_ext = (".png", ".jpg", ".jpeg", ".gif", ".tif", ".tiff", ".bmp", ".pdf")
