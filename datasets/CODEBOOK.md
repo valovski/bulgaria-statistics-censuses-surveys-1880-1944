@@ -1,6 +1,6 @@
 # Codebook & Variable Dictionary (`bulgaria-statistics-censuses-surveys-1880-1944`)
 
-> **Alpha Pre-Release (`v0.9.1-alpha`) & AI-Assistance Disclosure:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with AI assistance (December 2026). All `27` primary CSVs passed deterministic verification (`verify_all.py`: `3,308` checks, `0` errors) and a full archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Pending prior to frozen `v1.0.0`:** manual curator rewrite of all prose documentation and execution of the stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI).
+> **Alpha Pre-Release (`v0.9.1-alpha`) & AI-Assistance Disclosure:** Per-table variable schemas and notes in this codebook were generated programmatically and drafted with AI assistance (December 2026). All `27` primary CSVs passed deterministic verification (`verify_all.py`: `3,308` checks, `0` errors) and a full archival preface and cell-level footnote audit across all `61` thematic statistical publications. **Pending prior to frozen `v1.0.0`:** manual curator rewrite of all prose documentation and execution of the stratified blind visual audit (`n = 150` / DOI [`450` pooled], `seed = 2026`, exact Clopper–Pearson 95% CI).
 
 ## Variable Provenance Taxonomy (`Origin` Column)
 
