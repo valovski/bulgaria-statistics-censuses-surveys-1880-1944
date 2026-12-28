@@ -25,23 +25,23 @@
 | 12 | `pop_female` | integer | `scale` | `printed_agg_rate` | Население -> Брой на жителитѣ -> жени | Population -> Nombre des habitants -> femmes | Total department population: number of inhabitants, females | — | — | 0 | `130511`, `136111`, `152041` |
 | 13 | `pop_total` | integer | `scale` | `printed_agg_rate` | Население -> Брой на жителитѣ -> всичко | Population -> Nombre des habitants -> total | Total department population: number of inhabitants, total | — | — | 0 | `264570`, `279344`, `312463` |
 | 14 | `pop_density_per_km2` | numeric | `scale` | `printed_agg_rate` | Гѫстота на населението -> На 1 □ килом. се падатъ жители | Densité de la population -> A 1 kilom. carré viennent habitants | Population density: inhabitants per 1 square kilometer | — | — | 0 | `22.31`, `23.56`, `26.35` |
-| 15 | `orthodox_male` | integer | `scale` | `printed_primary` | — | — | Eastern Orthodox population, males | — | — | 0 | `104886`, `118142`, `134656` |
-| 16 | `orthodox_female` | integer | `scale` | `printed_primary` | — | — | Eastern Orthodox population, females | — | — | 0 | `102924`, `112430`, `128014` |
-| 17 | `muslim_male` | integer | `scale` | `printed_primary` | — | — | Muslim population, males | — | — | 0 | `27519`, `23010`, `22802` |
-| 18 | `muslim_female` | integer | `scale` | `printed_primary` | — | — | Muslim population, females | — | — | 0 | `26027`, `21644`, `21601` |
-| 19 | `jewish_male` | integer | `scale` | `printed_primary` | — | — | Jewish population, males | — | — | 0 | `1012`, `1338`, `1524` |
-| 20 | `jewish_female` | integer | `scale` | `printed_primary` | — | — | Jewish population, females | — | — | 0 | `1033`, `1418`, `1609` |
-| 21 | `catholic_male` | integer | `scale` | `printed_primary` | — | — | Catholic population, males | — | — | 0 | `213`, `202`, `294` |
-| 22 | `catholic_female` | integer | `scale` | `printed_primary` | — | — | Catholic population, females | — | — | 0 | `184`, `173`, `255` |
-| 23 | `protestant_male` | integer | `scale` | `printed_primary` | — | — | Protestant population, males | — | — | 0 | `80`, `60`, `143` |
-| 24 | `protestant_female` | integer | `scale` | `printed_primary` | — | — | Protestant population, females | — | — | 0 | `71`, `55`, `114` |
-| 25 | `other_religion_male` | integer | `scale` | `printed_primary` | — | — | Other religion population, males | — | — | 0 | `349`, `481`, `1003` |
-| 26 | `other_religion_female` | integer | `scale` | `printed_primary` | — | — | Other religion population, females | — | — | 0 | `272`, `391`, `448` |
-| 27 | `literate_male` | integer | `scale` | `printed_primary` | — | — | Literate population, males | — | — | 0 | `26015`, `36814`, `59229` |
-| 28 | `literate_female` | integer | `scale` | `printed_primary` | — | — | Literate population, females | — | — | 0 | `7625`, `11557`, `20380` |
-| 29 | `illiterate_male` | integer | `scale` | `printed_primary` | — | — | Illiterate population, males | — | — | 0 | `108044`, `106419`, `101193` |
-| 30 | `illiterate_female` | integer | `scale` | `printed_primary` | — | — | Illiterate population, females | — | — | 0 | `122886`, `124554`, `131661` |
-| 31 | `literacy_rate_all_pct` | numeric | `scale` | `printed_agg_rate` | — | — | Literate share of total population (%) | — | — | 0 | `12.71`, `17.32`, `25.48` |
+| 15 | `orthodox_male` | integer | `scale` | `printed_primary` | Православни  /  Мѫже | Gr.-Orthodoxes  /  Hommes | Eastern Orthodox population, males | — | — | 0 | `104886`, `118142`, `134656` |
+| 16 | `orthodox_female` | integer | `scale` | `printed_primary` | Православни  /  Жени | Gr.-Orthodoxes  /  Femmes | Eastern Orthodox population, females | — | — | 0 | `102924`, `112430`, `128014` |
+| 17 | `muslim_male` | integer | `scale` | `printed_primary` | Мохамедани  /  Мѫже | Mahométans  /  Hommes | Muslim population, males | — | — | 0 | `27519`, `23010`, `22802` |
+| 18 | `muslim_female` | integer | `scale` | `printed_primary` | Мохамедани  /  Жени | Mahométans  /  Femmes | Muslim population, females | — | — | 0 | `26027`, `21644`, `21601` |
+| 19 | `jewish_male` | integer | `scale` | `printed_primary` | Израилтяни  /  Мѫже | Israélites  /  Hommes | Jewish population, males | — | — | 0 | `1012`, `1338`, `1524` |
+| 20 | `jewish_female` | integer | `scale` | `printed_primary` | Израилтяни  /  Жени | Israélites  /  Femmes | Jewish population, females | — | — | 0 | `1033`, `1418`, `1609` |
+| 21 | `catholic_male` | integer | `scale` | `printed_primary` | Католици  /  Мѫже | Catholiques  /  Hommes | Catholic population, males | — | — | 0 | `213`, `202`, `294` |
+| 22 | `catholic_female` | integer | `scale` | `printed_primary` | Католици  /  Жени | Catholiques  /  Femmes | Catholic population, females | — | — | 0 | `184`, `173`, `255` |
+| 23 | `protestant_male` | integer | `scale` | `printed_primary` | Протестанти  /  Мѫже | Protestants  /  Hommes | Protestant population, males | — | — | 0 | `80`, `60`, `143` |
+| 24 | `protestant_female` | integer | `scale` | `printed_primary` | Протестанти  /  Жени | Protestants  /  Femmes | Protestant population, females | — | — | 0 | `71`, `55`, `114` |
+| 25 | `other_religion_male` | integer | `scale` | `curator_derived` | Армено-Григорянци  /  Мѫже + Други  /  Мѫже + Непоказани  /  Мѫже | Arm.-Grégoriens  /  Hommes + Autres  /  Hommes + Inconnus  /  Hommes | Armenian-Gregorians, other religions, and unknown religion: males (derived sum) | **D1:** Printed Армено-Григорянци (Мѫже) + Други (Мѫже) + Непоказани (Мѫже) summed from NSI010000284 | — | 0 | `349`, `481`, `1003` |
+| 26 | `other_religion_female` | integer | `scale` | `curator_derived` | Армено-Григорянци  /  Жени + Други  /  Жени + Непоказани  /  Жени | Arm.-Grégoriens  /  Femmes + Autres  /  Femmes + Inconnus  /  Femmes | Armenian-Gregorians, other religions, and unknown religion: females (derived sum) | **D1:** Printed Армено-Григорянци (Жени) + Други (Жени) + Непоказани (Жени) summed from NSI010000284 | — | 0 | `272`, `391`, `448` |
+| 27 | `literate_male` | integer | `scale` | `printed_primary` | Грамотни  /  Мѫже | Lettrés  /  Hommes | Literate population, males | — | Table title/subtitle on p. 488: „Грамотность (съ дѣцата отъ 0—6 години) — Instruction (y compris les enfants jusqu'à l'âge de 6 ans)“. | 0 | `26015`, `36814`, `59229` |
+| 28 | `literate_female` | integer | `scale` | `printed_primary` | Грамотни  /  Жени | Lettrés  /  Femmes | Literate population, females | — | Table title/subtitle on p. 488: „Грамотность (съ дѣцата отъ 0—6 години) — Instruction (y compris les enfants jusqu'à l'âge de 6 ans)“. | 0 | `7625`, `11557`, `20380` |
+| 29 | `illiterate_male` | integer | `scale` | `printed_primary` | Неграмотни  /  Мѫже | Illettrés  /  Hommes | Illiterate population, males | — | Table title/subtitle on p. 488: „Грамотность (съ дѣцата отъ 0—6 години) — Instruction (y compris les enfants jusqu'à l'âge de 6 ans)“. | 0 | `108044`, `106419`, `101193` |
+| 30 | `illiterate_female` | integer | `scale` | `printed_primary` | Неграмотни  /  Жени | Illettrés  /  Femmes | Illiterate population, females | — | Table title/subtitle on p. 488: „Грамотность (съ дѣцата отъ 0—6 години) — Instruction (y compris les enfants jusqu'à l'âge de 6 ans)“. | 0 | `122886`, `124554`, `131661` |
+| 31 | `literacy_rate_all_pct` | numeric | `scale` | `printed_agg_rate` | На 100 жители  /  Грамотни  /  Всичко | Sur 100 habitants  /  Lettrés  /  Total | Literate share of total population (%) | — | Table title/subtitle on p. 488: „Грамотность (съ дѣцата отъ 0—6 години) — Instruction (y compris les enfants jusqu'à l'âge de 6 ans)“. | 0 | `12.71`, `17.32`, `25.48` |
 | 32 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010000284` |
 | 33 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page ranges | — | — | 0 | `pp. 5-15, 304-314, 488-498` |
 
@@ -52,3 +52,5 @@ The following variables are computed deterministically by the curator rather tha
 - **`pop_rural_male` (`D1`):** pop_villages_over2000_male + pop_villages_under2000_male
 - **`pop_rural_female` (`D1`):** pop_villages_over2000_female + pop_villages_under2000_female
 - **`pop_rural_total` (`D1`):** pop_villages_over2000_total + pop_villages_under2000_total
+- **`other_religion_male` (`D1`):** Printed Армено-Григорянци (Мѫже) + Други (Мѫже) + Непоказани (Мѫже) summed from NSI010000284
+- **`other_religion_female` (`D1`):** Printed Армено-Григорянци (Жени) + Други (Жени) + Непоказани (Жени) summed from NSI010000284

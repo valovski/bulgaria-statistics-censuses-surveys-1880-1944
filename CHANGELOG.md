@@ -4,7 +4,13 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## [v0.9.1-alpha] — 2026-12-27
+## [v0.9.1-alpha] — 2026-12-28
+
+### 100% Verbatim Header Backfill, Semantic-Drift Remediation, Source-Hallucination Audit & 1:1 Doc Unification (2026-12-28)
+- **100.00% Verbatim Printed Header Coverage (`500/500` printed variables):** Completed full visual backfill across all `27` DOI #2 tables (`0` missing or placeholder BG/FR headers anywhere in `codebook_master.csv`, including `NSI010001058` pp. 18–19, `NSI010014065` p. 257, `NSI010000744` p. 17, and `NSI010000033` pp. 7–9).
+- **Semantic-Drift & `curator_derived` Remediation:** Renamed `mach_cultivators` → `mach_subsoilers` (`Окопвачи / Défonceuses`; footnote 1 places `култиваторитѣ` in `mach_other`) atomically across `economy_04_farm_tenure_machinery_1926_1934`, `economy_01_farms_machinery_16_okruzi_1926`, `.sav`, `.xlsx`, `datapackage.json`, `verify_all.py`, and codebooks; reclassified `census_01_okruzi::other_religion_male/female` (`D1`) and `politics_01_elections_okrug_votes::vote_share_pct` (`D2`, unprinted on `NSI010000744` p. 17) as `curator_derived` (100% excluded from `sample_blind_audit.py`); documented pre-PR vs. PR election column semantics in `codebook_master.csv`.
+- **Source-Citation & Hallucination Audit (`7,208` NSI IDs + `5,547` page checks):** Verified all `61/61` `catalog.csv` PDFs physically on disk (`0` missing/out-of-bounds); caught and fixed one erroneous NSI ID (`NSI010001189` → `NSI010001058`) in `METHODOLOGY_EN/BG.md`.
+- **1:1 Cross-DOI Documentation Unification:** Unified `README.md`, `README_BG.md`, `datasets/METHODOLOGY_EN.md`, and `datasets/METHODOLOGY_BG.md` across DOIs #1–#3 into an identical 10-section / 22-subsection (`1.1–10.2`) and 5-table architecture; regenerated all `27` standalone codebooks, consolidated `CODEBOOK.md`, and refreshed pure-LF `SHA256SUMS.txt`.
 
 ### Diplomatic Header Audit, Semantic-Drift Elimination & Standalone Codebooks (2026-12-27)
 - **100% Visual Printed-Header Audit (Google Gemini Hydrogen, Dec 2026):** Audited rendered header crops for all **`27` primary source tables** (`748` source columns) in DOI #2 as part of the pooled `135`-table (`2,768`-column) archive-wide visual check (pre-fix drift in DOI #2: **`28/748` columns = `3.74%`** across `5/27` tables = `18.5%`; pooled 3-DOI drift: `148/2,768` = `5.35%`).

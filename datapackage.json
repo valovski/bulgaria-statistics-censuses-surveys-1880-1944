@@ -2325,7 +2325,7 @@
             "description": "Tractors, count"
           },
           {
-            "name": "mach_cultivators",
+            "name": "mach_subsoilers",
             "type": "integer",
             "description": "Cultivators, count"
           },
@@ -2414,8 +2414,8 @@
           ""
         ]
       },
-      "bytes": 17742,
-      "hash": "sha256:8fe7d38c67018a77c745937c87d50070260148aeb6a468b50b49e77cb7240fbe"
+      "bytes": 17741,
+      "hash": "sha256:e1c8e911a4664ad159908595429ca3dd20d08149d5ebecc595cc5cb4c3f996e5"
     },
     {
       "name": "economy_05_cooperatives_1890_1942",
@@ -3653,7 +3653,7 @@
             "description": "Tractors, number"
           },
           {
-            "name": "mach_cultivators",
+            "name": "mach_subsoilers",
             "type": "integer",
             "description": "Cultivators, number"
           },
@@ -3747,8 +3747,8 @@
           ""
         ]
       },
-      "bytes": 11886,
-      "hash": "sha256:7abde0458d8868a0b11d1f54dcc3e4eeb7c542dd5e448e287a4ffa59004fb6d8"
+      "bytes": 11885,
+      "hash": "sha256:c363908911c47f12a056c6480e03a2d716e89864c0d7b87e72cbf701096574ed"
     },
     {
       "name": "education_01_ottoman_macedonia_thrace_1893_1896",

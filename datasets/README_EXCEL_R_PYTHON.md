@@ -1,4 +1,4 @@
-# CSV, Excel, R, Python & Frictionless Data Guide (`v1.0.0`)
+# CSV, Excel, R, Python & Frictionless Data Guide — DOI #2 (`v0.9.1-alpha`)
 
 This document transparently specifies every file format, encoding, missing-value representation, Excel worksheet mapping, and programmatic loading workflow in `bulgaria-statistics-censuses-surveys-1880-1944`.
 
@@ -72,7 +72,7 @@ farms_sav <- read_sav("datasets/03_regions/spss/economy_01_farms_machinery_16_ok
 
 ---
 
-## 5. Frictionless Data Package (`datapackage.json`) & Integrity (`SHA256SUMS.txt`)
+## 5. Frictionless Data Package (`datapackage.json`), Verification & Checksums (`SHA256SUMS.txt`)
 
 - [`../datapackage.json`](../datapackage.json) follows **Frictionless Data Package 1.0**, declaring exact field types (`integer`, `number`, `string`), `missingValues: [""]`, row counts, CC BY 4.0 license, and creator ORCID for all 27 primary CSVs.
 - [`../SHA256SUMS.txt`](../SHA256SUMS.txt) provides cryptographic SHA-256 checksums for every CSV, Excel workbook, SPSS `.sav`, OWID/Gapminder export, `datapackage.json`, `catalog.csv`, and `spss_excel_format_manifest.csv`.

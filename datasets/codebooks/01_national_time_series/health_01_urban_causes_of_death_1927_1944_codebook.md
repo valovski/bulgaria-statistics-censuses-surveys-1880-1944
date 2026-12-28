@@ -54,9 +54,9 @@
 | 41 | `suicides_female` | integer | `scale` | `printed_primary` | Всичко умрѣли -> ж. | Total des décédés -> f. | Deceased from suicide, females | — | — | 0 | `53`, `44`, `43` |
 | 42 | `violent_homicide_accidental_male` | integer | `scale` | `printed_primary` | Всичко умрѣли -> м. | Total des décédés -> h. | Deceased from violent deaths (homicide and accidental), males | — | — | 0 | `325`, `412`, `429` |
 | 43 | `violent_homicide_accidental_female` | integer | `scale` | `printed_primary` | Всичко умрѣли -> ж. | Total des décédés -> f. | Deceased from violent deaths (homicide and accidental), females | — | — | 0 | `128`, `120`, `136` |
-| 44 | `memo_syphilis` | integer | `scale` | `printed_primary` | — | — | Memorandum count: deaths from syphilis | — | — | 4 | `22`, `38`, `32` |
-| 45 | `memo_homicides` | integer | `scale` | `printed_primary` | — | — | Memorandum count: deaths from homicides | — | — | 4 | `125`, `168`, `162` |
-| 46 | `memo_auto_accidents` | integer | `scale` | `printed_primary` | — | — | Memorandum count: deaths from automobile accidents | — | — | 13 | `32`, `80`, `43` |
+| 44 | `memo_syphilis` | integer | `scale` | `printed_primary` | Причини на умиранията: Сифилисъ (1931–1941) / Сифилис (1942–1944)  /  Всичко  /  об. | Causes de décès: Syphilis  /  Total  /  t | Memorandum count: deaths from syphilis | — | — | 4 | `22`, `38`, `32` |
+| 45 | `memo_homicides` | integer | `scale` | `printed_primary` | Причини на умиранията: Убийство (1938) / Убийства (1940–1944)  /  Всичко  /  об. | Causes de décès: Homicide (1938–1941) / Homicides (1942–1944)  /  Total  /  t | Memorandum count: deaths from homicides | — | — | 4 | `125`, `168`, `162` |
+| 46 | `memo_auto_accidents` | integer | `scale` | `printed_primary` | Причини на умиранията: Злополуки отъ автомобили (всички шосейни моторни коли) (1940–1941) / Злополуки от автомобили (всички шосейни моторни коли) (1942–1944)  /  Всичко  /  об. | Causes de décès: Accidents d'automobiles (tous véhicules routiers à moteur)  /  Total  /  t | Memorandum count: deaths from automobile accidents | — | — | 13 | `32`, `80`, `43` |
 | 47 | `source_volume` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier and page | — | — | 0 | `NSI010000896_p125`, `NSI010000897_p127`, `NSI010000898_p127` |
 | 48 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator methodological note | — | — | 0 | `80 towns; ICD-3 1920 abridge...`, `97 towns; ICD-4 1929 abridge...`, `97 towns; ICD-5 1938 abridge...` |
 

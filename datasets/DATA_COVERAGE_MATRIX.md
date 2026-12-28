@@ -1,6 +1,6 @@
-# Data Coverage Matrix (1880–1944)
+# Data Coverage Matrix — DOI #2: Kingdom of Bulgaria Censuses & Thematic Publications (`1880–1944`, `v0.9.1-alpha`)
 
-Summary of thematic, temporal, and geographic coverage across all **27 primary datasets** in `bulgaria-statistics-censuses-surveys-1880-1944`.
+Summary of thematic, temporal, and geographic coverage across all **`27` primary CSV tables** in `bulgaria-statistics-censuses-surveys-1880-1944`. For the complete 61-volume NSI source inventory and selection/exclusion registry, see [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md).
 
 | Layer | File | Theme | Years Covered | Geographic Unit | Rows | Cols | Primary NSI Source IDs |
 | :--- | :--- | :--- | :--- | :--- | ---: | ---: | :--- |

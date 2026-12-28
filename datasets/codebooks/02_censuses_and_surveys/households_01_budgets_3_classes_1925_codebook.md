@@ -20,6 +20,6 @@
 | 7 | `category_group` | string | `nominal` | `structural_key` | — | — | Expenditure category group | — | — | 0 | `Food_Drink_Tobacco`, `Clothing_Housing_Other` |
 | 8 | `item_bg` | string | `nominal` | `structural_key` | — | — | Expenditure item in Bulgarian | — | — | 0 | `Хляб`, `Брашно`, `Макарони, фиде и др.` |
 | 9 | `item_en` | string | `nominal` | `structural_key` | — | — | Expenditure item in English | — | — | 0 | `Bread`, `Flour`, `Macaroni, vermicelli, etc.` |
-| 10 | `monthly_leva_per_household` | integer | `scale` | `printed_agg_rate` | — | — | Monthly expenditure per household in leva | — | — | 0 | `982`, `3`, `2` |
+| 10 | `monthly_leva_per_household` | integer | `scale` | `printed_agg_rate` | а) Срѣдно на домакинство  /  Домакинства, чийто месеченъ разходъ, сведенъ къмъ тоя на типово домак., достига до лева:  /  лева; а) Срѣдно на домакинство  /  Изобщо  /  лева | a) Moyenne par ménage  /  Ménages dont les dépenses mensuelles ramenées à celles d'un ménage type, se chiffrent à lévas  /  lévas; a) Moyenne par ménage  /  Tous les ménages  /  lévas | Monthly expenditure per household in leva | — | — | 0 | `982`, `3`, `2` |
 | 11 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010014065` |
 | 12 | `source_page` | string | `nominal` | `structural_key` | — | — | Source page reference | — | — | 0 | `p. 156`, `p. 190`, `p. 230` |

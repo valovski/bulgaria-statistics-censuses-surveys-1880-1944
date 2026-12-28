@@ -23,10 +23,10 @@
 | 10 | `workers_male` | integer | `scale` | `printed_primary` | Работнишки персоналъ -> всичко -> м. | — | Worker personnel, total, males | — | — | 8 | `653`, `887`, `1105` |
 | 11 | `workers_female` | integer | `scale` | `printed_primary` | Работнишки персоналъ -> всичко -> ж. | — | Worker personnel, total, females | — | — | 8 | `0`, `4`, `148` |
 | 12 | `workers_total` | integer | `scale` | `curator_derived` | Работнишки персоналъ -> всичко (м. + ж.; no both-sexes column printed on p. 3 or p. 21) | — | Worker personnel, total (both sexes, male + female) | **D1:** workers_male + workers_female | — | 0 | `653`, `891`, `1253` |
-| 13 | `workers_u15_male` | integer | `scale` | `printed_primary` | — | — | Workers under 15 years of age, males | — | — | 20 | `3`, `0`, `1` |
-| 14 | `workers_u15_female` | integer | `scale` | `printed_primary` | — | — | Workers under 15 years of age, females | — | — | 20 | `19`, `0`, `4` |
-| 15 | `workers_15p_male` | integer | `scale` | `printed_primary` | — | — | Workers 15 years of age and older, males | — | — | 20 | `268`, `730`, `19` |
-| 16 | `workers_15p_female` | integer | `scale` | `printed_primary` | — | — | Workers 15 years of age and older, females | — | — | 20 | `24`, `0`, `19` |
+| 13 | `workers_u15_male` | integer | `scale` | `printed_primary` | Работници, които работятъ дневно часа:  /  До 15 годишна възрасть вкл.  /  м.; Работници съ дневна заплата лева  /  До 15 годишна възрасть вкл.  /  м. | — | Workers under 15 years of age, males | — | — | 20 | `3`, `0`, `1` |
+| 14 | `workers_u15_female` | integer | `scale` | `printed_primary` | Работници, които работятъ дневно часа:  /  До 15 годишна възрасть вкл.  /  ж.; Работници съ дневна заплата лева  /  До 15 годишна възрасть вкл.  /  ж. | — | Workers under 15 years of age, females | — | — | 20 | `19`, `0`, `4` |
+| 15 | `workers_15p_male` | integer | `scale` | `printed_primary` | Работници, които работятъ дневно часа:  /  Отъ 15 год. възрасть нагорѣ  /  м.; Работници съ дневна заплата лева  /  Отъ 15 год. възрасть нагорѣ  /  м. | — | Workers 15 years of age and older, males | — | — | 20 | `268`, `730`, `19` |
+| 16 | `workers_15p_female` | integer | `scale` | `printed_primary` | Работници, които работятъ дневно часа:  /  Отъ 15 год. възрасть нагорѣ  /  ж.; Работници съ дневна заплата лева  /  Отъ 15 год. възрасть нагорѣ  /  ж. | — | Workers 15 years of age and older, females | — | — | 20 | `24`, `0`, `19` |
 | 17 | `literate_male` | integer | `scale` | `printed_agg_rate` | Грамотни -> Всичко -> м. | — | Literate workers, total, males | — | — | 62 | `424`, `845`, `673` |
 | 18 | `literate_female` | integer | `scale` | `printed_agg_rate` | Грамотни -> Всичко -> ж. | — | Literate workers, total, females | — | — | 62 | `0`, `3`, `78` |
 | 19 | `illiterate_male` | integer | `scale` | `printed_primary` | Неграмотни -> м. | — | Illiterate workers, males | — | — | 62 | `229`, `42`, `413` |
@@ -42,15 +42,15 @@
 | 29 | `mean_daily_wage_all_leva` | numeric | `scale` | `printed_agg_rate` | Заплата -> на работнишкия персоналъ — дневна -> Срѣдня заплата -> изобщо [лева] | — | Average daily wage of worker personnel, overall (leva) | — | — | 62 | `2.72`, `2.49`, `1.87` |
 | 30 | `annual_admin_tech_salary_bill_leva` | integer | `scale` | `printed_primary` | Заплата -> на админ. и технич. персон. — годишна -> Обща сума [лева] | — | Annual salary bill of administrative and technical personnel, total sum (leva) | — | — | 62 | `101880`, `173740`, `99390` |
 | 31 | `mean_annual_admin_tech_salary_leva` | numeric | `scale` | `printed_agg_rate` | Заплата -> на админ. и технич. персон. — годишна -> Срѣдня заплата на 1 лице [лева] | — | Average annual salary of administrative and technical personnel, per 1 person (leva) | — | — | 62 | `2996.00`, `2068.33`, `1948.82` |
-| 32 | `strikes_total` | integer | `scale` | `printed_agg_rate` | — | — | Total number of strikes | — | — | 66 | `1`, `2`, `3` |
-| 33 | `strike_days` | numeric | `scale` | `printed_primary` | — | — | Duration of strikes in days | — | — | 66 | `4.0`, `9.0`, `117.0` |
-| 34 | `strikers_total` | integer | `scale` | `printed_agg_rate` | — | — | Total number of striking workers | — | — | 66 | `250`, `14`, `200` |
-| 35 | `strikes_won_full` | integer | `scale` | `printed_primary` | — | — | Strikes won in full | — | — | 66 | `0`, `2`, `3` |
-| 36 | `strikes_won_partial` | integer | `scale` | `printed_primary` | — | — | Strikes won partially | — | — | 66 | `1`, `0`, `2` |
-| 37 | `strikes_failed` | integer | `scale` | `printed_primary` | — | — | Strikes failed/lost | — | — | 66 | `0`, `2`, `1` |
-| 38 | `lost_worker_days` | integer | `scale` | `printed_primary` | — | — | Worker-days lost due to strikes | — | — | 66 | `1200`, `68`, `18630` |
-| 39 | `lost_wages_leva` | integer | `scale` | `printed_primary` | — | — | Lost worker wages due to strikes (leva) | — | — | 66 | `5000`, `165`, `32048` |
-| 40 | `firm_loss_leva` | integer | `scale` | `printed_primary` | — | — | Firm losses due to strikes (leva) | — | — | 68 | `31459`, `1750`, `265` |
+| 32 | `strikes_total` | integer | `scale` | `printed_agg_rate` | Брой на обявенитѣ стачки  /  всичко | — | Total number of strikes | — | — | 66 | `1`, `2`, `3` |
+| 33 | `strike_days` | numeric | `scale` | `printed_primary` | Стачни дни | — | Duration of strikes in days | — | — | 66 | `4.0`, `9.0`, `117.0` |
+| 34 | `strikers_total` | integer | `scale` | `printed_agg_rate` | Брой на стачницитѣ | — | Total number of striking workers | — | — | 66 | `250`, `14`, `200` |
+| 35 | `strikes_won_full` | integer | `scale` | `printed_primary` | Изходъ на стачкитѣ  /  Брой на стачкитѣ, свършили  /  съ пъл. успѣхъ | — | Strikes won in full | — | — | 66 | `0`, `2`, `3` |
+| 36 | `strikes_won_partial` | integer | `scale` | `printed_primary` | Изходъ на стачкитѣ  /  Брой на стачкитѣ, свършили  /  съ частиченъ успѣхъ | — | Strikes won partially | — | — | 66 | `1`, `0`, `2` |
+| 37 | `strikes_failed` | integer | `scale` | `printed_primary` | Изходъ на стачкитѣ  /  Брой на стачкитѣ, свършили  /  съ неуспѣхъ | — | Strikes failed/lost | — | — | 66 | `0`, `2`, `1` |
+| 38 | `lost_worker_days` | integer | `scale` | `printed_primary` | Изгубени надници  /  Брой | — | Worker-days lost due to strikes | — | — | 66 | `1200`, `68`, `18630` |
+| 39 | `lost_wages_leva` | integer | `scale` | `printed_primary` | Изгубени надници  /  Сума  /  лева | — | Lost worker wages due to strikes (leva) | — | — | 66 | `5000`, `165`, `32048` |
+| 40 | `firm_loss_leva` | integer | `scale` | `printed_primary` | Загуба на заведенията отъ стачкитѣ  /  лева | — | Firm losses due to strikes (leva) | — | — | 68 | `31459`, `1750`, `265` |
 | 41 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010014049` |
 | 42 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page range | — | — | 0 | `pp. 2-3, 20-21`, `pp. 22-23`, `pp. 24-25` |
 

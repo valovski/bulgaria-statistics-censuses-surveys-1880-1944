@@ -391,7 +391,7 @@ def main():
     check_eq(sum(fval(r, "cultivated_area_decares") for r in t_rows), 37211854.4, "L03.3 16-Okruzi cultivated area == L02", tol=0.2)
     for mcol, exp_v in [
         ("mach_wooden_ards", 525219), ("mach_wooden_plows_trupitsi", 114759), ("mach_iron_plows", 208974),
-        ("mach_tractors", 955), ("mach_cultivators", 13689), ("mach_harrows", 29478), ("mach_rollers", 4247),
+        ("mach_tractors", 955), ("mach_subsoilers", 13689), ("mach_harrows", 29478), ("mach_rollers", 4247),
         ("mach_seeders", 1318), ("mach_mowers", 588), ("mach_hay_rakes", 302), ("mach_harvesters", 8433),
         ("mach_threshing_sledges_dikani", 266426), ("mach_trieurs", 8727), ("mach_corn_shellers", 25771),
         ("mach_cream_separators", 4098), ("mach_sprayers", 89759), ("mach_other", 1120),
