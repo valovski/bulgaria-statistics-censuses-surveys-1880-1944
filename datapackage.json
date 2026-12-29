@@ -1218,8 +1218,8 @@
           ""
         ]
       },
-      "bytes": 5422,
-      "hash": "sha256:589ec8524bf1d298535da2cca6349ffeeebfecffd0c6ca4aadc5ffc2b887a6df"
+      "bytes": 5469,
+      "hash": "sha256:45d503a26c78743e05372552c36279e53b5d0fd1378a621c0967c81b6586bdfd"
     },
     {
       "name": "politics_01_elections_national_parties_1908_1923",
@@ -3136,8 +3136,8 @@
           ""
         ]
       },
-      "bytes": 294626,
-      "hash": "sha256:09e495f331cbbdea95dcd79f449f2a0abd2b36f09b68544b7d8a67367261921b"
+      "bytes": 295013,
+      "hash": "sha256:48523553e02493c539fdb8ab37344ef45c85d8e40f061187291923b04568daaf"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
@@ -3318,8 +3318,8 @@
           ""
         ]
       },
-      "bytes": 8638,
-      "hash": "sha256:7a6258a2fd2e53f29743ef482ee41d84a9d611b1990c8c11e3c3fb2914cd6381"
+      "bytes": 8670,
+      "hash": "sha256:8c3f4bc428346e59aa2fb274cde561cd3c0d7827633d246b9e0c77d1fd7ff83a"
     },
     {
       "name": "demography_01_eastern_rumelia_okruzi_1880_1885",
@@ -4148,8 +4148,8 @@
           ""
         ]
       },
-      "bytes": 111363,
-      "hash": "sha256:3425904be68fb9926129a404f4737056ca1e512f87289d9984260218eeacfce7"
+      "bytes": 103597,
+      "hash": "sha256:b2feddeded603fc441b93edff6b5bcea021f8333c0082b68fbfee165198f3190"
     },
     {
       "name": "region_crosswalk_1880_1934",
@@ -4213,5 +4213,20 @@
       "bytes": 4024,
       "hash": "sha256:42d63f889774cb9c7b8e077743e6f42559e54fea27bd1a05abcf227dcc936bad"
     }
-  ]
+  ],
+  "id": "https://doi.org/10.5281/zenodo.25501203",
+  "created": "2026-12-27",
+  "standards": [
+    "Frictionless Data Package 1.0",
+    "DDI-Codebook 2.5",
+    "FAIR Principles",
+    "Datasheets for Datasets (Gebru et al., 2021)"
+  ],
+  "sources": [
+    {
+      "title": "NSI Digital Library: 61 official censuses, special surveys, and thematic publications (1880-1944)",
+      "path": "https://statlib.nsi.bg/bg"
+    }
+  ],
+  "total_resources": 27
 }

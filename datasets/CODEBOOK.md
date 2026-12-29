@@ -62,7 +62,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 
 ## 5. Complete 1:1 Per-Table Variable Dictionary (All 27 Primary CSVs)
 
-*(Generated deterministically from [`codebook_master.csv`](codebook_master.csv) via [`build_codebooks.py`](build_codebooks.py). Every table also has a standalone diplomatic codebook under `datasets/codebooks/<layer>/<table_stem>_codebook.md` with full source-page locations and D1–D4 derivation formulas. Zero auto-generated placeholder stubs.)*
+*(Generated deterministically from [`codebook_master.csv`](codebook_master.csv) via [`build_codebooks.py`](build_codebooks.py). Every table also has a standalone verbatim codebook under `datasets/codebooks/<layer>/<table_stem>_codebook.md` with full source-page locations and D1–D4 derivation formulas. Zero auto-generated placeholder stubs.)*
 
 ### 1. `datasets/01_national_time_series/tables/demography_01_orthodox_divorces_1886_1900.csv` (`15` rows × `18` columns)
 - **Standalone Codebook:** [`demography_01_orthodox_divorces_1886_1900_codebook.md`](codebooks/01_national_time_series/demography_01_orthodox_divorces_1886_1900_codebook.md) | **BG Title:** Таблица I. — БРАКОРАЗВОДИ МЕЖДУ БЪЛГАРСКОТО ПРАВОСЛАВНО НАСЕЛЕНИЕ. | **FR Title:** Tableau I. — Divorces entre la population orthodoxe bulgare.
