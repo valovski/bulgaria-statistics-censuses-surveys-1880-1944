@@ -38,10 +38,10 @@
 | 25 | `french_total` | integer | `scale` | `printed_primary` | Народность  /  Французи  /  Всичко | Nationalité  /  Français  /  Total | Nationality: French, total | — | — | 29 | `81`, `0`, `12` |
 | 26 | `germans_total` | integer | `scale` | `printed_primary` | Народность  /  Немци  /  Всичко | Nationalité  /  Allemands  /  Total | Nationality: Germans, total | — | — | 29 | `117`, `0`, `4` |
 | 27 | `other_nationalities_total` | integer | `scale` | `printed_primary` | Народность  /  Други народности  /  Всичко | Nationalité  /  Autres nationalités  /  Total | Other nationalities, total | — | — | 29 | `313`, `21`, `23` |
-| 28 | `bulgarian_refugees_families` | integer | `scale` | `printed_primary` | Бълг. бѣжанци  /  Числото на семействата | [not on inspected crops; continuation pages 7+] | Bulgarian refugees, families | — | — | 28 | `0`, `50`, `66` |
-| 29 | `bulgarian_refugees_male` | integer | `scale` | `printed_primary` | Бълг. бѣжанци  /  Мѫже | [not on inspected crops; continuation pages 7+] | Bulgarian refugees, male | — | — | 28 | `0`, `95`, `115` |
-| 30 | `bulgarian_refugees_female` | integer | `scale` | `printed_primary` | Бълг. бѣжанци  /  Жени | [not on inspected crops; continuation pages 7+] | Bulgarian refugees, female | — | — | 28 | `0`, `74`, `114` |
-| 31 | `greek_refugees_male` | integer | `scale` | `printed_primary` | Гърци бѣжанци  /  Мѫже | [not on inspected crops; continuation pages 7+] | Greek refugees, male | — | — | 28 | `0`, `27`, `93` |
-| 32 | `greek_refugees_female` | integer | `scale` | `printed_primary` | Гърци бѣжанци  /  Жени | [not on inspected crops; continuation pages 7+] | Greek refugees, female | — | — | 28 | `0`, `33`, `50` |
-| 33 | `source_nsi_id` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | [non imprimé — métadonnée de provenance] | NSI digital archive identifier | — | — | 0 | `NSI010000002`, `NSI010000033` |
-| 34 | `source_pages` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | [non imprimé — métadonnée de provenance] | Source page numbers | — | — | 0 | `p. 88`, `pp. 4-9` |
+| 28 | `bulgarian_refugees_families` | integer | `scale` | `printed_primary` | Българи бѣжанци  /  Числото на семействата | — | Bulgarian refugees, families | — | — | 28 | `0`, `50`, `66` |
+| 29 | `bulgarian_refugees_male` | integer | `scale` | `printed_primary` | Българи бѣжанци  /  Мѫже | — | Bulgarian refugees, male | — | — | 28 | `0`, `95`, `115` |
+| 30 | `bulgarian_refugees_female` | integer | `scale` | `printed_primary` | Българи бѣжанци  /  Жени | — | Bulgarian refugees, female | — | — | 28 | `0`, `74`, `114` |
+| 31 | `greek_refugees_male` | integer | `scale` | `printed_primary` | Гърци бѣжанци  /  Мѫже | — | Greek refugees, male | — | — | 28 | `0`, `27`, `93` |
+| 32 | `greek_refugees_female` | integer | `scale` | `printed_primary` | Гърци бѣжанци  /  Жени | — | Greek refugees, female | — | — | 28 | `0`, `33`, `50` |
+| 33 | `source_nsi_id` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | NSI digital archive identifier | — | — | 0 | `NSI010000002`, `NSI010000033` |
+| 34 | `source_pages` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | Source page numbers | — | — | 0 | `p. 88`, `pp. 4-9` |

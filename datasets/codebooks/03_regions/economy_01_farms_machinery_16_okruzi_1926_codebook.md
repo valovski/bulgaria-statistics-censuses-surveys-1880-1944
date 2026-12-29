@@ -11,10 +11,10 @@
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
-| 1 | `year` | integer | `scale` | `structural_key` | [not on inspected crops; questionnaire mentions есеньта 1925 и пролѣтьта 1926 година] | [not on inspected crops] | Census year | — | — | 0 | `1926` |
-| 2 | `okrug_id` | integer | `scale` | `structural_key` | [not on inspected crops] | [not on inspected crops] | Okrug identifier | — | — | 0 | `01`, `02`, `03` |
-| 3 | `okrug_bg` | string | `nominal` | `structural_key` | [not on inspected crops; sample on p.120: IV. Окрѫгъ Вратца] | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
-| 4 | `okrug_en` | string | `nominal` | `structural_key` | [not on inspected crops; sample on p.120: IV. Окрѫгъ Вратца] | [sample on p.121: Département de Vratza] | Okrug name (English) | — | — | 0 | `Burgas`, `Varna`, `Vidin` |
+| 1 | `year` | integer | `scale` | `structural_key` | — | — | Census year | — | — | 0 | `1926` |
+| 2 | `okrug_id` | integer | `scale` | `structural_key` | — | — | Okrug identifier | — | — | 0 | `01`, `02`, `03` |
+| 3 | `okrug_bg` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
+| 4 | `okrug_en` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (English) | — | — | 0 | `Burgas`, `Varna`, `Vidin` |
 | 5 | `settlement_type` | string | `nominal` | `structural_key` | Въ градоветѣ — / Въ селата — | Dans les villes | Settlement type (in towns / in villages / total) | — | — | 0 | `Urban`, `Rural`, `Total` |
 | 6 | `farms_total` | integer | `scale` | `printed_agg_rate` | Всичко стопанства (1926 Табл. 1) / Всичко стопанисвана земя  /  стопанства (1934 Табл. 1) | Total des exploitations (1926 Tabl. 1) / Total des terres exploitées  /  exploitations (1934 Tabl. 1) | Total agricultural holdings | — | — | 0 | `13103`, `52334`, `65437` |
 | 7 | `exploited_area_decares` | numeric | `scale` | `printed_agg_rate` | стопанисвана земя (decares) | [Table 5 stub: superficie exploitée] | Exploited area, decares | — | — | 0 | `382318.8`, `4374894.3`, `4757213.1` |
@@ -53,6 +53,6 @@
 | 40 | `mach_cream_separators` | integer | `scale` | `printed_primary` | Млѣчни центрофуги и центрофуги за медъ  /  Центрофуги за млѣко | Centrifugeurs de lait et de miel  /  Centrifugeurs de lait | Cream separators, number | — | — | 32 | `125`, `33`, `356` |
 | 41 | `mach_sprayers` | integer | `scale` | `printed_primary` | Пръскачки за лозя и овощни градини  /  Пръскачки | Pulvérisateurs pour vignes et pour jardins fruitiers  /  Pulvérisateurs | Sprayers, number | — | — | 32 | `5405`, `1716`, `8448` |
 | 42 | `mach_other` | integer | `scale` | `printed_primary` | Други¹)  /  Други орѫдия и машини | Autres¹)  /  Autres outils et machines | Other agricultural machinery, number | — | — | 32 | `87`, `14`, `54` |
-| 43 | `source_nsi_id` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | [non imprimé — métadonnée de provenance] | NSI digital archive identifier | — | — | 0 | `NSI010001058` |
-| 44 | `source_pages` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | [non imprimé — métadonnée de provenance] | Source page numbers | — | — | 0 | `p. 18`, `pp. 18, 146-147`, `p. 19` |
-| 45 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | [non imprimé — note du conservateur] | Curator source note | — | — | 47 | `[QUIRK] Tabl. 6 Sofia Okrug ...` |
+| 43 | `source_nsi_id` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | NSI digital archive identifier | — | — | 0 | `NSI010001058` |
+| 44 | `source_pages` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | Source page numbers | — | — | 0 | `p. 18`, `pp. 18, 146-147`, `p. 19` |
+| 45 | `source_note` | string | `nominal` | `structural_key` | — | [non imprimé — note du conservateur] | Curator source note | — | — | 47 | `[QUIRK] Tabl. 6 Sofia Okrug ...` |
