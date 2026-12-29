@@ -2,8 +2,8 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv`](../../01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv) (`20` rows × `45` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** АНАЛИТИЧЕСКИ ПРѢГЛЕДЪ. [предоставени изрези p.XXX–XXXIII; основнитѣ таблици за външната търговия по държави сѫ на pp.10–15]
-- **Printed Title (FR):** RÉSUMÉ ANALYTIQUE. [extraits fournis p.XXX–XXXIII; tableaux principaux par pays aux pp.10–15]
+- **Printed Title (BG):** ПРѢГЛЕДЪ ПО МѢСТОПРОИЗХОЖДЕНИЕ (ВНОСЪ) И МѢСТОНАЗНАЧЕНИЕ (ИЗНОСЪ) — СТОЙНОСТИ (pp. 10–15)
+- **Printed Title (FR):** APERÇU PAR PAYS DE PROVENANCE (IMPORTATION) ET DE DESTINATION (EXPORTATION) — VALEURS (pp. 10–15)
 - **Source Volume / Pages:** NSI010000269_pp10-15; NSI010000411_pp10-15
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
