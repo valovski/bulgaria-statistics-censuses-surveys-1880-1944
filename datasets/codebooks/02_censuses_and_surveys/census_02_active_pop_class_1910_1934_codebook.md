@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `census_02_active_pop_class_1910_1934.csv`
+# Per-Table Codebook: `census_02_active_pop_class_1910_1934.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv`](../../02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv) (`181` rows × `13` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000989 pp. pp. 2-3; NSI010001322 pp. pp. 2-10
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

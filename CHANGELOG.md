@@ -1,10 +1,15 @@
-# Changelog & Researcher Diary — Censuses, Special Surveys & Thematic Statistical Publications (1880–1944)
+# Changelog & Researcher Diary: Censuses, Special Surveys & Thematic Statistical Publications (1880–1944)
 
 All notable methodological revisions, archival discoveries, verification milestones, and schema updates for **DOI #2 (`10.5281/zenodo.25501203`)** are documented chronologically here, strictly separated from the conceptual methodology in [datasets/METHODOLOGY_EN.md](datasets/METHODOLOGY_EN.md) and [datasets/METHODOLOGY_BG.md](datasets/METHODOLOGY_BG.md).
 
 ---
 
-## [v0.9.1-alpha] — 2026-12-28
+## [v0.9.1-alpha] (2026-12-28)
+
+### Complete Column-Origin PDF Verification, Cell-Level Manifest, 4-Rule Derivation Charter & 3-Decimal Ratio Standardization (2026-12-29)
+- **100% Verbatim Footnote & Column-Origin PDF Audit (`26/26` source tables, `497` printed columns):** Verified all archival footnotes against original NSI PDFs (fixing `9` misattributions and adding `10` omitted footnotes) and caught `7` remaining hybrid/derived columns (`health_01`: `memo_syphilis`, `memo_homicides`; `census_01_1934`: `total`; `justice_01`: `total`; `military_02`: `pct_of_panel`, `conscripts_count`; `census_01_okruzi`: `pop_density_per_km2`) plus `1` reconstructed erratum row in `education_01_ottoman_macedonia_thrace_1893_1896.csv` (`20/26` tables 100% clean).
+- **4-Rule Derivation Charter & Non-Conforming Column Removal:** Dropped `politics_01_elections_okrug_votes_1914_1923::party_family` (interpretive coding) cleanly across CSV, `.sav`, `.xlsx`, `codebook_master.csv`, `datapackage.json`, and docs.
+- **Exact Cell-Level Manifest & Uniform 3-Decimal Derived Precision:** Added CI-verified `datasets/cell_derivation_manifest.csv` indexing all `3,223` derived cells (`10.246%` of `31,455` substantive cells; `28,232` = `89.754%` verbatim printed), standardized all derived floating-point ratios to `0.001` precision (`957` cells synced across CSV, `.sav`, `.xlsx`, and OWID/Gapminder exports), synced `datapackage.json` title, enforced UTF-8 without BOM + LF, and added CI Gate C (`6,009` integrity checks, `0` errors).
 
 ### 100% Verbatim Header Backfill, Semantic-Drift Remediation, Source-Hallucination Audit & 1:1 Doc Unification (2026-12-28)
 - **100.00% Verbatim Printed Header Coverage (`500/500` printed variables):** Completed full visual backfill across all `27` DOI #2 tables (`0` missing or placeholder BG/FR headers anywhere in `codebook_master.csv`, including `NSI010001058` pp. 18–19, `NSI010014065` p. 257, `NSI010000744` p. 17, and `NSI010000033` pp. 7–9).
@@ -12,10 +17,10 @@ All notable methodological revisions, archival discoveries, verification milesto
 - **Source-Citation & Hallucination Audit (`7,208` NSI IDs + `5,547` page checks):** Verified all `61/61` `catalog.csv` PDFs physically on disk (`0` missing/out-of-bounds); caught and fixed one erroneous NSI ID (`NSI010001189` → `NSI010001058`) in `METHODOLOGY_EN/BG.md`.
 - **1:1 Cross-DOI Documentation Unification:** Unified `README.md`, `README_BG.md`, `datasets/METHODOLOGY_EN.md`, and `datasets/METHODOLOGY_BG.md` across DOIs #1–#3 into an identical 10-section / 22-subsection (`1.1–10.2`) and 5-table architecture; regenerated all `27` standalone codebooks, consolidated `CODEBOOK.md`, and refreshed pure-LF `SHA256SUMS.txt`.
 
-### Diplomatic Header Audit, Semantic-Drift Elimination & Standalone Codebooks (2026-12-27)
+### Verbatim Header Audit, Semantic-Drift Elimination & Standalone Codebooks (2026-12-27)
 - **100% Visual Printed-Header Audit (Google Gemini Hydrogen, Dec 2026):** Audited rendered header crops for all **`27` primary source tables** (`748` source columns) in DOI #2 as part of the pooled `135`-table (`2,768`-column) archive-wide visual check (pre-fix drift in DOI #2: **`28/748` columns = `3.74%`** across `5/27` tables = `18.5%`; pooled 3-DOI drift: `148/2,768` = `5.35%`).
 - **Literal Schema & Translation Fidelity:** Applied **`26` literal `snake_case` column renames** in DOI #2 (`142` across all 3 DOIs; retaining CARE-compliant `romani_male`/`romani_female` with verbatim `Цигани / Bohémiens` recorded in the codebook) and fixed `*_en` label-row semantic drift (`413` rows across `17` tables archive-wide, restoring `Metal industries` and `(incl. gr. 483 and 487)` and stripping unprinted modern/editorial glosses), synced atomically across CSV, SPSS `.sav`, Excel `.xlsx`, `datapackage.json`, OWID/Gapminder exports, and verification scripts.
-- **Diplomatic Codebook Architecture & 4-Class Derivation Policy (D1–D4):** Created Single Source of Truth `datasets/codebook_master.csv` (`748` variables), `datasets/build_codebooks.py`, and `27` standalone per-table codebooks under `datasets/codebooks/` with verbatim BG/FR printed headers, strictly literal EN labels, zero-semantic-imputation `Official Source Definition` (`—` unless printed in the NSI volume), and exhaustive D1–D4 classification + formulas for all **`54` `curator_derived` variables** (`D1=49, D2=1, D3=3, D4=1`). Eliminated `100%` of auto-generated placeholder stubs.
+- **Verbatim Codebook Architecture & 4-Class Derivation Policy (D1–D4):** Created Single Source of Truth `datasets/codebook_master.csv` (`748` variables), `datasets/build_codebooks.py`, and `27` standalone per-table codebooks under `datasets/codebooks/` with verbatim BG/FR printed headers, strictly literal EN labels, zero-semantic-imputation `Official Source Definition` (`—` unless printed in the NSI volume), and complete D1–D4 classification + formulas for all **`54` `curator_derived` variables** (`D1=49, D2=1, D3=3, D4=1`). Eliminated `100%` of auto-generated placeholder stubs.
 - **Zero-Leak Blind-Audit Sampler & CI Guards:** Upgraded `datasets/audit/sample_blind_audit.py` to read `datasets/codebook_master.csv` directly (**0.00% derived/structural leaks**, covering **`26/26`** eligible tables) and added permanent Guards #9–#10 in `datasets/audit_integrity.py` enforcing 1:1 CSV–codebook parity, D1–D4 formulas, zero auto-stubs, and AI-disclosure hygiene.
 - **Cross-Repository Consistency Sweep (2026-12-27):** Fixed `15` stale/shorthand CSV filename references across `datasets/METHODOLOGY_EN.md` and `datasets/METHODOLOGY_BG.md`, fixed duplicate `## 7.` → `## 10.` heading in `datasets/METHODOLOGY_BG.md`, fixed `economy_06b_foreign_trade_partners_1937_1941.csv` in `CROSS_DOI_GUIDE.md`, and synchronized `n = 150 / DOI (450 pooled)` and `v0.9.1-alpha` across all docs.
 
@@ -28,8 +33,8 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## [v0.9.0-alpha] — 2026-12-21 – 2026-12-22
-- **Exhaustive 61-publication preface, footnote & errata audit (`2026-12-21`):**
+## [v0.9.0-alpha] (2026-12-21) – 2026-12-22
+- **Complete 61-publication preface, footnote & errata audit (`2026-12-21`):**
   - Audited prefaces and methodological introductions across all `61` primary NSI publications (`1880–1944`), documenting verbatim sampling designs, reference dates, and questionnaire definitions across major censuses and special surveys (`1888–1944` and `1880–1926`), scrubbing unprinted editorial glosses, and fixing the Crete trade footnote.
   - Audited official printed errata pages (*Печатни грешки / Поправки*) at `200 DPI` and documented `17` authentic original NSI printing/addition quirks (`[QUIRK]`) preserved diplomatically.
   - Added 2026 academic transparency, CARE/Zero-PII, and comparative epistemology sections alongside live R/`haven` `.sav` interoperability checks in GitHub Actions CI.
@@ -39,14 +44,14 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## [v0.9.0-pre] — 2026-12-14 – 2026-12-15
+## [v0.9.0-pre] (2026-12-14) – 2026-12-15
 
-### 2026-12-15 — Hardening, UNGEGN 2012 Transliteration, CI Integrity Gate & Blind-Audit Sampler
+### 2026-12-15; Hardening, UNGEGN 2012 Transliteration, CI Integrity Gate & Blind-Audit Sampler
 - Standardized layer directory naming (`01_national_time_series`, `02_censuses_and_surveys`, `03_regions`), verified `100%`-mixable regional Gapminder/OWID exports (`0` dead pairs), fixed national elections OWID indicators and 1925 budgets join, and polished all `27` SPSS `.sav` labels.
 - Standardized all English geographic/administrative transliterations to the **Bulgarian Transliteration Act (2009) / UNGEGN Resolution X/6 (2012)** (*Vratsa*, *Strumitsa*, *Gyumyurdzhina*, *Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*) and documented the standard in `METHODOLOGY_EN.md` and `METHODOLOGY_BG.md`.
 - Fixed R loader regional paths in `load_datasets.R`, corrected `3` Bulgarian label slips, added permanent `datasets/audit_integrity.py` CI gate, and added zero-dependency reproducible `datasets/audit/sample_blind_audit.py`.
 
-### 2026-12-14 — Initial Complete Visual Extraction, DDI SPSS Upgrade & 14-Cohort Conscription Expansion
+### 2026-12-14; Initial Complete Visual Extraction, DDI SPSS Upgrade & 14-Cohort Conscription Expansion
 - Visually transcribed (`0%` raw OCR for numeric cells) all **`27` primary CSV tables** (`7,120` rows, `102,876` cells) from **`61` official NSI thematic statistical publications (`1880–1944`)** organized strictly by unit of analysis across 3 layers (`7` national time series, `13` censuses & special surveys, `7` regional tables & boundary crosswalk), passing `3,207` initial deterministic checks (`verify_all.py`, `0` errors) and building `3` multi-sheet Excel workbooks + OWID/Gapminder derived indicators (`exports/owid_gapminder/build_indicators.py`).
 - Upgraded all `27` SPSS `.sav` files with DDI variable labels and `scale`/`nominal` measurement levels, added `datasets/spss_excel_format_manifest.csv`, `datasets/README_SPSS.md`, and `datasets/README_EXCEL_R_PYTHON.md`.
 - Added Bulgarian methodology documentation, injected full DDI variable descriptions into `datasets/CODEBOOK.md`, and added cross-DOI reconciliation against DOI #1 (`1934` population exact match `6,077,939 ± 0`; `1934` households `-50` print typo proof; `1926` preliminary vs. final farm census totals).

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `households_01_budgets_16_okruzi_1925.csv`
+# Per-Table Codebook: `households_01_budgets_16_okruzi_1925.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/households_01_budgets_16_okruzi_1925.csv`](../../03_regions/tables/households_01_budgets_16_okruzi_1925.csv) (`1232` rows × `14` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010014065
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

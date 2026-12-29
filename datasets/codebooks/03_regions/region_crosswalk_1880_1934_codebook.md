@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `region_crosswalk_1880_1934.csv`
+# Per-Table Codebook: `region_crosswalk_1880_1934.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/region_crosswalk_1880_1934.csv`](../../03_regions/tables/region_crosswalk_1880_1934.csv) (`26` rows × `9` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** See table source_note / PROVENANCE_AND_EXCLUSIONS.md
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

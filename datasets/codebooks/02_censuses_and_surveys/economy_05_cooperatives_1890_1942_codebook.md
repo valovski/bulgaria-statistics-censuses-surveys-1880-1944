@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_05_cooperatives_1890_1942.csv`
+# Per-Table Codebook: `economy_05_cooperatives_1890_1942.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv`](../../02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv) (`24` rows × `38` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010001497 pp. pp. 2-11
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `demography_01_eastern_rumelia_okruzi_1880_1885.csv`
+# Per-Table Codebook: `demography_01_eastern_rumelia_okruzi_1880_1885.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv`](../../03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv) (`57` rows × `34` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000002 pp. p. 88; NSI010000033 pp. pp. 4-9
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `census_01_okruzi_1888_1900_comparative.csv`
+# Per-Table Codebook: `census_01_okruzi_1888_1900_comparative.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/census_01_okruzi_1888_1900_comparative.csv`](../../03_regions/tables/census_01_okruzi_1888_1900_comparative.csv) (`36` rows × `33` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000284 pp. pp. 5-15, 304-314, 488-498
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -24,7 +24,7 @@
 | 11 | `pop_male` | integer | `scale` | `printed_agg_rate` | Население -> Брой на жителитѣ -> мѫже | Population -> Nombre des habitants -> hommes | Total department population: number of inhabitants, males | — | — | 0 | `134059`, `143233`, `160422` |
 | 12 | `pop_female` | integer | `scale` | `printed_agg_rate` | Население -> Брой на жителитѣ -> жени | Population -> Nombre des habitants -> femmes | Total department population: number of inhabitants, females | — | — | 0 | `130511`, `136111`, `152041` |
 | 13 | `pop_total` | integer | `scale` | `printed_agg_rate` | Население -> Брой на жителитѣ -> всичко | Population -> Nombre des habitants -> total | Total department population: number of inhabitants, total | — | — | 0 | `264570`, `279344`, `312463` |
-| 14 | `pop_density_per_km2` | numeric | `scale` | `printed_agg_rate` | Гѫстота на населението -> На 1 □ килом. се падатъ жители | Densité de la population -> A 1 kilom. carré viennent habitants | Population density: inhabitants per 1 square kilometer | — | — | 0 | `22.31`, `23.56`, `26.35` |
+| 14 | `pop_density_per_km2` | numeric | `scale` | `curator_derived` | Гѫстота на населението -> На 1 □ килом. се падатъ жители | Densité de la population -> A 1 kilom. carré viennent habitants | Population density: inhabitants per 1 square kilometer | **D2:** Rule 4 ratio: pop_total / area_km2 rounded to 3 decimals across all 36 rows (NSI010000284 pp. 5-15 col. 24 prints rounded integer densities only) | — | 0 | `22.31`, `23.56`, `26.35` |
 | 15 | `orthodox_male` | integer | `scale` | `printed_primary` | Православни  /  Мѫже | Gr.-Orthodoxes  /  Hommes | Eastern Orthodox population, males | — | — | 0 | `104886`, `118142`, `134656` |
 | 16 | `orthodox_female` | integer | `scale` | `printed_primary` | Православни  /  Жени | Gr.-Orthodoxes  /  Femmes | Eastern Orthodox population, females | — | — | 0 | `102924`, `112430`, `128014` |
 | 17 | `muslim_male` | integer | `scale` | `printed_primary` | Мохамедани  /  Мѫже | Mahométans  /  Hommes | Muslim population, males | — | — | 0 | `27519`, `23010`, `22802` |
@@ -52,5 +52,6 @@ The following variables are computed deterministically by the curator rather tha
 - **`pop_rural_male` (`D1`):** pop_villages_over2000_male + pop_villages_under2000_male
 - **`pop_rural_female` (`D1`):** pop_villages_over2000_female + pop_villages_under2000_female
 - **`pop_rural_total` (`D1`):** pop_villages_over2000_total + pop_villages_under2000_total
+- **`pop_density_per_km2` (`D2`):** Rule 4 ratio: pop_total / area_km2 rounded to 3 decimals across all 36 rows (NSI010000284 pp. 5-15 col. 24 prints rounded integer densities only)
 - **`other_religion_male` (`D1`):** Printed Армено-Григорянци (Мѫже) + Други (Мѫже) + Непоказани (Мѫже) summed from NSI010000284
 - **`other_religion_female` (`D1`):** Printed Армено-Григорянци (Жени) + Други (Жени) + Непоказани (Жени) summed from NSI010000284

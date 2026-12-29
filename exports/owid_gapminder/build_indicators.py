@@ -36,7 +36,7 @@ def fval(r, k):
 
 
 def pct(num, den):
-    return round(100.0 * num / den, 2) if den > 0 else ""
+    return round(100.0 * num / den, 3) if den > 0 else ""
 
 
 READABLE_TITLES = {
@@ -144,7 +144,7 @@ def build_national_owid():
             continue
         tv = sum(ival(x, "votes_total") for x in rows)
         shares = [ival(x, "votes_total") / tv for x in rows if tv > 0 and ival(x, "votes_total") > 0]
-        by_year[yr]["election_enp_votes"] = round(1.0 / sum(s * s for s in shares), 2) if shares else ""
+        by_year[yr]["election_enp_votes"] = round(1.0 / sum(s * s for s in shares), 3) if shares else ""
         bzns_v = sum(ival(x, "votes_total") for x in rows if x["party_en"].strip() == "Bulgarian Agrarian National Union (BZNS)")
         comm_v = sum(ival(x, "votes_total") for x in rows if "communist" in x["party_en"].lower() or "narrow" in x["party_en"].lower())
         by_year[yr]["election_bzns_vote_share_pct"] = pct(bzns_v, tv)
@@ -227,7 +227,7 @@ def build_regional_gapminder_panels():
     for (yr, asm, oen), grp in sorted(by_eo.items()):
         tv = sum(ival(x, "votes") for x in grp)
         shares = [ival(x, "votes") / tv for x in grp if tv > 0 and ival(x, "votes") > 0]
-        enp = round(1.0 / sum(s * s for s in shares), 2) if shares else ""
+        enp = round(1.0 / sum(s * s for s in shares), 3) if shares else ""
         bzns_p = pct(sum(ival(x, "votes") for x in grp if x["party_code"] == "BZNS"), tv)
         comm_p = pct(sum(ival(x, "votes") for x in grp if x["party_code"] == "COMM"), tv)
         rows_el.append([oen, yr, enp, bzns_p, comm_p])

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `census_01_1934_religion_language_education.csv`
+# Per-Table Codebook: `census_01_1934_religion_language_education.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv`](../../02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv) (`621` rows × `14` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000901 pp. pp. 22-23; NSI010000901 pp. pp. 46-47
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -22,6 +22,12 @@
 | 9 | `attribute_en` | string | `nominal` | `structural_key` | вѣроизповѣдание / Грамотность | religion / Degré d'instruction | Religion or literacy category in English | — | — | 0 | `Eastern Orthodox`, `Catholic`, `Protestant` |
 | 10 | `males` | integer | `scale` | `printed_primary` | мѫже / м | hom. / h | Present population, males | — | — | 0 | `2543938`, `20116`, `2445` |
 | 11 | `females` | integer | `scale` | `printed_primary` | жени / ж | fem. / f | Present population, females | — | — | 0 | `2528670`, `20563`, `2538` |
-| 12 | `total` | integer | `scale` | `printed_agg_rate` | общо | total | Present population, total (both sexes) | — | — | 0 | `5072608`, `40679`, `4983` |
+| 12 | `total` | integer | `scale` | `curator_derived` | общо | total | Present population, total (both sexes) | **D1:** Rule 2 hybrid sum: males + females on 432 rows of Panels B & C (NSI010000901 pp. 46-47 Table 12 prints м/ж only per language); Panel A (189 rows, pp. 22-23) directly printed 1:1 | — | 0 | `5072608`, `40679`, `4983` |
 | 13 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010000901` |
 | 14 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page range | — | — | 0 | `pp. 22-23`, `pp. 46-47` |
+
+## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
+
+The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
+
+- **`total` (`D1`):** Rule 2 hybrid sum: males + females on 432 rows of Panels B & C (NSI010000901 pp. 46-47 Table 12 prints м/ж only per language); Panel A (189 rows, pp. 22-23) directly printed 1:1

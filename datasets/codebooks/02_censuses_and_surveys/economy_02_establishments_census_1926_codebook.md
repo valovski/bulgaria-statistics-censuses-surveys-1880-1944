@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_02_establishments_census_1926.csv`
+# Per-Table Codebook: `economy_02_establishments_census_1926.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv`](../../02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv) (`23` rows × `32` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000921 pp. pp. 34-49
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

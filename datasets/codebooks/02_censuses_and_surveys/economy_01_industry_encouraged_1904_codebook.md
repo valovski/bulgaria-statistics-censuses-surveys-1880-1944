@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_01_industry_encouraged_1904.csv`
+# Per-Table Codebook: `economy_01_industry_encouraged_1904.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv`](../../02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv) (`10` rows × `35` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000255 pp. pp. 2-5, 10-13, 26-29, 42-45
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

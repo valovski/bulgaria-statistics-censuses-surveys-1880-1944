@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `politics_01_elections_national_parties_1908_1923.csv`
+# Per-Table Codebook: `politics_01_elections_national_parties_1908_1923.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv`](../../01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv) (`168` rows × `15` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000337_pXIV; NSI010000440_pXV; NSI010000440_pXVI; NSI010000439_pXV (+ 6 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_01_farms_machinery_16_okruzi_1926.csv`
+# Per-Table Codebook: `economy_01_farms_machinery_16_okruzi_1926.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv`](../../03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv) (`48` rows × `45` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010001058 pp. p. 18; NSI010001058 pp. pp. 18, 146-147; NSI010001058 pp. p. 19; NSI010001058 pp. pp. 19, 148-149 (+ 28 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

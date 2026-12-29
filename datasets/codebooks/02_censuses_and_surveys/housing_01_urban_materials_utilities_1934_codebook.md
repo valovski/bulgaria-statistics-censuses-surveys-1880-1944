@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `housing_01_urban_materials_utilities_1934.csv`
+# Per-Table Codebook: `housing_01_urban_materials_utilities_1934.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv`](../../02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv) (`132` rows × `11` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010007969 pp. pp. 8-9; NSI010007969 pp. p. 63; NSI010007969 pp. p. 147; NSI010007969 pp. p. 175 (+ 1 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

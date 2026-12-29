@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_03_land_ownership_1897_1908.csv`
+# Per-Table Codebook: `economy_03_land_ownership_1897_1908.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv`](../../02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv) (`76` rows × `11` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000441 pp. p. 4; NSI010000441 pp. p. 3
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

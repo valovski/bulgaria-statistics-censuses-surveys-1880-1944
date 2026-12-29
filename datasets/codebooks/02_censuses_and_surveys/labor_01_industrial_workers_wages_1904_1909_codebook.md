@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `labor_01_industrial_workers_wages_1904_1909.csv`
+# Per-Table Codebook: `labor_01_industrial_workers_wages_1904_1909.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv`](../../02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv) (`74` rows × `42` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010014049 pp. pp. 2-3, 20-21; NSI010014049 pp. pp. 22-23; NSI010014049 pp. pp. 24-25; NSI010014049 pp. p. 78
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_01_trade_partners_1886_1905.csv`
+# Per-Table Codebook: `economy_01_trade_partners_1886_1905.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv`](../../01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv) (`20` rows × `45` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000269_pp10-15; NSI010000411_pp10-15
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

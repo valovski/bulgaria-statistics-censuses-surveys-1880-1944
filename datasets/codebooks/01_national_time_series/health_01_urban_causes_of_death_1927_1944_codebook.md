@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `health_01_urban_causes_of_death_1927_1944.csv`
+# Per-Table Codebook: `health_01_urban_causes_of_death_1927_1944.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv`](../../01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv) (`18` rows × `48` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010000896_p125; NSI010000897_p127; NSI010000898_p127; NSI010000931_p127 (+ 12 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -54,8 +54,8 @@
 | 41 | `suicides_female` | integer | `scale` | `printed_primary` | Всичко умрѣли -> ж. | Total des décédés -> f. | Deceased from suicide, females | — | — | 0 | `53`, `44`, `43` |
 | 42 | `violent_homicide_accidental_male` | integer | `scale` | `printed_primary` | Всичко умрѣли -> м. | Total des décédés -> h. | Deceased from violent deaths (homicide and accidental), males | — | — | 0 | `325`, `412`, `429` |
 | 43 | `violent_homicide_accidental_female` | integer | `scale` | `printed_primary` | Всичко умрѣли -> ж. | Total des décédés -> f. | Deceased from violent deaths (homicide and accidental), females | — | — | 0 | `128`, `120`, `136` |
-| 44 | `memo_syphilis` | integer | `scale` | `printed_primary` | Причини на умиранията: Сифилисъ (1931–1941) / Сифилис (1942–1944)  /  Всичко  /  об. | Causes de décès: Syphilis  /  Total  /  t | Memorandum count: deaths from syphilis | — | — | 4 | `22`, `38`, `32` |
-| 45 | `memo_homicides` | integer | `scale` | `printed_primary` | Причини на умиранията: Убийство (1938) / Убийства (1940–1944)  /  Всичко  /  об. | Causes de décès: Homicide (1938–1941) / Homicides (1942–1944)  /  Total  /  t | Memorandum count: deaths from homicides | — | — | 4 | `125`, `168`, `162` |
+| 44 | `memo_syphilis` | integer | `scale` | `curator_derived` | Причини на умиранията: Сифилисъ (1931–1941) / Сифилис (1942–1944)  /  Всичко  /  об. | Causes de décès: Syphilis  /  Total  /  t | Memorandum count: deaths from syphilis | **D1:** Rule 1/2 hybrid sum: 1931-1936 printed Male (col. 51) + Female (col. 52) (NSI010001029-1239 print sex-specific columns only); 1937-1944 directly printed 1:1 in col. 53 | — | 4 | `22`, `38`, `32` |
+| 45 | `memo_homicides` | integer | `scale` | `curator_derived` | Причини на умиранията: Убийство (1938) / Убийства (1940–1944)  /  Всичко  /  об. | Causes de décès: Homicide (1938–1941) / Homicides (1942–1944)  /  Total  /  t | Memorandum count: deaths from homicides | **D1:** Rule 1/2 hybrid sum: 1931-1936 printed Male (col. 51) + Female (col. 52) (NSI010001029-1239 print sex-specific columns only); 1937-1944 directly printed 1:1 in col. 53 | — | 4 | `125`, `168`, `162` |
 | 46 | `memo_auto_accidents` | integer | `scale` | `printed_primary` | Причини на умиранията: Злополуки отъ автомобили (всички шосейни моторни коли) (1940–1941) / Злополуки от автомобили (всички шосейни моторни коли) (1942–1944)  /  Всичко  /  об. | Causes de décès: Accidents d'automobiles (tous véhicules routiers à moteur)  /  Total  /  t | Memorandum count: deaths from automobile accidents | — | — | 13 | `32`, `80`, `43` |
 | 47 | `source_volume` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier and page | — | — | 0 | `NSI010000896_p125`, `NSI010000897_p127`, `NSI010000898_p127` |
 | 48 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator methodological note | — | — | 0 | `80 towns; ICD-3 1920 abridge...`, `97 towns; ICD-4 1929 abridge...`, `97 towns; ICD-5 1938 abridge...` |
@@ -92,3 +92,5 @@ The following variables are computed deterministically by the curator rather tha
 - **`deaths_violent_homicide_accidental` (`D1`):** Printed Male + printed Female deceased for this ICD cause of death in urban statistical reports
 - **`deaths_other_defined_diseases` (`D1`):** Printed Male + printed Female deceased for this ICD cause of death in urban statistical reports
 - **`deaths_ill_defined_unspecified` (`D1`):** Printed Male + printed Female deceased for this ICD cause of death in urban statistical reports
+- **`memo_syphilis` (`D1`):** Rule 1/2 hybrid sum: 1931-1936 printed Male (col. 51) + Female (col. 52) (NSI010001029-1239 print sex-specific columns only); 1937-1944 directly printed 1:1 in col. 53
+- **`memo_homicides` (`D1`):** Rule 1/2 hybrid sum: 1931-1936 printed Male (col. 51) + Female (col. 52) (NSI010001029-1239 print sex-specific columns only); 1937-1944 directly printed 1:1 in col. 53
