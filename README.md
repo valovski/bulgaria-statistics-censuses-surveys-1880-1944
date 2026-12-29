@@ -94,6 +94,8 @@ Rather than forcing incompatible statistical universes (e.g., 1934 household-siz
 
 ## 4. Distribution formats and quick start
 
+> **Authoritative core vs. derivative exports:** The primary UTF-8 CSV tables in `datasets/`, together with `codebook_master.csv`, `cell_derivation_manifest.csv`, and `datapackage.json`, constitute the authoritative archival release. The SPSS (`.sav`), Excel (`.xlsx`), and OWID/Gapminder packages below are convenience derivative exports compiled from those primary CSVs for ready-to-use analysis and visualization.
+
 Ready-to-use distribution packages are located in `datasets/` and [`exports/owid_gapminder/`](exports/owid_gapminder/):
 - **SPSS:** `27` `.sav` files with DDI variable labels and panel-filter guidance ([`datasets/README_SPSS.md`](datasets/README_SPSS.md)) and [`datasets/spss_excel_format_manifest.csv`](datasets/spss_excel_format_manifest.csv).
 - **Excel, R and Python:** `3` multi-sheet `.xlsx` workbooks covering all 27 tables plus starter loaders [`load_datasets.py`](load_datasets.py) and [`load_datasets.R`](load_datasets.R) ([`datasets/README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)).

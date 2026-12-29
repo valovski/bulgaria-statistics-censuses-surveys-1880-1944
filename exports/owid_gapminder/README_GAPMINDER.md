@@ -1,5 +1,7 @@
 # OWID and Gapminder Visualization Exports — DOI #2 (`1880–1944`, `v0.9.1-alpha`)
 
+> **Derivative visualization export notice:** All files in this directory are secondary, visualization-ready exports derived from the authoritative primary CSV tables in `datasets/`. For exact verbatim archival values, cell-level derivation provenance, and source page citations, always reference the primary CSVs, `datasets/codebook_master.csv`, and `datasets/cell_derivation_manifest.csv`.
+
 All files in this directory are derived deterministically from the verified primary CSVs in `../../datasets/` (`0` imputation, `0` duplicate entity–time rows):
 
 ---

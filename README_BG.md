@@ -94,6 +94,8 @@
 
 ## 4. Формати за разпространение и бърз старт
 
+> **Авторитетно архивно ядро срещу производни експорти:** Основните UTF-8 CSV таблици в `datasets/`, заедно с `codebook_master.csv`, `cell_derivation_manifest.csv` и `datapackage.json`, са авторитетното архивно издание. Пакетите за SPSS (`.sav`), Excel (`.xlsx`) и OWID/Gapminder по-долу са производни експорти за удобство при анализ и визуализация, генерирани от основните CSV таблици.
+
 Готовите пакети се намират в `datasets/` и [`exports/owid_gapminder/`](exports/owid_gapminder/):
 - **SPSS:** `27` `.sav` файла с DDI етикети и указания за филтриране ([`datasets/README_SPSS.md`](datasets/README_SPSS.md)) и [`datasets/spss_excel_format_manifest.csv`](datasets/spss_excel_format_manifest.csv).
 - **Excel, R и Python:** `3` многолистови `.xlsx` книги, покриващи всички 27 таблици, плюс готови скриптове [`load_datasets.py`](load_datasets.py) и [`load_datasets.R`](load_datasets.R) ([`datasets/README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)).
