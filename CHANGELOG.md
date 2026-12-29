@@ -36,7 +36,7 @@ All notable methodological revisions, archival discoveries, verification milesto
 ## [v0.9.0-alpha] (2026-12-21) – 2026-12-22
 - **Complete 61-publication preface, footnote & errata audit (`2026-12-21`):**
   - Audited prefaces and methodological introductions across all `61` primary NSI publications (`1880–1944`), documenting verbatim sampling designs, reference dates, and questionnaire definitions across major censuses and special surveys (`1888–1944` and `1880–1926`), scrubbing unprinted editorial glosses, and fixing the Crete trade footnote.
-  - Audited official printed errata pages (*Печатни грешки / Поправки*) at `200 DPI` and documented `17` authentic original NSI printing/addition quirks (`[QUIRK]`) preserved diplomatically.
+  - Audited official printed errata pages (*Печатни грешки / Поправки*) at `200 DPI` and documented `17` authentic original NSI printing/addition quirks (`[QUIRK]`) preserved verbatim.
   - Added 2026 academic transparency, CARE/Zero-PII, and comparative epistemology sections alongside live R/`haven` `.sav` interoperability checks in GitHub Actions CI.
 - **Terminology, metadata & cross-DOI release (`2026-12-21` – `2026-12-22`):**
   - Replaced legacy `"monographs"` wording and slugs with `"censuses, special surveys, and thematic statistical publications"` (`bulgaria-statistics-censuses-surveys-1880-1944`), aligned `CITATION.cff` (`type: dataset`) and curator Cyrillic surname (`Владимир Въловски`), enforced LF line endings via `.gitattributes` + cross-platform LF `SHA256SUMS.txt`, and synced `CROSS_DOI_GUIDE.md` across all three companion DOIs.

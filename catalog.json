@@ -1,0 +1,612 @@
+[
+  {
+    "nsi_id": "NSI010000002",
+    "pub_year": "1880",
+    "series": "04_Population_Censuses",
+    "title": "Официална статистика на Източно-Румелийското население",
+    "pages": "91 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000002",
+    "datasets_derived": "datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv"
+  },
+  {
+    "nsi_id": "NSI010000033",
+    "pub_year": "1888",
+    "series": "04_Population_Censuses",
+    "title": "Общи резултати от преброяване на населението в Южна България (Източна Румелия) на 1 януари 1885",
+    "pages": "95 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000033",
+    "datasets_derived": "datasets/03_regions/tables/demography_01_eastern_rumelia_okruzi_1880_1885.csv"
+  },
+  {
+    "nsi_id": "NSI010000130",
+    "pub_year": "1895",
+    "series": "14_Education_Culture",
+    "title": "Статистика на българските училища в Европейска Турция, Македония и Одринско за учебната 1893-1894 година",
+    "pages": "84 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000130",
+    "datasets_derived": "datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv"
+  },
+  {
+    "nsi_id": "NSI010000139",
+    "pub_year": "1896",
+    "series": "14_Education_Culture",
+    "title": "Статистика на българските училища в Европейска Турция, Македония и Одринско за 1894-1895 учебна година",
+    "pages": "67 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000139",
+    "datasets_derived": "datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv"
+  },
+  {
+    "nsi_id": "NSI010000145",
+    "pub_year": "1897",
+    "series": "14_Education_Culture",
+    "title": "Статистика на българските училища в Европейска Турция, Македония и Одринско за учебната 1895-1896 година",
+    "pages": "86 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000145",
+    "datasets_derived": "datasets/03_regions/tables/education_01_ottoman_macedonia_thrace_1893_1896.csv"
+  },
+  {
+    "nsi_id": "NSI010000167",
+    "pub_year": "1899",
+    "series": "15_Military_Conscription",
+    "title": "Статистика на редовний воененъ наборъ презъ 1897 година, Резултати от действията на наборните и върховните проверъчни комисии",
+    "pages": "119 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000167",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000192",
+    "pub_year": "1901",
+    "series": "15_Military_Conscription",
+    "title": "Статистика на редовний воененъ наборъ презъ 1898 година, Резултати от действията на наборните и върховните проверъчни комисии",
+    "pages": "140 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000192",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000205",
+    "pub_year": "1902",
+    "series": "15_Military_Conscription",
+    "title": "Статистика на редовний воененъ наборъ презъ 1899 година, Резултати от действията на наборните и върховните проверъчни комисии",
+    "pages": "206 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000205",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000247",
+    "pub_year": "1905",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика за изселванията от Княжеството в чужбина от 1893-1902 година",
+    "pages": "165 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000247",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv"
+  },
+  {
+    "nsi_id": "NSI010000255",
+    "pub_year": "1906",
+    "series": "10_Industry_Enterprises_Labor",
+    "title": "Преброяване на индустриите насърчавани от държавата, 31 декември 1904",
+    "pages": "125 с. (PDF)",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000255",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_01_industry_encouraged_1904.csv"
+  },
+  {
+    "nsi_id": "NSI010000269",
+    "pub_year": "1906",
+    "series": "08_Foreign_Trade_Shipping",
+    "title": "Десетгодишна статистика за външната търговия на България, 1886 - 1895",
+    "pages": "XXXIII, 537 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000269",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv"
+  },
+  {
+    "nsi_id": "NSI010000270",
+    "pub_year": "1906",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Бракоразводи между православното българско население от 1886 до 1900 година по околии и окръжия",
+    "pages": "121 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000270",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_01_orthodox_divorces_1886_1900.csv"
+  },
+  {
+    "nsi_id": "NSI010000276",
+    "pub_year": "1907",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1900 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "201 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000276",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000277",
+    "pub_year": "1907",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1901 година, Резултати от действията на наборните и върховните проверочни комисии [NOTE: statlib.nsi.bg mislabels as 1901; actual scanned thematic statistical volume is XXVIII набор 1904, printed 1911]",
+    "pages": "135 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000277",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000278",
+    "pub_year": "1907",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1902 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "133 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000278",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000284",
+    "pub_year": "1907",
+    "series": "04_Population_Censuses",
+    "title": "Населението в България според преброяванията на 1 януари 1888, 1 януари 1893 и 31 декември 1900",
+    "pages": "924 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000284",
+    "datasets_derived": "datasets/03_regions/tables/census_01_okruzi_1888_1900_comparative.csv"
+  },
+  {
+    "nsi_id": "NSI010000337",
+    "pub_year": "1910",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на ХIV-о Обикновено народно събрание",
+    "pages": "253 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000337",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000360",
+    "pub_year": "1911",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1903 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "129 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000360",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000362",
+    "pub_year": "1911",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1905 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "133 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000362",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000363",
+    "pub_year": "1911",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1906 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "135 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000363",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000403",
+    "pub_year": "1912",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1908 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "127 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000403",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000406",
+    "pub_year": "1912",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния военен набор през 1907 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "XII, 127 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000406",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000411",
+    "pub_year": "1912",
+    "series": "08_Foreign_Trade_Shipping",
+    "title": "Десетгодишна статистика за външната търговия на България, 1896 - 1905",
+    "pages": "XXI, 715, VIII а с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000411",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_trade_partners_1886_1905.csv"
+  },
+  {
+    "nsi_id": "NSI010000424",
+    "pub_year": "1913",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1909 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "127 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000424",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000438",
+    "pub_year": "1914",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1910 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "129 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000438",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000439",
+    "pub_year": "1914",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на ХV-о Обикновено народно събрание",
+    "pages": "220 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000439",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000440",
+    "pub_year": "1914",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на V-о Велико народно събрание",
+    "pages": "207 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000440",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000441",
+    "pub_year": "1914",
+    "series": "09_Agriculture_Livestock_Forestry",
+    "title": "Статистика на земледелската собственост през 1908 година, Кн. 1-3",
+    "pages": "1185 с. (PDF, Кн. 1-3)",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000441",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_03_land_ownership_1897_1908.csv"
+  },
+  {
+    "nsi_id": "NSI010000466",
+    "pub_year": "1915",
+    "series": "15_Military_Conscription",
+    "title": "Статистика за редовния воененъ наборъ презъ 1911 година, Резултати от действията на наборните и върховните проверочни комисии",
+    "pages": "127 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000466",
+    "datasets_derived": "datasets/01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv; datasets/02_censuses_and_surveys/tables/military_02_conscript_cohorts_detail_1897_1911.csv"
+  },
+  {
+    "nsi_id": "NSI010000702",
+    "pub_year": "1927",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на ХX-о Обикновено народно събрание",
+    "pages": "99 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000702",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv; datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000744",
+    "pub_year": "1928",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на ХVII-о, XVIII-o и XIX Обикновени народни събрания",
+    "pages": "91 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000744",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv; datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000745",
+    "pub_year": "1928",
+    "series": "12_Elections_Parliament",
+    "title": "Статистика на изборите за народни представители на ХXI-о Обикновено народно събрание",
+    "pages": "96 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000745",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv; datasets/03_regions/tables/politics_01_elections_okrug_votes_1914_1923.csv"
+  },
+  {
+    "nsi_id": "NSI010000896",
+    "pub_year": "1931",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1927 година, Женитби, бракоразводи, раждания и умирания изобщо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "140 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000896",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010000897",
+    "pub_year": "1931",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1928 година, Женитби, бракоразводи, раждания и умирания изобщо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "140 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000897",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010000898",
+    "pub_year": "1931",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1929 година, Женитби, бракоразводи, раждания и умирания изобщо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "140 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000898",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010000901",
+    "pub_year": "1938",
+    "series": "04_Population_Censuses",
+    "title": "Преброяване на населението на 31 декември 1934 г., Кн. I : Общи резултати. Пол, месторождение, народност, поданство, вероизповедание, говорим език, грамотност и образование.",
+    "pages": "XII, 175 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000901",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_1934_religion_language_education.csv"
+  },
+  {
+    "nsi_id": "NSI010000921",
+    "pub_year": "1932",
+    "series": "10_Industry_Enterprises_Labor",
+    "title": "Резултати от преброяване на индустриалните и търговските заведения в Царство България на 31 декември 1926 г, Кн. 1 - 3",
+    "pages": "322 с. (PDF, Кн. 1-3)",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000921",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv"
+  },
+  {
+    "nsi_id": "NSI010000931",
+    "pub_year": "1932",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1930 година, Женитби, бракоразводи, раждания и умирания изобщо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "140 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000931",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010000985",
+    "pub_year": "1933",
+    "series": "03_Statistika_Journal",
+    "title": "Криминална статистика, Престъпни деяния и лица осъдени през 1910, 1911 и 1920-1929 години (сравнителен преглед)",
+    "pages": "58 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000985",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/justice_01_convicted_comparative_1910_1929.csv"
+  },
+  {
+    "nsi_id": "NSI010000989",
+    "pub_year": "1933",
+    "series": "04_Population_Censuses",
+    "title": "Общи резултати от преброяване на населението в Царство България на 31 декември 1926 г., Кн. IV : Активно население според лично упражняваното главно занятие.",
+    "pages": "VI, 147 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010000989",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv"
+  },
+  {
+    "nsi_id": "NSI010001029",
+    "pub_year": "1934",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1931 година, Женитби, бракоразводи, раждания и умирания изобщо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "152 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001029",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001058",
+    "pub_year": "1935",
+    "series": "09_Agriculture_Livestock_Forestry",
+    "title": "Преброяване на земеделските стопанства в Царство България на 31 декември 1926 год., Кн. 1 : Данни за Царството и окръзите",
+    "pages": "XLIII, 209 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001058",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv; datasets/03_regions/tables/economy_01_farms_machinery_16_okruzi_1926.csv"
+  },
+  {
+    "nsi_id": "NSI010001066",
+    "pub_year": "1935",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Движение на населението в Царство България през 1932 година, Женитби, бракоразводи, раждания и умирания общо за Царството и по околии. Причини на умиранията в градовете",
+    "pages": "152 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001066",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001146",
+    "pub_year": "1936",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1933 г., Женитби, бракоразводи, раждания, умирания и причини на умиранията в градовете",
+    "pages": "159 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001146",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001147",
+    "pub_year": "1936",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1934 г., Женитби, бракоразводи, раждания, умирания и причини на умиранията в градовете",
+    "pages": "159 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001147",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001193",
+    "pub_year": "1937",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1935 г., Женитби, бракоразводи, раждания, умирания и причини на умиранията в градовете",
+    "pages": "159 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001193",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001238",
+    "pub_year": "1938",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1937 г., Женитби, бракоразводи, раждания и умирания",
+    "pages": "192 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001238",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001239",
+    "pub_year": "1938",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1936 г., Женитби, бракоразводи, раждания, умирания и причини на умиранията в градовете",
+    "pages": "167 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001239",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001319",
+    "pub_year": "1940",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1939 г., Женитби, бракоразводи, раждания и умирания ( с причини на умиранията )",
+    "pages": "162 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001319",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001320",
+    "pub_year": "1940",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1938 г., Женитби, бракоразводи, раждания и умирания ( с причини на умиранията )",
+    "pages": "162 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001320",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001322",
+    "pub_year": "1940",
+    "series": "04_Population_Censuses",
+    "title": "Преброяване на населението 1934 г., Кн. III : Общи резултати. Статистика на професиите според главното занятие.",
+    "pages": "VII, 375 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001322",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_02_active_pop_class_1910_1934.csv"
+  },
+  {
+    "nsi_id": "NSI010001323",
+    "pub_year": "1940",
+    "series": "04_Population_Censuses",
+    "title": "Преброяване на населението на 31 декември 1934 г., Кн. IV : Общи резултати. Статистика на домакинствата",
+    "pages": "IV, 163 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001323",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_03_households_religion_marital_1934.csv"
+  },
+  {
+    "nsi_id": "NSI010001387",
+    "pub_year": "1942",
+    "series": "09_Agriculture_Livestock_Forestry",
+    "title": "Преброяване на земеделските стопанства за 1934 год., Кн. I. Частни земеделски стопанства. Стопанисвана земя",
+    "pages": "269 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001387",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv"
+  },
+  {
+    "nsi_id": "NSI010001393",
+    "pub_year": "1942",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1940 г., Женитби, бракоразводи, раждания и умирания ( с причини на умиранията )",
+    "pages": "170 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001393",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001422",
+    "pub_year": "1943",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1941 г., Женитби, бракоразводи, раждания и умирания ( с причини на умиранията )",
+    "pages": "133 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001422",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001497",
+    "pub_year": "1947",
+    "series": "11_Cooperatives",
+    "title": "Статистика на кооперативните сдружения за 1941-1942",
+    "pages": "IV, 165 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001497",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv"
+  },
+  {
+    "nsi_id": "NSI010001499",
+    "pub_year": "1947",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Статистика на движението на населението през 1942-1944 г., Женитби, бракоразводи, раждания и умирания ( с причини на умиранията )",
+    "pages": "93 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001499",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_01_urban_causes_of_death_1927_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010001531",
+    "pub_year": "1947",
+    "series": "10_Industry_Enterprises_Labor",
+    "title": "Статистика на индустрията 1939-1944, Кн. 1. Общ преглед, употребени материали",
+    "pages": "245 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001531",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_02_industry_output_1939_1944.csv"
+  },
+  {
+    "nsi_id": "NSI010007969",
+    "pub_year": "1943",
+    "series": "06_Buildings_Housing",
+    "title": "Преброяване на сградите в Царство България на 31 декември 1934",
+    "pages": "245 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010007969",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/housing_01_urban_materials_utilities_1934.csv"
+  },
+  {
+    "nsi_id": "NSI010014049",
+    "pub_year": "1912",
+    "series": "10_Industry_Enterprises_Labor",
+    "title": "Анкета на насърчаваната от държавата индустрия през 1909 година, Работнически персонал през време на анкетата - май-ъептември 1910 година",
+    "pages": "78 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010014049",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/labor_01_industrial_workers_wages_1904_1909.csv"
+  },
+  {
+    "nsi_id": "NSI010014065",
+    "pub_year": "1928",
+    "series": "10_Industry_Enterprises_Labor",
+    "title": "Домакински бюджети : Анкета върху семейните приходи и разходи на чиновнически, занаятчийски и работнически домакинства през март 1925 година, Книга II. За Царството",
+    "pages": "VI, 261 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010014065",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/households_01_budgets_3_classes_1925.csv; datasets/03_regions/tables/households_01_budgets_16_okruzi_1925.csv"
+  }
+]
