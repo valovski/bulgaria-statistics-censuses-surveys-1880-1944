@@ -57,14 +57,14 @@ Following the **ICPSR / IPUMS / Clio Infra Verbatim Transcription Standard**, co
 
 No placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"-"`, `"..."`) are permitted anywhere in the 27 primary CSVs (enforced automatically by [`verify_all.py`](verify_all.py)).
 
-### 3.3. Transliteration standard (Bulgarian cyrillic to latin)
+### 3.3. Transliteration standard (Bulgarian Cyrillic to Latin)
 All English-language geographic, administrative, and institutional transliterations (`*_en` columns, variable names, and documentation) follow the official **Bulgarian Law on Transliteration (2009); Standardized System (*Обтекаема система*)**, endorsed internationally by **UNGEGN Resolution X/6 (2012)** and **BGN/PCGN (2013)** (e.g., *Vratsa*, *Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*, *Strumitsa*, *Gyumyurdzhina*, *okrug*, *oblast*, *chitalishta*). Original Bulgarian Cyrillic strings (`*_bg`)—and verbatim archival French spellings (`*_fr`) where printed in the bilingual NSI originals—are preserved intact alongside the standardized English columns.
 
 ---
 
-## 4. Verbatim codebook standard, semantic-drift audit and 4-Class derivation policy (D1–D4)
+## 4. Verbatim codebook standard, semantic-drift audit and 4-class derivation policy (D1–D4)
 
-### 4.1. Zero-Semantic-Imputation standard and pre-fix drift audit
+### 4.1. Zero-semantic-imputation standard and pre-fix drift audit
 To guarantee strict terminology fidelity between original NSI printed headers and machine-readable schemas, all `135` primary source tables across the 3-DOI collection (`81` in DOI #1, `27` in DOI #2, `27` in DOI #3; `2,768` source columns total) underwent a `100%` visual header-crop audit against original archival scans (assisted by **Google Gemini Hydrogen**, December 2026, complementing primary visual transcription and engineering performed with **Google Gemini Neon**, `High` thinking level; initially designated `Gemini 4 Neon`, December 2026).
 
 Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable name and `Literal EN Label` translates the verbatim printed Bulgarian (`Verbatim BG Header`) and French (`Verbatim FR Header`) headings without injecting modern editorial glosses or unprinted operational definitions. The `Official Source Definition` field records a definition **only** where printed explicitly in the NSI volume preface, table header, or footnote (`—` otherwise).
@@ -76,7 +76,7 @@ Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable nam
 | **DOI #3 (`1943–1991`)** | `27` | `10` (`37.0%`) | `50 / 590` (`8.47%`) | `46` literal renames (incl. `cons_bread_bakery_kg`; `*_mln_valuta_leva` guarded) |
 | **Pooled 3-DOI Archive** | **`135`** | **`37` (`27.4%`)** | **`151 / 2,768` (`5.46%`)** | **`145` literal column renames + `413` `*_en` fixes + `100.0%` (`2,073/2,073`) verbatim BG/FR headers** |
 
-### 4.2. Complete 4-Class derivation policy (D1–D4) and CI enforcement
+### 4.2. Complete 4-class derivation policy (D1–D4) and CI enforcement
 No variable is derived ad hoc. Every `curator_derived` variable across all three DOIs belongs to one of four complete classes, carries its exact mathematical formula in [`codebook_master.csv`](codebook_master.csv) and its standalone per-table codebook (`codebooks/<layer>/<table_stem>_codebook.md`), never overwrites a printed NSI cell, and is **100% excluded** from [`audit/sample_blind_audit.py`](audit/sample_blind_audit.py):
 
 - **Class D1; Exact Archival Margin Reconstruction (`A + B` or `Total − Subset`):** Complete complement or sub-sector sum reconstructed solely from printed cells on the same scan (e.g., `literate_female = total − male`, `urban = kingdom − rural`, `hospital_beds + sanatoria_beds`).
@@ -92,7 +92,7 @@ No variable is derived ad hoc. Every `curator_derived` variable across all three
 
 ## 5. Primary source methodological definitions, prefaces and verbatim sampling designs
 
-### 5.1. Verified primary-volume methodological Rules and chapter notes
+### 5.1. Verified primary-volume methodological rules and chapter notes
 Front-to-back inspection of the bilingual prefaces (*Предговор / Avant-propos*) and methodological notes across all 61 primary thematic publications surfaced the following universe definitions and structural breaks:
 
 - **1888–1900 Comparative 12-Okrug Census (`census_01_okruzi_1888_1900_comparative.csv`, `NSI010000284`, Preface pp. III–IV):** Urban status is strictly **legislative** (not population-threshold based, so Klisura, Mesemvria, and Sozopol are urban despite `<2,000` pop.). To preserve `1888–1900` comparability, surrounding hamlets/*mahali* around Troyan, Teteven, Etropole, Dupnitsa (`Stari-dol`), Tutrakan (`Kalimok`), and Lovech (`Izvordzhik`) were merged into those towns in `1900` as well, introducing a small rural admixture into pure urban totals.
@@ -140,7 +140,7 @@ Front-to-back inspection of the bilingual prefaces (*Предговор / Avant-
 ### 6.1. Complete table- and cell-level footnote registry
 Every cited source page across all `27/27` primary CSVs (`61` thematic statistical publications) was visually audited for table- and cell-level footnotes, source quirks, and scope exceptions. The complete verbatim registry—grouped by CSV filename for rapid lookup—is maintained separately in **[`ARCHIVAL_FOOTNOTES.md`](ARCHIVAL_FOOTNOTES.md)**.
 
-### 6.2. Cross-Edition seam harmonization and denominator guards
+### 6.2. Cross-edition seam harmonization and denominator guards
 Because DOI #2 extracts directly from primary thematic publications rather than splicing overlapping retrospective Yearbook vintages, no cross-edition Yearbook seams occur within primary tables. Two cross-volume domain harmonizations are enforced and explicitly flagged:
 - **`health_01_urban_causes_of_death_1927_1944.csv` (ICD-3 → ICD-4 → ICD-5 Classification Seam):** Across 16 annual NSI urban mortality publications (`1927–1944`), cause-of-death rubrics shifted across three international revisions (ICD-3, ICD-4, and ICD-5): harmonized broad cause aggregates are tagged with exact revision metadata, and derived OWID indicators compute strictly proportional urban mortality shares (`%` of urban deaths) rather than dividing urban deaths by national population.
 - **Cross-Layer Reconciliation Guards:** Layer 03 regional panels (`politics_01_elections_okrug_votes_1914_1923.csv` and `economy_01_farms_machinery_16_okruzi_1926.csv`) are deterministically verified to sum identically to Layer 01 / Layer 02 national totals inside [`verify_all.py`](verify_all.py).
@@ -216,16 +216,16 @@ In accordance with 2026 COPE, ICMJE, and *Scientific Data* AI transparency guide
 
 **Human Accountability:** The named curator; Vladimir Valovski, Sofia University "St. Kliment Ohridski" (ORCID: `0009-0000-6215-0707`; ROR: `https://ror.org/02jv3hz03`); defined the corpus scope, resolved all historical and methodological breaks, performs the independent blind visual audit, and accepts sole scholarly responsibility for all datasets and documentation; AI tools are not credited as co-authors.
 
-### 10.2. Maintenance, versioning and errata policy (datasheets for datasets, section 7)
+### 10.2. Maintenance, versioning and errata policy (Datasheets for Datasets, Section 7)
 This repository is maintained by Vladimir Valovski (`valovski`); transcription discrepancies, newly verified NSI errata, or schema issues can be reported via GitHub Issues. Releases follow `MAJOR.MINOR.PATCH` semantic versioning (`-alpha` suffix prior to curator manual audit and prose rewrite), and every Zenodo version DOI is immutable and permanently resolvable—corrections are published as new numbered versions documented in [`../CHANGELOG.md`](../CHANGELOG.md) rather than silently overwriting prior releases. Under the verbatim errata rule, original NSI printed arithmetic quirks and official *Печатни грешки / Поправки* slips are visually audited against source PDFs and documented transparently via `[QUIRK]` flags and `source_note`.
 
 ---
 
-## 11. Standardized digitization, derivation, and encoding Rules
+## 11. Standardized digitization, derivation, and encoding rules
 
 To ensure full reproducibility and eliminate undocumented editorial choices across all three companion collections (DOI #1 `1880–1942`, DOI #2 `1880–1944`, DOI #3 `1943–1991`), every table follows eight explicit rules enforced by automated CI checks (`datasets/audit_integrity.py` and `datasets/verify_all.py`):
 
-### 11.1 Four-Rule derivation charter and exact cell-level manifest (`cell_derivation_manifest.csv`)
+### 11.1. Four-rule derivation charter and exact cell-level manifest (`cell_derivation_manifest.csv`)
 
 The default rule for all substantive data columns is **no derivation**: estimation, interpolation, imputation, unweighted proxy averaging, and interpretive coding are forbidden. Any column containing even a single transformed or computed row is tagged `origin = curator_derived` at the column level (**One-Row-Contamination Rule**) so that blind printed-cell audits never sample a derived figure. At the cell level, [`datasets/cell_derivation_manifest.csv`](cell_derivation_manifest.csv) indexes every individually derived cell by exact coordinate (`csv_rel`, `csv_line`, `row_key`, `column_name`, `value`, `cell_origin`, `rule_id`, `derivation_class`, `exact_formula`, `source_citation`), preserving explicit printed-verbatim provenance for unchanged rows on hybrid columns:
 
@@ -238,7 +238,7 @@ The default rule for all substantive data columns is **no derivation**: estimati
 
 **Exact cell-level provenance for this collection (DOI #2, 1880–1944):** Out of **31,455** substantive non-key data cells across **27** tables, **28,232 (89.754%)** are transcribed verbatim from printed archival tables (including **3,523** verbatim printed cells within hybrid columns) and **3,223 (10.246%)** are logged individually in `datasets/cell_derivation_manifest.csv` (Rule 1: 568, Rule 2: 1,479, Rule 3: 135, Rule 4: 1,041).
 
-### 11.2 Eight explicit digitization and formatting standards
+### 11.2. Eight explicit digitization and formatting standards
 
 | Standard | Binding Rule Across All Three Companion DOIs |
 | :--- | :--- |
