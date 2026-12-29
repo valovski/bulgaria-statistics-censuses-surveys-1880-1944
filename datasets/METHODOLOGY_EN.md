@@ -8,14 +8,14 @@ This document details the archival provenance, digitization and verification wor
 
 ---
 
-## 1. Archival Scope, Provenance and Selection Criteria
+## 1. Archival scope, provenance and selection criteria
 
-### 1.1. Archival Provenance and Source Integrity
+### 1.1. Archival provenance and source integrity
 This collection complements the 23-volume *Statistical Yearbooks* corpus (DOI #1) with **61 primary censuses, special surveys, and thematic statistical publications** issued by the General Directorate of Statistics (GDS) of the Principality and Kingdom of Bulgaria between `1880` and `1944`, preserved by the National Statistical Institute Digital Library (`https://statlib.nsi.bg/bg`). Exact catalog identifiers (`NSI01000xxxx`), publication years, and direct NSI Digital Library URLs for all 61 source volumes are documented in [`../catalog.csv`](../catalog.csv); zero original PDFs or scanned page images are redistributed in this repository.
 
 From the `535` digitized pre-1945 thematic statistical publications, censuses, and surveys in the NSI Digital Library (`1880–1944`), volume selection followed an explicit two-stage triage combining programmatic catalog inventory with visual inspection of bilingual Bulgarian–French Tables of Contents (*Table des matières*). An LLM assisted in screening candidate series to prioritize high-utility sources for historical sociology, demography, political history, and economic history, with all final inclusion and exclusion decisions reviewed and validated by the curator.
 
-### 1.2. Selection Criteria, Unit-of-Analysis Architecture and FAIR Standards
+### 1.2. Selection criteria, unit-of-analysis architecture and FAIR standards
 This repository is a **curated core research dataset collection (`27` primary CSVs from `61` primary volumes)** rather than a cover-to-cover transcription of every local ledger; full inclusion and exclusion rationale is documented in [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md). Rather than forcing incompatible statistical universes (such as 1934 household-size matrices, 1925 77-item budgets, and 1880 Eastern Rumelia okolii) into a sparse synthetic panel, all `27` primary CSVs are strictly separated by **Unit of Analysis** into three layers following **ICPSR / CESSDA / Harvard Dataverse** conventions:
 
 | Layer | Directory | Tables | Unit of Analysis | Scope and Usage Notes |
@@ -28,9 +28,9 @@ Primary CSVs remain raw primary counts; derived comparative indicators (Effectiv
 
 ---
 
-## 2. Digitization, Verification and Blind Visual Audit Protocol (0% Raw OCR for Numbers)
+## 2. Digitization, verification and blind visual audit protocol (0% raw OCR for numbers)
 
-### 2.1. Visual Transcription and Deterministic Verification Pipeline
+### 2.1. Visual transcription and deterministic verification pipeline
 Historical Bulgarian thematic statistical publications (`1880–1944`) use archaic pre-1945 Cyrillic orthography (`ѣ`, `ѫ`, trailing `ъ`/`ь`), bilingual Bulgarian–French headers, dense multi-level spans, faint hairline dots/dashes, and variable letterpress ink density. Because standard OCR introduces severe digit-substitution (`3`/`8`, `5`/`6`, `0`/`6`) and column-shift errors on such grids, **zero raw OCR output was used for numeric transcription**:
 
 1. **High-Resolution Page Rendering and Visual Reading:** Every selected table was rendered from the original archival PDF (`NSI Digital Library`, `statlib.nsi.bg`) to `200–360 DPI` PNG page images via PyMuPDF (`fitz`) and transcribed visually using **Google Gemini Neon** (`High` thinking level; initially designated `Gemini 4 Neon`, December 2026), cross-checking Bulgarian and French column headers whenever bilingual headings were present.
@@ -38,17 +38,17 @@ Historical Bulgarian thematic statistical publications (`1880–1944`) use archa
 3. **Permanent Cross-Artifact Integrity Gate ([`audit_integrity.py`](audit_integrity.py)):** Executes **`5,800+` automated cross-artifact checks (`0` errors)** enforcing CSV hygiene, UNGEGN transliteration, 1:1 CSV–`codebook_master.csv`–standalone codebook parity, mandatory D1–D4 derivation documentation, zero stub placeholders, zero third-party scan leaks, and cryptographic `SHA256SUMS.txt` verification.
 4. **Targeted 400–600 DPI Zoom Resolution:** Whenever any deterministic check diverged from a printed total by even `1` unit, a zoomed `400–600 DPI` crop of the exact printed cell was re-read visually, reducing transcription errors to `0` and forensically confirming `17` genuine original GDS printing/addition typos.
 
-### 2.2. Seeded Stratified Blind Visual Audit Protocol
+### 2.2. Seeded stratified blind visual audit protocol
 Prior to freezing the formal `v1.0.0` Zenodo release for peer-reviewed submission, the curator executes an independent, reproducible stratified random blind visual audit ([`audit/sample_blind_audit.py`](audit/sample_blind_audit.py), `seed = 2026`) of **`n = 150` cells per DOI (`450` pooled across DOIs #1–#3)** drawn strictly from independent, non-summing `printed_primary` cells across all 3 layers (100% excluding totals and all `curator_derived` variables) against local archival page renders. Results are reported as pure text/CSV in [`audit/README.md`](audit/README.md) with exact verbatim accuracy, exact conservative 95% Clopper–Pearson confidence intervals, Horvitz–Thompson layer weights, and a complete error taxonomy, redistributing zero third-party NSI scan images.
 
 ---
 
-## 3. Verbatim Transcription, Transliteration and Missingness Standards
+## 3. Verbatim transcription, transliteration and missingness standards
 
-### 3.1. Verbatim Transcription and Original Source Quirks
+### 3.1. Verbatim transcription and original source quirks
 Following the **ICPSR / IPUMS / Clio Infra Verbatim Transcription Standard**, confirmed original GDS printing and addition errors are **never silently altered** in primary CSVs. All `17` confirmed quirks are preserved verbatim as printed and documented explicitly in `source_note`, logged as `[QUIRK]` in [`verify_all.py`](verify_all.py), and cataloged in [`CODEBOOK.md`](CODEBOOK.md) and [`ARCHIVAL_FOOTNOTES.md`](ARCHIVAL_FOOTNOTES.md). In two structural summary-row defects where an entire administrative unit was omitted (`NSI010000145` p. 66 omitting Salonica Sandjak from the printed Salonica Vilayet Primary subtotal) or two recap row labels were transposed (`NSI010000145` p. 84 swapping Skopje and Salonica Secondary recap labels), the primary CSV records the verified unit-table reconstruction while explicitly documenting the exact printed defect in `source_note` and `CODEBOOK.md`.
 
-### 3.2. Missingness and Zero Semantics Across Formats
+### 3.2. Missingness and zero semantics across formats
 
 | Original NSI Print Symbol | Statistical Meaning | Primary CSV | Excel `.xlsx` | SPSS `.sav` | Python / R |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -57,14 +57,14 @@ Following the **ICPSR / IPUMS / Clio Infra Verbatim Transcription Standard**, co
 
 No placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"-"`, `"..."`) are permitted anywhere in the 27 primary CSVs (enforced automatically by [`verify_all.py`](verify_all.py)).
 
-### 3.3. Transliteration Standard (Bulgarian Cyrillic to Latin)
+### 3.3. Transliteration standard (Bulgarian cyrillic to latin)
 All English-language geographic, administrative, and institutional transliterations (`*_en` columns, variable names, and documentation) follow the official **Bulgarian Law on Transliteration (2009); Standardized System (*Обтекаема система*)**, endorsed internationally by **UNGEGN Resolution X/6 (2012)** and **BGN/PCGN (2013)** (e.g., *Vratsa*, *Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*, *Strumitsa*, *Gyumyurdzhina*, *okrug*, *oblast*, *chitalishta*). Original Bulgarian Cyrillic strings (`*_bg`)—and verbatim archival French spellings (`*_fr`) where printed in the bilingual NSI originals—are preserved intact alongside the standardized English columns.
 
 ---
 
-## 4. Verbatim Codebook Standard, Semantic-Drift Audit and 4-Class Derivation Policy (D1–D4)
+## 4. Verbatim codebook standard, semantic-drift audit and 4-Class derivation policy (D1–D4)
 
-### 4.1. Zero-Semantic-Imputation Standard and Pre-Fix Drift Audit
+### 4.1. Zero-Semantic-Imputation standard and pre-fix drift audit
 To guarantee strict terminology fidelity between original NSI printed headers and machine-readable schemas, all `135` primary source tables across the 3-DOI collection (`81` in DOI #1, `27` in DOI #2, `27` in DOI #3; `2,768` source columns total) underwent a `100%` visual header-crop audit against original archival scans (assisted by **Google Gemini Hydrogen**, December 2026, complementing primary visual transcription and engineering performed with **Google Gemini Neon**, `High` thinking level; initially designated `Gemini 4 Neon`, December 2026).
 
 Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable name and `Literal EN Label` translates the verbatim printed Bulgarian (`Verbatim BG Header`) and French (`Verbatim FR Header`) headings without injecting modern editorial glosses or unprinted operational definitions. The `Official Source Definition` field records a definition **only** where printed explicitly in the NSI volume preface, table header, or footnote (`—` otherwise).
@@ -76,7 +76,7 @@ Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable nam
 | **DOI #3 (`1943–1991`)** | `27` | `10` (`37.0%`) | `50 / 590` (`8.47%`) | `46` literal renames (incl. `cons_bread_bakery_kg`; `*_mln_valuta_leva` guarded) |
 | **Pooled 3-DOI Archive** | **`135`** | **`37` (`27.4%`)** | **`151 / 2,768` (`5.46%`)** | **`145` literal column renames + `413` `*_en` fixes + `100.0%` (`2,073/2,073`) verbatim BG/FR headers** |
 
-### 4.2. Complete 4-Class Derivation Policy (D1–D4) and CI Enforcement
+### 4.2. Complete 4-Class derivation policy (D1–D4) and CI enforcement
 No variable is derived ad hoc. Every `curator_derived` variable across all three DOIs belongs to one of four complete classes, carries its exact mathematical formula in [`codebook_master.csv`](codebook_master.csv) and its standalone per-table codebook (`codebooks/<layer>/<table_stem>_codebook.md`), never overwrites a printed NSI cell, and is **100% excluded** from [`audit/sample_blind_audit.py`](audit/sample_blind_audit.py):
 
 - **Class D1; Exact Archival Margin Reconstruction (`A + B` or `Total − Subset`):** Complete complement or sub-sector sum reconstructed solely from printed cells on the same scan (e.g., `literate_female = total − male`, `urban = kingdom − rural`, `hospital_beds + sanatoria_beds`).
@@ -90,9 +90,9 @@ No variable is derived ad hoc. Every `curator_derived` variable across all three
 
 ---
 
-## 5. Primary Source Methodological Definitions, Prefaces and Verbatim Sampling Designs
+## 5. Primary source methodological definitions, prefaces and verbatim sampling designs
 
-### 5.1. Verified Primary-Volume Methodological Rules and Chapter Notes
+### 5.1. Verified primary-volume methodological Rules and chapter notes
 Front-to-back inspection of the bilingual prefaces (*Предговор / Avant-propos*) and methodological notes across all 61 primary thematic publications surfaced the following universe definitions and structural breaks:
 
 - **1888–1900 Comparative 12-Okrug Census (`census_01_okruzi_1888_1900_comparative.csv`, `NSI010000284`, Preface pp. III–IV):** Urban status is strictly **legislative** (not population-threshold based, so Klisura, Mesemvria, and Sozopol are urban despite `<2,000` pop.). To preserve `1888–1900` comparability, surrounding hamlets/*mahali* around Troyan, Teteven, Etropole, Dupnitsa (`Stari-dol`), Tutrakan (`Kalimok`), and Lovech (`Izvordzhik`) were merged into those towns in `1900` as well, introducing a small rural admixture into pure urban totals.
@@ -101,7 +101,7 @@ Front-to-back inspection of the bilingual prefaces (*Предговор / Avant-
 - **1910–1929 Criminal Statistics (`justice_01_convicted_comparative_1910_1929.csv`, `NSI010000985`, Preface footnote):** The "criminally responsible population" (*вменяемо население*) denominator is defined as persons aged **`10+` years, excluding the mentally ill/impaired AND deaf-mutes (*глухонемите*)**.
 - **1914–1920 Parliamentary Elections (`politics_01_elections_national_parties_1908_1923.csv` and `politics_01_elections_okrug_votes_1914_1923.csv`, `NSI010000744`, Introductory Notes p. IV):** Voting became legally **compulsory** (*задължително*) in `1920` (XIX ONS) under Art. 96 of the Electoral Law (Decree No. 361 of `3.XII.1919`), driving the sharp `1920` turnout surge relative to `1914` and `1919`. Raw precinct journals and voter rolls were destroyed by the National Assembly Chancellery after validation for `6` urban + `57` rural precincts in `1914` (XVII ONS) and for **all precincts of Byala Slatina okolia** in `1920` (XIX ONS). Urban electorates exceeding 25% of population reflect unpurged permanent emigrants and temporary residents on municipal rolls.
 - **1925 Household Budgets (`households_01_budgets_3_classes_1925.csv` and `households_01_budgets_16_okruzi_1925.csv`, `NSI010014065`, Preface p. VI):** Covers **March 1925 (one-month budget diary)** across civil servants/liberal professions, artisans, and workers; not a full 12-month survey like the `1927–1928` budget survey in DOI #1.
-- **1926 vs. 1934 Agricultural Censuses (`economy_01_farms_machinery_16_okruzi_1926.csv`, `economy_04_farm_tenure_machinery_1926_1934.csv`, `NSI010001058`, `NSI010001387`, `SG 1942` p. 857):** Absentee landowners who did not cultivate their land themselves were counted as farms in `1926` but excluded in `1934` (recorded separately on Card Г); "permanently occupied" = `≥6` months/year (children `10–14`, men `15–74`, women `15–64`).
+- **1926 vs. 1934 Agricultural Censuses (`economy_01_farms_machinery_16_okruzi_1926.csv`, `economy_04_farm_tenure_machinery_1926_1934.csv`, `NSI010001058`, `NSI010001387`, `SG 1942` p. 857):** Absentee landowners who did not cultivate their land themselves were counted as farms in `1926` but excluded in `1934` (recorded separately on Card Г): "permanently occupied" = `≥6` months/year (children `10–14`, men `15–74`, women `15–64`).
 - **1934 Census Vol. I; Literacy and Education (`census_01_1934_religion_language_education.csv`, `NSI010000901`, Preface p. VII):** **All children enrolled in 1st grade (*I отделение*) were coded as illiterate** (`0` literate in age group `0–7` by definition). Students currently enrolled in 1st yr progymnasium, 4th yr gymnasium, or 1st semester university were coded as **incomplete** at that level.
 - **1934 Census Vol. III; Active Population and `1926 → 1934` Class Break (`census_02_active_pop_class_1910_1934.csv`, `NSI010001322`, Preface pp. V–VI):** "Active population" includes **rentiers, property-income recipients, pensioners, AND all rural household members (men `15–74`, women `15–64`) who declared no occupation when the household head was an independent farmer** (except disabled persons and students). Crucially, vocational-school students were coded as **workers/apprentices** in `1926` but reclassified as **inactive** in `1934`, while cashiers, accountants, typists, and clerks across sectors were shifted into *"Trade, Credit and Insurance"* in `1934`.
 - **1934 Urban Housing Census (`housing_01_urban_materials_utilities_1934.csv`, `NSI010007969`, Notes pp. IV–V):** The legal criterion for a separate dwelling unit is an **independent kitchen** (2+ households sharing one kitchen = 1 dwelling). Habitable rooms **include kitchens and vestibules** (excluding basements, pantries, hallways). The `1892` building census excluded non-residential buildings (unlike `1887` and `1900–1934`).
@@ -114,54 +114,54 @@ Front-to-back inspection of the bilingual prefaces (*Предговор / Avant-
 - **1926 Establishments Census (`economy_02_establishments_census_1926.csv`, `NSI010000921`, Introduction p. V):** Conducted simultaneously with the population census on **`31 December 1926`**. GDS explicitly warns of a **winter-season downward bias**: seasonal industries were either omitted or recorded with reduced personnel, and most non-seasonal industries had also curtailed operations at the winter census date.
 - **1926 Farms Census — Sample vs. Complete and Public-Land Removal (`economy_01_farms_machinery_16_okruzi_1926.csv`, `NSI010001058`, Preface p. V):** GDS first executed a **representative sample tabulation (`Sept 1928 – Aug 1929`)** (reflected in preliminary `SG 1931` Yearbook totals of `734,191` farms), followed by an **complete tabulation (`completed June 1932`)**. Throughout `1933`, GDS **removed all public-land cards (*обществени земи*)** from the final census volume tables after finding that public lands had been only partially enumerated — so the definitive `1935` volume (`750,613` farms) covers private individual and corporate farms only.
 
-### 5.2. Verbatim Sampling Designs, Reference Dates and Key Archival Breaks
+### 5.2. Verbatim sampling designs, reference dates and key archival breaks
 *Visually audited directly from introductory chapters and reproduced forms in the primary NSI Digital Library PDFs:*
 
 - **1925 Household Budgets (`NSI010014065` Book II and cross-referenced `NSI010014064` Book I, pp. V–VIII and Form PDF pp. 13–17):**
-  - **Universe and non-probability recruitment:** Strictly **urban households only** (*zero rural/peasant households*). Non-probability purposive sample hand-picked from *"the most enlightened and intelligent household heads"* (`NSI010014064` p. V); labor inspectors selected workers/artisans exclusively inside inspectorate seat cities, while state institutions could legally compel civil servants if volunteers fell short (`p. VI`).
+  - **Universe and non-probability recruitment:** Strictly **urban households only** (*zero rural/peasant households*). Non-probability purposive sample hand-picked from *"the most enlightened and intelligent household heads"* (`NSI010014064` p. V): labor inspectors selected workers/artisans exclusively inside inspectorate seat cities, while state institutions could legally compel civil servants if volunteers fell short (`p. VI`).
   - **Attrition and Sofia worker non-response:** `1,487` households reached → `1,385` usable processed (`1,243` civil servants [280 Sofia + 963 other cities], `60` artisans, `82` workers; `102` non-civil-servant returns dropped). **Sofia worker/artisan recruitment failed completely** (`p. VIII`: all Sofia worker/artisan returns were rejected as inaccurate).
-  - **Reference window and accounting rules:** Daily bookkeeping covered **1 month (March 1925)** combined with **1/12th of retrospective calendar-year 1924** annual durables/income (`pp. V–VI`). Uses an **inverted Engel Quet** scale (male 25+ = `1.00`, female 21+ = `0.857`, infant = `0.286`; typical household = `4` consumption units). Domestic servants are counted as household members (their cash wages/board in expenditure, personal income excluded); **no imputed rent** for owner-occupied homes; home-sewn garments record materials cost only.
+  - **Reference window and accounting rules:** Daily bookkeeping covered **1 month (March 1925)** combined with **1/12th of retrospective calendar-year 1924** annual durables/income (`pp. V–VI`). Uses an **inverted Engel Quet** scale (male 25+ = `1.00`, female 21+ = `0.857`, infant = `0.286`: typical household = `4` consumption units). Domestic servants are counted as household members (their cash wages/board in expenditure, personal income excluded): **no imputed rent** for owner-occupied homes; home-sewn garments record materials cost only.
 - **1926 Establishments Census (`NSI010000921`, pp. V–XX, `Карта З`):**
-  - **Fieldwork biases explicitly admitted by GDS:** Conducted on **31 December 1926** jointly with population/farm censuses to cut budget costs (`p. VI`), introducing **winter seasonal undercount** (`pp. V, X`), **residence-based enumeration** (filled at proprietor's home rather than workplace, creating omission and partnership double-card risks, `pp. VI, XI`), and overloaded agents (**`~30%` of cards irregular**, requiring local follow-up queries, `p. XIV`). State railways, posts, telegraphs, and telephones were excluded (`p. VIII`); enterprise-level linking failed (`p. IX`), leaving establishment-level tables only.
-  - **Thresholds and concepts:** Zero size threshold beyond independent own-account activity (`p. X`); home industry definition explicitly broader than Western European norms (`p. X`); worker deduplication across multiple jobs was possible only for proprietors (`p. XI`); single-owner establishments whose proprietor had another main occupation appear as **"0 occupied persons"** (`p. XI`); results are non-comparable with the 1926 Personal Occupational Census (`pp. XV–XVI`).
+  - **Fieldwork biases explicitly admitted by GDS:** Conducted on **31 December 1926** jointly with population/farm censuses to cut budget costs (`p. VI`), introducing **winter seasonal undercount** (`pp. V, X`), **residence-based enumeration** (filled at proprietor's home rather than workplace, creating omission and partnership double-card risks, `pp. VI, XI`), and overloaded agents (**`~30%` of cards irregular**, requiring local follow-up queries, `p. XIV`). State railways, posts, telegraphs, and telephones were excluded (`p. VIII`): enterprise-level linking failed (`p. IX`), leaving establishment-level tables only.
+  - **Thresholds and concepts:** Zero size threshold beyond independent own-account activity (`p. X`): home industry definition explicitly broader than Western European norms (`p. X`): worker deduplication across multiple jobs was possible only for proprietors (`p. XI`): single-owner establishments whose proprietor had another main occupation appear as **"0 occupied persons"** (`p. XI`): results are non-comparable with the 1926 Personal Occupational Census (`pp. XV–XVI`).
 - **1934 Buildings / Urban Housing Census (`NSI010007969`, PDF pp. 4–12, `Карта Д`):**
   - **Scope and breaks:** Full-count census (`31 December 1934`), but detailed dwelling/room/rent tables were tabulated **only for towns** (villages appear in 1 building-use table only, PDF pp. 4–5). Sofia figures differ from the 1935 special Sofia booklet due to revised building groups (`p. 5`). Five explicit comparability breaks vs. 1926 (`p. 7`), notably detached household outbuildings without living rooms (separate kitchens/*мутваци*, cellars, ovens) shifting into residential buildings in 1934.
-  - **Definitions:** Building = separate roof (incl. inhabited railcars/barges; excl. unfinished/ruined/light wattle structures); separate dwelling = independent kitchen (multiple households sharing a kitchen = 1 dwelling, PDF p. 10); **habitable room explicitly INCLUDES kitchens and vestibules** (excludes bathrooms, cellars, corridors, pantries); rent excludes lighting and normalizes furnished units to unfurnished equivalents.
+  - **Definitions:** Building = separate roof (incl. inhabited railcars/barges; excl. unfinished/ruined/light wattle structures): separate dwelling = independent kitchen (multiple households sharing a kitchen = 1 dwelling, PDF p. 10): **habitable room explicitly INCLUDES kitchens and vestibules** (excludes bathrooms, cellars, corridors, pantries): rent excludes lighting and normalizes furnished units to unfurnished equivalents.
 - **1909/10 Encouraged Industry and Workers Inquiry (`NSI010014049` and `NSI010014042`, pp. IX–LIV):**
   - **Restricted statutory universe:** Covered only **`261` state-encouraged private establishments** (under 1894/1905/1909 Laws) + **`5` state enterprises** (Pernik and Bobov-Dol mines; Sofia, Ruse, Burgas railway workshops) = **`266` establishments** total; excludes State Printing House, military arsenals, and unprivileged private factories (`NSI010014042` pp. IX–XVII).
-  - **Dual-period non-comparability and quality limits:** General Review (`NSI010014042`) reflects full **calendar year 1909** payroll averages, whereas Workers (`NSI010014049`, `12,918` workers, `244` missing wages) is a non-synchronized **May–September 1910** (private) / **November–December 1910** (state) on-site snapshot of **worker-declared daily wages and hours** (excl. breaks); explicitly non-comparable (`NSI010014049` pp. VII–VIII). Fieldwork hit seasonal lulls in milling/sugar/oils, Sliven textile strikes, **`22.6%` establishment form errors** (`60/266`), and `15–20%` accounting margin of error in textiles/milling (`p. XXVIII`). **"Men" / "Women"** (`мъже` / `жени`) include **all ages including child workers** (`NSI010014049` p. VIII).
+  - **Dual-period non-comparability and quality limits:** General Review (`NSI010014042`) reflects full **calendar year 1909** payroll averages, whereas Workers (`NSI010014049`, `12,918` workers, `244` missing wages) is a non-synchronized **May–September 1910** (private) / **November–December 1910** (state) on-site snapshot of **worker-declared daily wages and hours** (excl. breaks): explicitly non-comparable (`NSI010014049` pp. VII–VIII). Fieldwork hit seasonal lulls in milling/sugar/oils, Sliven textile strikes, **`22.6%` establishment form errors** (`60/266`), and `15–20%` accounting margin of error in textiles/milling (`p. XXVIII`). **"Men" / "Women"** (`мъже` / `жени`) include **all ages including child workers** (`NSI010014049` p. VIII).
 - **1934 Census (`NSI010000901`, pp. V–XI, `Домакинска карта А`):**
   - **31 December 1934** *de facto* population (`налично население`). Irregular household cards reached `12.5%–35.4%` in towns and `8.4%–18.7%` in villages (`p. X`), forcing fertility tabulation onto towns + a 1/10th rural sample. **All children aged `0–7` (incl. 1st-grade pupils) are classified as illiterate** (`p. V`). **Ethnicity (`народност`) was suppressed in publication** and mother tongue replaced by **spoken language (`говорим език`)** (`pp. V, IX`).
 
 ---
 
-## 6. Table- and Cell-Level Footnote Audit, Cross-Edition Seams and Official Errata
+## 6. Table- and cell-level footnote audit, cross-edition seams and official errata
 
-### 6.1. Complete Table- and Cell-Level Footnote Registry
+### 6.1. Complete table- and cell-level footnote registry
 Every cited source page across all `27/27` primary CSVs (`61` thematic statistical publications) was visually audited for table- and cell-level footnotes, source quirks, and scope exceptions. The complete verbatim registry—grouped by CSV filename for rapid lookup—is maintained separately in **[`ARCHIVAL_FOOTNOTES.md`](ARCHIVAL_FOOTNOTES.md)**.
 
-### 6.2. Cross-Edition Seam Harmonization and Denominator Guards
+### 6.2. Cross-Edition seam harmonization and denominator guards
 Because DOI #2 extracts directly from primary thematic publications rather than splicing overlapping retrospective Yearbook vintages, no cross-edition Yearbook seams occur within primary tables. Two cross-volume domain harmonizations are enforced and explicitly flagged:
-- **`health_01_urban_causes_of_death_1927_1944.csv` (ICD-3 → ICD-4 → ICD-5 Classification Seam):** Across 16 annual NSI urban mortality publications (`1927–1944`), cause-of-death rubrics shifted across three international revisions (ICD-3, ICD-4, and ICD-5); harmonized broad cause aggregates are tagged with exact revision metadata, and derived OWID indicators compute strictly proportional urban mortality shares (`%` of urban deaths) rather than dividing urban deaths by national population.
+- **`health_01_urban_causes_of_death_1927_1944.csv` (ICD-3 → ICD-4 → ICD-5 Classification Seam):** Across 16 annual NSI urban mortality publications (`1927–1944`), cause-of-death rubrics shifted across three international revisions (ICD-3, ICD-4, and ICD-5): harmonized broad cause aggregates are tagged with exact revision metadata, and derived OWID indicators compute strictly proportional urban mortality shares (`%` of urban deaths) rather than dividing urban deaths by national population.
 - **Cross-Layer Reconciliation Guards:** Layer 03 regional panels (`politics_01_elections_okrug_votes_1914_1923.csv` and `economy_01_farms_machinery_16_okruzi_1926.csv`) are deterministically verified to sum identically to Layer 01 / Layer 02 national totals inside [`verify_all.py`](verify_all.py).
 
-### 6.3. Official NSI Printed Errata (*Печатни грешки / Поправки*) Audit
+### 6.3. Official NSI printed errata (*Печатни грешки / Поправки*) audit
 All `61` cited thematic publications (including `30` image-only volumes with printed Errata slips) were visually audited at 200 DPI:
-- **Applied Official Erratum (`1` volume, `2` rows / `4` cells):** `justice_01_convicted_comparative_1910_1929.csv` (`NSI010000985`, Errata PDF p. 71 → p. 48 cols 5 and 15, `1922` `D_convicted_by_nationality`): Turks `females` corrected `78 → 81` (`total` `872 → 875`, verified via sub-tables pp. 47–48 `0+24+57+0=81`) and Romani `females` corrected `77 → 74` (`total` `491 → 488`; grand total invariant). All other Errata entries on cited DOI #2 volumes were either already incorporated or touched non-extracted tables.
+- **Applied Official Erratum (`1` volume, `2` rows / `4` cells):** `justice_01_convicted_comparative_1910_1929.csv` (`NSI010000985`, Errata PDF p. 71 → p. 48 cols 5 and 15, `1922` `D_convicted_by_nationality`): Turks `females` corrected `78 → 81` (`total` `872 → 875`, verified via sub-tables pp. 47–48 `0+24+57+0=81`) and Romani `females` corrected `77 → 74` (`total` `491 → 488`: grand total invariant). All other Errata entries on cited DOI #2 volumes were either already incorporated or touched non-extracted tables.
 
 ---
 
-## 7. Cross-DOI Reconciliation and Structural Discontinuities (`1880–1991`)
+## 7. Cross-DOI reconciliation and structural discontinuities (`1880–1991`)
 
-### 7.1. Territorial, Monetary, Calendar and Accounting Discontinuities
+### 7.1. Territorial, monetary, calendar and accounting discontinuities
 Researchers using these primary thematic publications across `1880–1944` must control for five major structural breaks:
 1. **1885 Unification:** Pre-1885 Eastern Rumelia (`demography_01_eastern_rumelia_okruzi_1880_1885.csv`) was an autonomous Ottoman province distinct from the Principality of Bulgaria.
 2. **1901 Administrative Reform:** `22` early Okruzi were consolidated into `12` Okruzi (`96,345.5 km²`). `census_01_okruzi_1888_1900_comparative.csv` uses NSI Director P. Germanov's (1907) official retroactive harmonization of `1887`, `1892`, and `1900` onto identical 1901 Okrug borders.
 3. **1913–1919 Territorial Shifts and 1916 Calendar Reform:** Balkan Wars (addition of Pirin Macedonia, Western Thrace, Rhodopes; loss of Southern Dobruja in 1913) and Treaty of Neuilly (1919 loss of Western Thrace, Strumitsa, Western Outlands) reshaped electoral and regional jurisdictions (`Gyumyurdzhina`, `Odrin`, `Strumitsa` in `1914/1919` vs. `Mastanli`, `Pashmakli`, `Petrich` in `1920–1923`). Bulgaria also adopted the Gregorian calendar on `31 March 1916` (next day `14 April 1916`).
-4. **1934 Administrative Reform and 1940 Treaty of Craiova:** `16` interwar Okruzi were consolidated into `7` Oblasti in May 1934 (mapped in `region_crosswalk_1880_1934.csv`); Southern Dobruja was restored in September 1940 (affecting `1941–1944` wartime industry, urban deaths, and cooperatives).
-5. **Currency Regimes:** Pre-WWI monetary tables (`1886–1905` trade, `1904` industry, `1909` wages) are denominated in **Gold Leva** (`1 gold lev = 1 French franc`); interwar and WWII tables (`1925` budgets, `1939–1944` industry) are denominated in **Paper / Stabilized Leva** subject to post-WWI and WWII inflation.
+4. **1934 Administrative Reform and 1940 Treaty of Craiova:** `16` interwar Okruzi were consolidated into `7` Oblasti in May 1934 (mapped in `region_crosswalk_1880_1934.csv`): Southern Dobruja was restored in September 1940 (affecting `1941–1944` wartime industry, urban deaths, and cooperatives).
+5. **Currency Regimes:** Pre-WWI monetary tables (`1886–1905` trade, `1904` industry, `1909` wages) are denominated in **Gold Leva** (`1 gold lev = 1 French franc`): interwar and WWII tables (`1925` budgets, `1939–1944` industry) are denominated in **Paper / Stabilized Leva** subject to post-WWI and WWII inflation.
 
-### 7.2. Cross-DOI Reconciliation Matrix (`1880–1991`)
+### 7.2. Cross-DOI reconciliation matrix (`1880–1991`)
 This collection (DOI #2) pairs directly with the 23-volume *Statistical Yearbooks* collection ([DOI #1](https://github.com/valovski/bulgaria-statistics-1880-1942)) and the PRB archive ([DOI #3](https://github.com/valovski/bulgaria-statistics-prb-1943-1991); full cross-repository guide in [`../CROSS_DOI_GUIDE.md`](../CROSS_DOI_GUIDE.md)). Cross-repository reconciliation confirms exact fidelity and distinguishes definitive primary volumes from retrospective Yearbook vintages:
 
 | Overlapping Domain | DOI #2 (Censuses and Thematic Publications) | Companion DOI (#1 or #3) | Reconciliation Result |
@@ -170,39 +170,39 @@ This collection (DOI #2) pairs directly with the 23-volume *Statistical Yearbook
 | **1934 Households Total** | `1,284,993` (`365,059` Urban + `919,934` Rural; `census_03_households_religion_marital_1934.csv`) | DOI #1: `1,284,943` (`households_01_size_by_class_1934.csv`, `1942_Г34` p. 33) | **Exact `-50` difference** independently confirming the documented `1942_Г34` p. 33 print typo (`336` vs. `386`). |
 | **1926 Farms (16 Okruzi)** | `750,613` farms, `42,910,815.6` dca (`economy_01_farms_machinery_16_okruzi_1926.csv`, **definitive** 1935 volume `NSI010001058`) | DOI #1: `734,191` farms, `44,699,870.2` dca (`okruzi_03_socioeconomic_profile_1926_1930.csv`, `1931_Г23` **preliminary** vintage) | Authentic **definitive vs. preliminary NSI vintage revision** (`+16,422` farms); use DOI #2 for final 1926 agrarian totals. |
 | **1891–1905 Foreign Trade** | Exact single gold leva across 19 bilateral partners (`economy_01_trade_partners_1886_1905.csv`; 1895 imports `69,020,295`) | DOI #1: Rounded to `1,000` gold leva (`economy_06_foreign_trade_1891_1941.csv`; 1895 imports `69,020k`) | **Exact match** to the rounded thousand leva across all overlapping years. |
-| **1908–1923 Parliamentary Elections** | Party-level national votes and seats + Okrug × party tallies (`1908–1923`) | DOI #1: Aggregate electorate, turnout and seats (`1903–1940`) | **Complementary granularity** (partisan fragmentation / ENP in DOI #2; long-run turnout in DOI #1). |
+| **1908–1923 Parliamentary Elections** | Party-level national votes and seats + Okrug by party tallies (`1908–1923`) | DOI #1: Aggregate electorate, turnout and seats (`1903–1940`) | **Complementary granularity** (partisan fragmentation / ENP in DOI #2; long-run turnout in DOI #1). |
 | **1943–1944 Wartime Overlap** | Closes Kingdom series (`1939–1944` industry, `1927–1944` urban mortality) | DOI #3: Opens postwar PRB series (`1943–1991`) in post-1940 borders and MPS accounting | **Explicit regime separation**: bridgeable via [`../CROSS_DOI_GUIDE.md`](../CROSS_DOI_GUIDE.md) without silent splicing. |
 
 ---
 
-## 8. Epistemological Reflection and Comparative Regime Bias
+## 8. Epistemological reflection and comparative regime bias
 
-### 8.1. Statistical Categories as State Constructions, Censorship and Ecological Fallacy
+### 8.1. Statistical categories as state constructions, censorship and ecological fallacy
 Official historical statistics are never neutral mirrors of social reality; they are instruments of state categorization and administrative reach (Desrosières, 1998; Hacking, 1990). Categories in these primary volumes—such as legislative urban status (`1888–1900`), statutory `"encouraged industry"` thresholds (`1904/1909`), ecclesiastical `"Orthodox divorces"` (`1886–1900`), `"criminally responsible population"` excluding deaf-mutes (`1910–1929`), and the `1934` replacement of ethnicity (*народност*) with spoken language (*говорим език*)—reflect legal and political priorities of the Kingdom of Bulgaria rather than timeless sociological constructs. Likewise, political and fieldwork constraints shape coverage directly: purposive recruitment failed to capture Sofia workers in `1925`, winter enumeration depressed `1926` establishment counts, and post-1934 authoritarian censorship suppressed national ethnicity tabulations. Finally, because all `27` tables report published aggregates or survey-cell averages rather than individual microdata, researchers must guard against the **ecological fallacy** (Robinson, 1950): aggregate regional or class-level correlations cannot establish individual-level causal relationships.
 
-### 8.2. Comparative Epistemology: Asymmetric State-Statistical Bias Across Regimes (`1880–1944` vs. `1943–1991`)
+### 8.2. Comparative epistemology: Asymmetric state-statistical bias across regimes (`1880–1944` vs. `1943–1991`)
 Researchers bridging across all three companion DOIs must account for structurally asymmetric institutional biases between Bulgaria's two historical regimes. In the **Kingdom of Bulgaria (`1880–1944`, DOI #1 and DOI #2)**, statistical prefaces of the General Directorate of Statistics are unusually candid about fieldwork limitations—openly reporting `~30%` irregular cards in the 1926 Establishments Census, total failure to recruit Sofia workers/artisans in the 1925 Household Budgets survey, and `15–20%` accounting error margins in 1909/10 industrial output—yet the underlying data suffer from weaker rural administrative reach, urban/civil-servant sampling skew, wartime mobilization gaps (`1913–1918`), and post-1934 authoritarian censorship (`народност` omitted in the 1934 census publication, strikes outlawed after 1936, and `1941–1944` wartime annexed-territory scope shifts).
 
 By contrast, publications of the **People's Republic of Bulgaria (`1943–1991`, DOI #3)** produced by the Central Statistical Office (TsSU) achieve near-universal administrative coverage, yet reflect state-socialist accounting and political incentives: the Material Product System (MPS) excludes non-material services relative to Western SNA accounts, state-fixed retail price indices mask repressed inflation, non-anonymous local interviewing produced documented social-desirability concealment (`31.45%` of self-declared "formerly religious" respondents in *Town and Village '86* were still rated religious by their entourage, `NSI010004148` p. 227), and politically sensitive series suffered outright suppression or multi-decade publication delays (1946 Census Vol. II held unpublished until 1970; post-1965 ethnic distributions omitted during the Revival Process).
 
 ---
 
-## 9. Ethics, CARE Principles, Zero-PII and Licensing Hygiene
+## 9. Ethics, CARE principles, Zero-PII and licensing hygiene
 
-### 9.1. Historical Terminology (CARE) and Zero-PII Exemption
+### 9.1. Historical terminology (CARE) and Zero-PII exemption
 In accordance with the **CARE Principles for Indigenous and Historical Data Governance**, original state statistical classifications of ethnic, religious, linguistic, and legal-deviance groups—including archaic historical labels such as *„цигани"*, *„българо-мохамедани"*, *„израилтяни"*, police-attributed *„причини за самоубийство"*, the 1934 suppression of *„народност"*, the 1946 merging of Bulgarian Muslims into *„българи"*, and the post-1965 / 1985–1989 Revival Process suppression of ethnic tables—are preserved verbatim as **state administrative categories** for documentary fidelity, without endorsing those classifications. All tables consist exclusively of **aggregated macro-level published official tabulations (`1880–1991`)**: the collection contains **zero individual microdata**, **zero personally identifiable information (PII)**, and **zero re-identification risk** for living individuals, rendering it exempt from IRB and GDPR personal-data processing requirements.
 
-### 9.2. Licensing Hygiene and Source Attribution
+### 9.2. Licensing hygiene and source attribution
 The curator's **CC BY 4.0** license ([`../LICENSE`](../LICENSE)) applies exclusively to the curated CSVs, schemas, code, and documentation. Primary official statistical publications (`1880–1944`) issued by the General Directorate of Statistics of the Principality and Kingdom of Bulgaria remain official public-domain documents under Bulgarian Copyright Act Art. 4 (`https://statlib.nsi.bg/bg`). Zero third-party NSI scan images or original archival PDFs are redistributed in this repository.
 
 ---
 
-## 10. AI-Assistance Disclosure, Component Audit Matrix and Maintenance Policy
+## 10. AI-Assistance disclosure, component audit matrix and maintenance policy
 
-### 10.1. 2026 AI-Assistance Disclosure and Component Audit Matrix (COPE / ICMJE / *Scientific Data*)
+### 10.1. 2026 AI-Assistance disclosure and component audit matrix (COPE / ICMJE / *Scientific data*)
 In accordance with 2026 COPE, ICMJE, and *Scientific Data* AI transparency guidelines, all AI models and boundaries of use are disclosed explicitly:
-1. **Google Gemini Neon** (`High` thinking level; initially designated `Gemini 4 Neon` during December 2026; provider: Google); primary multimodal visual transcription of numeric tables from 200–360 DPI NSI scans, verification/export engineering, archival preface/footnote audit, and initial alpha prose drafts.
-2. **Google Gemini Hydrogen** (December 2026; provider: Google); `100%` visual printed-header and semantic-drift audit across all `135` source tables (`2,768` columns) in DOIs #1–#3, literal `snake_case` remediation, and verbatim codebook consolidation.
+1. **Google Gemini Neon** (`High` thinking level; initially designated `Gemini 4 Neon` during December 2026; provider: Google): primary multimodal visual transcription of numeric tables from 200–360 DPI NSI scans, verification/export engineering, archival preface/footnote audit, and initial alpha prose drafts.
+2. **Google Gemini Hydrogen** (December 2026; provider: Google): `100%` visual printed-header and semantic-drift audit across all `135` source tables (`2,768` columns) in DOIs #1–#3, literal `snake_case` remediation, and verbatim codebook consolidation.
 
 **Zero-Imputation Guarantee:** No AI system or script was permitted to interpolate, smooth, back-cast, extrapolate, or synthesize missing historical figures or unprinted operational definitions. Every cell absent from the cited primary NSI print table remains blank (`NA`).
 
@@ -216,16 +216,16 @@ In accordance with 2026 COPE, ICMJE, and *Scientific Data* AI transparency guide
 
 **Human Accountability:** The named curator; Vladimir Valovski, Sofia University "St. Kliment Ohridski" (ORCID: `0009-0000-6215-0707`; ROR: `https://ror.org/02jv3hz03`); defined the corpus scope, resolved all historical and methodological breaks, performs the independent blind visual audit, and accepts sole scholarly responsibility for all datasets and documentation; AI tools are not credited as co-authors.
 
-### 10.2. Maintenance, Versioning and Errata Policy (Datasheets for Datasets, Section 7)
+### 10.2. Maintenance, versioning and errata policy (datasheets for datasets, section 7)
 This repository is maintained by Vladimir Valovski (`valovski`); transcription discrepancies, newly verified NSI errata, or schema issues can be reported via GitHub Issues. Releases follow `MAJOR.MINOR.PATCH` semantic versioning (`-alpha` suffix prior to curator manual audit and prose rewrite), and every Zenodo version DOI is immutable and permanently resolvable—corrections are published as new numbered versions documented in [`../CHANGELOG.md`](../CHANGELOG.md) rather than silently overwriting prior releases. Under the verbatim errata rule, original NSI printed arithmetic quirks and official *Печатни грешки / Поправки* slips are visually audited against source PDFs and documented transparently via `[QUIRK]` flags and `source_note`.
 
 ---
 
-## 11. Standardized Digitization, Derivation, and Encoding Rules
+## 11. Standardized digitization, derivation, and encoding Rules
 
 To ensure full reproducibility and eliminate undocumented editorial choices across all three companion collections (DOI #1 `1880–1942`, DOI #2 `1880–1944`, DOI #3 `1943–1991`), every table follows eight explicit rules enforced by automated CI checks (`datasets/audit_integrity.py` and `datasets/verify_all.py`):
 
-### 11.1 Four-Rule Derivation Charter and Exact Cell-Level Manifest (`cell_derivation_manifest.csv`)
+### 11.1 Four-Rule derivation charter and exact cell-level manifest (`cell_derivation_manifest.csv`)
 
 The default rule for all substantive data columns is **no derivation**: estimation, interpolation, imputation, unweighted proxy averaging, and interpretive coding are forbidden. Any column containing even a single transformed or computed row is tagged `origin = curator_derived` at the column level (**One-Row-Contamination Rule**) so that blind printed-cell audits never sample a derived figure. At the cell level, [`datasets/cell_derivation_manifest.csv`](cell_derivation_manifest.csv) indexes every individually derived cell by exact coordinate (`csv_rel`, `csv_line`, `row_key`, `column_name`, `value`, `cell_origin`, `rule_id`, `derivation_class`, `exact_formula`, `source_citation`), preserving explicit printed-verbatim provenance for unchanged rows on hybrid columns:
 
@@ -238,13 +238,13 @@ The default rule for all substantive data columns is **no derivation**: estimati
 
 **Exact cell-level provenance for this collection (DOI #2, 1880–1944):** Out of **31,455** substantive non-key data cells across **27** tables, **28,232 (89.754%)** are transcribed verbatim from printed archival tables (including **3,523** verbatim printed cells within hybrid columns) and **3,223 (10.246%)** are logged individually in `datasets/cell_derivation_manifest.csv` (Rule 1: 568, Rule 2: 1,479, Rule 3: 135, Rule 4: 1,041).
 
-### 11.2 Eight Explicit Digitization and Formatting Standards
+### 11.2 Eight explicit digitization and formatting standards
 
 | Standard | Binding Rule Across All Three Companion DOIs |
 | :--- | :--- |
 | **1. NSI Missing and Zero Symbols** | Printed `—` (zero/absent phenomenon) is stored as `0` where representing a true zero count and as an empty cell (`""`) where structurally inapplicable; `...` (data unavailable) and `.` (not applicable) are always stored as empty cells (`""`, zero literal dashes or `NA` strings). Printed numeric `0` and `0.0` are preserved verbatim. |
 | **2. Numerical Precision** | Printed (`printed_primary`, `printed_agg_rate`) cells keep exact printed precision without padding or rounding. Exact sums (`D1`) and lossless unit scalings (`÷10`, `×10`, `÷1,000`, `10:1`) retain exact mathematical digits. All curator-derived floating-point ratios (`D2` and `D3 *_calc` ratios) are rounded uniformly to **3 decimal places (`0.001`)**. |
-| **3. Split-Year Mapping** | Academic, agricultural, and fiscal split years (`YYYY/YY`) preserve the verbatim printed string (`school_year`, `ag_year`, `academic_year`, `fiscal_period`). Where joined to an integer `year` column: DOI #1 `economy_03` (harvest year `1896/97 -> 1897`), DOI #1 `education_01`/`01b`/`02` (academic end year `1931/32 -> 1932`), and DOI #1 `culture_03` map to the **end year**; DOI #1 `state_01`/`02` (fiscal year `1926/27 -> 1926`) and DOI #3 `education_01` (school year `1944/45 -> 1944`) map to the **start year**. Researchers merging DOI #1 and DOI #3 education series on integer `year` should align on the verbatim `school_year` string. |
+| **3. Split-Year Mapping** | Academic, agricultural, and fiscal split years (`YYYY/YY`) preserve the verbatim printed string (`school_year`, `ag_year`, `academic_year`, `fiscal_period`). Where joined to an integer `year` column: DOI #1 `economy_03` (harvest year `1896/97 -> 1897`), DOI #1 `education_01`/`01b`/`02` (academic end year `1931/32 -> 1932`), and DOI #1 `culture_03` map to the **end year**: DOI #1 `state_01`/`02` (fiscal year `1926/27 -> 1926`) and DOI #3 `education_01` (school year `1944/45 -> 1944`) map to the **start year**. Researchers merging DOI #1 and DOI #3 education series on integer `year` should align on the verbatim `school_year` string. |
 | **4. Latest Authoritative Edition and Zero Silent Corrections** | When multiple Yearbooks report the same year, the latest authoritative NSI/CSU edition takes precedence (`SG 1942 > 1941 > 1936 > 1931` in DOI #1; `SG 1992 > 1991 > 1985 > ...` in DOI #3). Preliminary (`*`) figures are flagged in `source_note` and `ARCHIVAL_FOOTNOTES.md`. Printed arithmetic or typographical errors are preserved verbatim without silent correction (documented in `ARCHIVAL_FOOTNOTES.md` or paired with a Rule 3 `*_calc` column). |
 | **5. Territorial Boundaries** | National series reflect contemporary official Bulgarian borders as published by NSI/CSU (1885 Eastern Rumelia union, 1913/1919 treaty borders, 1940 Southern Dobruja return, 1941–1944 wartime territorial footnotes), explicitly flagged via `territory_regime`, `territory_code`, and `flag_includes_wwii_territories` where applicable, never retroactively rescaled. |
 | **6. Transliteration and Historical Toponyms** | Geographic and administrative terms follow consistent standardized English spelling (`Sofia`, `Tarnovo`, `Okrug`, `Oblast`). Historical and communist-era city renamings (`Stanimaka`, `Gorna Dzhumaya`, `Stalin`, `Kolarovgrad`, `Tolbuhin`, `Mihaylovgrad`, `Dimitrovo`) are preserved verbatim where printed in contemporary sources and linked across waves via stable unit codes (`okrug_code`, `region_code`). |
