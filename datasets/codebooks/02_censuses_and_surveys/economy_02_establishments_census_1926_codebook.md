@@ -2,8 +2,8 @@
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv`](../../02_censuses_and_surveys/tables/economy_02_establishments_census_1926.csv) (`23` rows × `32` columns)
 - **Layer:** `02_censuses_and_surveys`
-- **Printed Title (BG):** — (crops hit front matter pp. LII-LIX and p. 7; pp. 34-49 not on provided crops)
-- **Printed Title (FR):** — (crops hit pp. LII-LIX and p. 7; pp. 34-49 not on provided crops)
+- **Printed Title (BG):** Резултати от преброяване на индустриалните и търговските заведения в Царство България на 31 декември 1926 г. (Кн. 1–3, стр. 34–49)
+- **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010000921 pp. pp. 34-49
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 

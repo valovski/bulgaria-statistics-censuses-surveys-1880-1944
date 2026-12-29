@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv`](../../02_censuses_and_surveys/tables/economy_05_cooperatives_1890_1942.csv) (`24` rows × `38` columns)
 - **Layer:** `02_censuses_and_surveys`
-- **Printed Title (BG):** — (crops show pp. 18, 19, 22, 27; Table 1 pp. 2-11 not on provided crops)
+- **Printed Title (BG):** Статистика на кооперативните сдружения за 1941–1942 г. (Таблица 1, стр. 2–11)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010001497 pp. pp. 2-11
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

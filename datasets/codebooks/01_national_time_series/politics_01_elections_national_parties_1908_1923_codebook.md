@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv`](../../01_national_time_series/tables/politics_01_elections_national_parties_1908_1923.csv) (`168` rows × `15` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** — (crop p. XVI shows district turnout table; party summary table not on provided crop)
+- **Printed Title (BG):** Статистика на изборите за народни представители (XIV–XXI Обикновени народни събрания, 1908–1923)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010000337_pXIV; NSI010000440_pXV; NSI010000440_pXVI; NSI010000439_pXV (+ 6 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

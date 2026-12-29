@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/03_regions/tables/region_crosswalk_1880_1934.csv`](../../03_regions/tables/region_crosswalk_1880_1934.csv) (`26` rows × `9` columns)
 - **Layer:** `03_regions`
-- **Printed Title (BG):** [curator concordance table; 0 scan crops]
+- **Printed Title (BG):** Curator administrative concordance table (1880–1934)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** See table source_note / PROVENANCE_AND_EXCLUSIONS.md
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

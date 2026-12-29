@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv`](../../02_censuses_and_surveys/tables/economy_04_farm_tenure_machinery_1926_1934.csv) (`66` rows × `52` columns)
 - **Layer:** `02_censuses_and_surveys`
-- **Printed Title (BG):** — (crops show front-matter pp. XX, XXI, XXX, XXXI; data pp. 2-4, 8-9, 12-13 not on provided crops)
+- **Printed Title (BG):** Преброяване на земеделските стопанства в Царство България на 31 декември 1926 г. и 1934 г. (Данни за Царството, стр. 2–4, 8–9, 12–13)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010001058 pp. pp. 3, 12-13; NSI010001387 pp. pp. 2-4, 8-9
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
