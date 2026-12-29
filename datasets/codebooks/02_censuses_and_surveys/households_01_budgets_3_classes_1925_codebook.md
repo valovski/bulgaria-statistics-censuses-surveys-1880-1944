@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | ПРЕЗЪ МАРТЪ 1925 ГОД. | — | Survey year (1925) | — | — | 0 | `1925` |
 | 2 | `month` | string | `nominal` | `structural_key` | ПРЕЗЪ МАРТЪ 1925 ГОД. | — | Survey month (March) | — | — | 0 | `March` |

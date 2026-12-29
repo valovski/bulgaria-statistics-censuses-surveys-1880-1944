@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | годинитѣ на прѣброяванията (1887, 1892, 1900) | années des recensements (1887, 1892, 1900) | Population census year | — | — | 0 | `1887`, `1892`, `1900` |
 | 2 | `okrug_bg` | string | `nominal` | `structural_key` | III. Окрѫгъ Видинъ / VII. Окрѫгъ Плѣвенъ | I. Département de Bourgas / XI. Département de Tirnovo | Department (okrug) name in Bulgarian | — | — | 0 | `Бургас`, `Варна`, `Видин` |

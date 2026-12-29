@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `school_year` | string | `nominal` | `structural_key` | [не е отпечатано като колона; учебна година от заглавието] | [non imprimé en colonne; année scolaire] | School year | — | — | 0 | `1893-1894`, `1894-1895`, `1895-1896` |
 | 2 | `vilayet_bg` | string | `nominal` | `structural_key` | Име на градоветѣ и селата [по вилаети; напр. Одрински вилаетъ] | Nomination des villes et villages | Vilayet name (Bulgarian) | — | — | 0 | `Солунски вилаетъ`, `Битолски вилаетъ`, `Скопски вилаетъ` |

@@ -1,4 +1,4 @@
-# OWID & Gapminder Visualization Exports — DOI #2 (`1880–1944`, `v0.9.1-alpha`)
+# OWID and Gapminder Visualization Exports — DOI #2 (`1880–1944`, `v0.9.1-alpha`)
 
 All files in this directory are derived deterministically from the verified primary CSVs in `../../datasets/` (`0` imputation, `0` duplicate entity–time rows):
 
@@ -17,7 +17,7 @@ All files in this directory are derived deterministically from the verified prim
 
 ---
 
-## 2. Design Hygiene & Regeneration
+## 2. Design Hygiene and Regeneration
 
-- **Denominator & currency-regime safety:** Every indicator uses an exact internal denominator from the same primary table (never splicing gold and paper leva or mixing urban deaths with national population).
+- **Denominator and currency-regime safety:** Every indicator uses an exact internal denominator from the same primary table (never splicing gold and paper leva or mixing urban deaths with national population).
 - **Deterministic rebuild:** Run `python exports/owid_gapminder/build_indicators.py` from the repository root to regenerate all files in this folder.

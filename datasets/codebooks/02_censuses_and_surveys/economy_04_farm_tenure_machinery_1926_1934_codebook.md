@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | ПРЕБРОЯВАНЕ НА 31. XII. 1934 | — | Agricultural census year | — | — | 0 | `1926`, `1934` |
 | 2 | `settlement_type` | string | `nominal` | `structural_key` | — | — | Settlement type (urban vs rural) | — | — | 0 | `Urban`, `Rural` |

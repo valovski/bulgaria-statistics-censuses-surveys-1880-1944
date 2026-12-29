@@ -1,4 +1,4 @@
-# CSV, Excel, R, Python & Frictionless Data Guide — DOI #2 (`v0.9.1-alpha`)
+# CSV, Excel, R, Python and Frictionless Data Guide — DOI #2 (`v0.9.1-alpha`)
 
 This document transparently specifies every file format, encoding, missing-value representation, Excel worksheet mapping, and programmatic loading workflow in `bulgaria-statistics-censuses-surveys-1880-1944`.
 
@@ -6,9 +6,9 @@ This document transparently specifies every file format, encoding, missing-value
 
 ## 1. Primary CSV Format (`datasets/*/tables/*.csv`, 27 files)
 
-- **Encoding & Line Endings:** Strict **UTF-8 without BOM**, RFC 4180 comma-separated, Unix LF (`\n`) line endings — verified programmatically by [`verify_all.py`](verify_all.py) across all 27 files.
+- **Encoding and Line Endings:** Strict **UTF-8 without BOM**, RFC 4180 comma-separated, Unix LF (`\n`) line endings — verified programmatically by [`verify_all.py`](verify_all.py) across all 27 files.
 - **Variable Names:** Lowercase ASCII `snake_case`, 100% identical across CSV, Excel headers, `datapackage.json`, and SPSS `.sav` files (`0` renamed/truncated columns).
-- **Missingness & Zero Semantics:**
+- **Missingness and Zero Semantics:**
   - `0` = verified true zero (original NSI printed `—`).
   - `""` (empty cell) = missing, uncollected, or structurally inapplicable (original NSI printed `.`, `...`, or blank).
   - Zero forbidden placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"NaN"`, `"-"`, `"..."`) exist anywhere in the 27 CSVs.
@@ -22,10 +22,10 @@ For Excel users (especially on Windows where double-clicking a no-BOM UTF-8 CSV 
 | Layer | Excel Workbook | Sheets | Contents |
 | :--- | :--- | ---: | :--- |
 | **Layer 01** | `datasets/01_national_time_series/bulgaria_1880_1944_national_time_series.xlsx` | `Summary` + 7 tables | National time series (`1886–1944`) |
-| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_1880_1944_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Censuses, budgets, cooperatives, justice & labor |
+| **Layer 02** | `datasets/02_censuses_and_surveys/bulgaria_1880_1944_censuses_and_surveys.xlsx` | `Summary` + 13 tables | Censuses, budgets, cooperatives, justice and labor |
 | **Layer 03** | `datasets/03_regions/bulgaria_1880_1944_regions.xlsx` | `Summary` + 7 tables | Regional Okruzi/Okolii/Vilayets + 1880–1934 crosswalk |
 
-**Excel Formatting & Missing-Value Guarantee:**
+**Excel Formatting and Missing-Value Guarantee:**
 - **True Blanks (`None`):** Missing values are written as genuine empty Excel cells (`None`), never as `"NA"` text strings and never as `0`. Excel `AVERAGE()`, `COUNT()`, `SUM()`, and PivotTables automatically ignore true blanks.
 - **Native Numeric Types:** Integers and floating-point values are stored as native Excel numbers (not text).
 - **Sheet Names:** Because Excel enforces a 31-character worksheet name limit, long primary CSV stems are cleanly truncated to 28 characters on tab names; the `Summary` tab in every workbook (and [`spss_excel_format_manifest.csv`](spss_excel_format_manifest.csv)) maps every Excel sheet name 1-to-1 to its exact primary CSV filename.
@@ -33,7 +33,7 @@ For Excel users (especially on Windows where double-clicking a no-BOM UTF-8 CSV 
 
 ---
 
-## 3. Python (`load_datasets.py`, Pandas & `pyreadstat`)
+## 3. Python (`load_datasets.py`, Pandas and `pyreadstat`)
 
 ```python
 from load_datasets import list_tables, load_table, load_owid_national, load_gapminder_regional
@@ -72,7 +72,7 @@ farms_sav <- read_sav("datasets/03_regions/spss/economy_01_farms_machinery_16_ok
 
 ---
 
-## 5. Frictionless Data Package (`datapackage.json`), Verification & Checksums (`SHA256SUMS.txt`)
+## 5. Frictionless Data Package (`datapackage.json`), Verification and Checksums (`SHA256SUMS.txt`)
 
 - [`../datapackage.json`](../datapackage.json) follows **Frictionless Data Package 1.0**, declaring exact field types (`integer`, `number`, `string`), `missingValues: [""]`, row counts, CC BY 4.0 license, and creator ORCID for all 27 primary CSVs.
 - [`../SHA256SUMS.txt`](../SHA256SUMS.txt) provides cryptographic SHA-256 checksums for every CSV, Excel workbook, SPSS `.sav`, OWID/Gapminder export, `datapackage.json`, `catalog.csv`, and `spss_excel_format_manifest.csv`.

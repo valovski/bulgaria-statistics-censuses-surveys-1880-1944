@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | [Години до 'Мини, кариери, солници'] | [Années à côté de 'Mines, carrières, salines'] | Calendar year | — | — | 0 | `1939`, `1940`, `1941` |
 | 2 | `mines_quarries_salt_estab_total` | integer | `scale` | `printed_primary` | Мини, кариери, солници -> Заведения по правна форма -> всичко | Mines, carrières, salines -> Etablissements selon la forme juridique -> total | Mines, quarries, and saltworks: Establishments by legal form, total | — | — | 0 | `58`, `63`, `73` |

@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Преброяване на населението — 1934 | Recensement de la population — 1934 | Population census year | — | — | 0 | `1934` |
 | 2 | `settlement_type` | string | `nominal` | `structural_key` | Градове — / Общо — | Villes / Ensemble | Settlement type (cities/towns vs villages) | — | — | 0 | `Urban`, `Rural` |

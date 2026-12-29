@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години | Années | Calendar year (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII) | — | — | 0 | `1886`, `1887`, `1888` |
 | 2 | `imports_total_leva` | integer | `scale` | `printed_primary` | Вносъ -> Стойности -> Лева  /  Всичко | Importation -> Valeurs -> Francs  /  Total | Total imports value in gold leva (from NSI010000269/411 pp.10–15; not on p.XXX–XXXIII crops) | — | — | 0 | `64285209`, `64742481`, `66362431` |

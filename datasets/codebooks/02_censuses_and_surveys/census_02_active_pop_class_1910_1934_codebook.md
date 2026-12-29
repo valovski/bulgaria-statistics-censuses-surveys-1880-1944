@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `panel` | string | `nominal` | `structural_key` | — | — | Table panel identifier | — | — | 0 | `A_active_6_sectors_1910_1926`, `B_active_10_divisions_1920_1...`, `C_total_pop_9_domains_1934` |
 | 2 | `year` | integer | `scale` | `structural_key` | 1926, 1920, 1910 / Преброяване на населението — 1934 | Recensement de la population — 1934 | Population census year | — | — | 0 | `1910`, `1920`, `1926` |

@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | Mouvement de la population en 1927 | Year of observation | — | — | 0 | `1927`, `1928`, `1929` |
 | 2 | `icd_revision` | string | `nominal` | `structural_key` | — | № selon la nomenclature internationale abrégée 1920 | International abridged nomenclature revision | — | — | 0 | `ICD-3 (1920)`, `ICD-4 (1929)`, `ICD-5 (1938)` |

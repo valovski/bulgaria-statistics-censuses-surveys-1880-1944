@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | — | Establishments census year (1926) | — | — | 0 | `1926` |
 | 2 | `division_code` | string | `nominal` | `structural_key` | — | — | Economic division letter code | — | — | 0 | `A`, `B`, `C` |
@@ -39,8 +39,8 @@
 | 26 | `rural_employed_male` | integer | `scale` | `printed_primary` | Отъ тѣхъ въ селата на Царството  /  Заети лица  /  мѫже | Dont dans les villages du Royaume  /  Personnes occupées  /  hom. | Occupied persons in villages, males | — | — | 0 | `3506`, `6782`, `3460` |
 | 27 | `rural_employed_female` | integer | `scale` | `printed_primary` | Отъ тѣхъ въ селата на Царството  /  Заети лица  /  жени | Dont dans les villages du Royaume  /  Personnes occupées  /  fem. | Occupied persons in villages, females | — | — | 0 | `897`, `56`, `3427` |
 | 28 | `rural_employed_total` | integer | `scale` | `printed_agg_rate` | Отъ тѣхъ въ селата на Царството -> заети лица | Dont dans les villages du Royaume -> pers. occupées | Total occupied persons in villages of the Kingdom | — | — | 0 | `4403`, `6838`, `6887` |
-| 29 | `urban_establishments` | integer | `scale` | `curator_derived` | — | — | Establishments in cities/towns (Kingdom total minus villages) | **D1:** kingdom_establishments - rural_establishments (exact exhaustive archival margin reconstruction) | — | 0 | `1546`, `260`, `4028` |
-| 30 | `urban_employed_total` | integer | `scale` | `curator_derived` | — | — | Total occupied persons in cities/towns (Kingdom total minus villages) | **D1:** kingdom_employed_total - rural_employed_total (exact exhaustive archival margin reconstruction) | — | 0 | `3602`, `430`, `16297` |
+| 29 | `urban_establishments` | integer | `scale` | `curator_derived` | — | — | Establishments in cities/towns (Kingdom total minus villages) | **D1:** kingdom_establishments - rural_establishments (exact complete archival margin reconstruction) | — | 0 | `1546`, `260`, `4028` |
+| 30 | `urban_employed_total` | integer | `scale` | `curator_derived` | — | — | Total occupied persons in cities/towns (Kingdom total minus villages) | **D1:** kingdom_employed_total - rural_employed_total (exact complete archival margin reconstruction) | — | 0 | `3602`, `430`, `16297` |
 | 31 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010000921` |
 | 32 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page range | — | — | 0 | `pp. 34-49` |
 
@@ -48,5 +48,5 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
-- **`urban_establishments` (`D1`):** kingdom_establishments - rural_establishments (exact exhaustive archival margin reconstruction)
-- **`urban_employed_total` (`D1`):** kingdom_employed_total - rural_employed_total (exact exhaustive archival margin reconstruction)
+- **`urban_establishments` (`D1`):** kingdom_establishments - rural_establishments (exact complete archival margin reconstruction)
+- **`urban_employed_total` (`D1`):** kingdom_employed_total - rural_employed_total (exact complete archival margin reconstruction)

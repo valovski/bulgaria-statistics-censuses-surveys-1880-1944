@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `election_year` | integer | `scale` | `structural_key` | — | — | Election year | — | — | 0 | `1908`, `1911`, `1914` |
 | 2 | `election_date` | string | `nominal` | `structural_key` | — | — | Election date | — | — | 0 | `1908-05-25`, `1911-06-05`, `1911-09-04` |

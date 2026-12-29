@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | [не е отпечатано като колона; година на преброяването от заглавния том] | [non imprimé en colonne; année du recensement] | Census year | — | — | 0 | `1880`, `1885` |
 | 2 | `department_en` | string | `nominal` | `structural_key` | Всичко за Пловдивский Окрѫгъ / Отъ цѣлото население на Областьта | Total pour le district de Plovdiv / Du total de la population de la Province | Department / okrug (English name) | — | — | 0 | `Plovdiv`, `Stara Zagora`, `Haskovo` |

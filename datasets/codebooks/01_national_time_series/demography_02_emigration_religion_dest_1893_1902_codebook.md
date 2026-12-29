@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години | Années | Calendar year | — | — | 0 | `1893`, `1894`, `1895` |
 | 2 | `families_n` | integer | `scale` | `printed_primary` | Брой на семействата [Всичко] | Nombre des familles [Total] | Number of emigrating families, annual total | — | — | 0 | `2509`, `1925`, `1195` |

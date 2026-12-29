@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `panel` | string | `nominal` | `structural_key` | — | — | Table panel identifier | — | — | 0 | `A_offenses_by_crime_category`, `B_convicted_by_education`, `C_convicted_by_religion` |
 | 2 | `year` | integer | `scale` | `structural_key` | 1910, 1911, 1920 ... 1929 | 1910, 1911, 1920 ... 1929 | Judicial year in which cases were concluded | — | — | 0 | `1910`, `1911`, `1920` |
@@ -22,7 +22,7 @@
 | 9 | `total` | integer | `scale` | `curator_derived` | Всичко | Total | Total offenses or convicted persons | **D1:** Rule 2 hybrid sum: males + females on 540 rows of Panels B-E (NSI010000985 pp. 18-19, 40-41, 48, 54 print м/ж only); Panel A (96 rows, pp. 4-5) directly printed 1:1 | — | 0 | `481`, `3776`, `4436` |
 | 10 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010000985` |
 | 11 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page range | — | — | 0 | `pp. 4-5`, `pp. 18-19`, `pp. 40-41` |
-| 12 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator errata and diplomatic note | — | — | 623 | `Diplomatic [QUIRK]: printed ...`, `Corrected per official NSI01...` |
+| 12 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator errata and verbatim note | — | — | 623 | `Diplomatic [QUIRK]: printed ...`, `Corrected per official NSI01...` |
 
 ## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
 

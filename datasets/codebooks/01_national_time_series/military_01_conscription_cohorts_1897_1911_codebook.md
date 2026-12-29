@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1897 год. ... 1911 год. | 1897 год. ... 1911 год. | Conscription year | — | — | 0 | `1897`, `1898`, `1899` |
 | 2 | `cohort_roman` | string | `nominal` | `structural_key` | XXI ... XXXV | XXI ... XXXV | Conscription cohort Roman numeral | — | — | 0 | `XXI`, `XXII`, `XXIII` |

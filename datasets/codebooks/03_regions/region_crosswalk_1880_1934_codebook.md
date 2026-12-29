@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `okrug_1888_1900_bg` | string | `nominal` | `structural_key` | — | — | Okrug 1888–1900 (Bulgarian) | — | — | 3 | `Бургас`, `Сливен`, `Варна` |
 | 2 | `okrug_1888_1900_en` | string | `nominal` | `structural_key` | — | — | Okrug 1888–1900 (English) | — | — | 3 | `Burgas`, `Sliven`, `Varna` |

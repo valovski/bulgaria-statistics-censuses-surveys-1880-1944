@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `assembly` | string | `nominal` | `structural_key` | [cover pages: XVII-о, XVIII-о И XIX-о; XX-о; XXI-о ОБИКНОВЕНИ НАРОДНИ СЪБРАНИЯ] | — | Ordinary National Assembly number | — | — | 0 | `XVII`, `XVIII`, `XIX` |
 | 2 | `election_date` | string | `nominal` | `structural_key` | [not on cover-page fallback crops] | — | Election date | — | — | 0 | `1914-02-23`, `1919-08-17`, `1920-03-28` |
