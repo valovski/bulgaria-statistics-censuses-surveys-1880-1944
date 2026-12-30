@@ -13,7 +13,7 @@
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | — | Census year | — | — | 0 | `1926` |
 | 2 | `okrug_id` | integer | `scale` | `structural_key` | — | — | Okrug identifier | — | — | 0 | `01`, `02`, `03` |
-| 3 | `okrug_bg` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
+| 3 | `okrug_bg` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | — | 0 | `Бургас`, `Варна`, `Видин` |
 | 4 | `okrug_en` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (English) | — | — | 0 | `Burgas`, `Varna`, `Vidin` |
 | 5 | `settlement_type` | string | `nominal` | `structural_key` | Въ градоветѣ — / Въ селата — | Dans les villes | Settlement type (in towns / in villages / total) | — | — | 0 | `Urban`, `Rural`, `Total` |
 | 6 | `farms_total` | integer | `scale` | `printed_agg_rate` | Всичко стопанства (1926 Табл. 1) / Всичко стопанисвана земя  /  стопанства (1934 Табл. 1) | Total des exploitations (1926 Tabl. 1) / Total des terres exploitées  /  exploitations (1934 Tabl. 1) | Total agricultural holdings | — | — | 0 | `13103`, `52334`, `65437` |

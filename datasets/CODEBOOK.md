@@ -826,7 +826,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 |---|---|---|---|---|---|---|---|---:|---|
 | `year` | integer | `scale` | `structural_key` | — | — | Census year | — | 0 | `1926` |
 | `okrug_id` | integer | `scale` | `structural_key` | — | — | Okrug identifier | — | 0 | `01`, `02`, `03` |
-| `okrug_bg` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
+| `okrug_bg` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (Bulgarian) | — | 0 | `Бургас`, `Варна`, `Видин` |
 | `okrug_en` | string | `nominal` | `structural_key` | — | [sample on p.121: Département de Vratza] | Okrug name (English) | — | 0 | `Burgas`, `Varna`, `Vidin` |
 | `settlement_type` | string | `nominal` | `structural_key` | Въ градоветѣ — / Въ селата — | Dans les villes | Settlement type (in towns / in villages / total) | — | 0 | `Urban`, `Rural`, `Total` |
 | `farms_total` | integer | `scale` | `printed_agg_rate` | Всичко стопанства (1926 Табл. 1) / Всичко стопанисвана земя  /  стопанства (1934 Табл. 1) | Total des exploitations (1926 Tabl. 1) / Total des terres exploitées  /  exploitations (1934 Tabl. 1) | Total agricultural holdings | — | 0 | `13103`, `52334`, `65437` |
@@ -876,7 +876,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|
 | `school_year` | string | `nominal` | `structural_key` | [не е отпечатано като колона; учебна година от заглавието] | [non imprimé en colonne; année scolaire] | School year | — | 0 | `1893-1894`, `1894-1895`, `1895-1896` |
-| `vilayet_bg` | string | `nominal` | `structural_key` | Име на градоветѣ и селата [по вилаети; напр. Одрински вилаетъ] | Nomination des villes et villages | Vilayet name (Bulgarian) | — | 0 | `Солунски вилаетъ`, `Битолски вилаетъ`, `Скопски вилаетъ` |
+| `vilayet_bg` | string | `nominal` | `structural_key` | Име на градоветѣ и селата [по вилаети; напр. Одрински вилаетъ] | Nomination des villes et villages | Vilayet name (Bulgarian) | — | 0 | `Солунски вилает`, `Битолски вилает`, `Скопски вилает` |
 | `vilayet_en` | string | `nominal` | `structural_key` | Име на градоветѣ и селата [по вилаети] | Nomination des villes et villages | Vilayet name (English) | — | 0 | `Salonica Vilayet`, `Bitola (Monastir) Vilayet`, `Skopje (Uskub) Vilayet` |
 | `school_level` | string | `nominal` | `structural_key` | [не е отпечатано като колона; отделни таблици за първоначални и класни/средни училища] | [non imprimé en colonne] | School level (primary / secondary) | — | 0 | `primary`, `secondary` |
 | `schools_boys` | integer | `scale` | `curator_derived` | Училища — Мѫжки | Écoles — De garçons | Schools, boys' [D1: Rule 2 hybrid erratum reconstruction: 29 of 30 rows directly printed 1:1; 1 row (1895-1896 Salonica Vilayet primary) summed from the 3 printed Sandjak subtotals (Salonica p.64 + Seres p.64 + Drama p.66 in NSI010000145, matching printed Exarchate total 40,579 where p.66 recap omitted Salonica Sandjak)] | — | 0 | `105`, `85`, `73` |
@@ -943,7 +943,7 @@ Three tables retain published aggregate/Total rows alongside breakdown rows for 
 |---|---|---|---|---|---|---|---|---:|---|
 | `assembly` | string | `nominal` | `structural_key` | [cover pages: XVII-о, XVIII-о И XIX-о; XX-о; XXI-о ОБИКНОВЕНИ НАРОДНИ СЪБРАНИЯ] | — | Ordinary National Assembly number | — | 0 | `XVII`, `XVIII`, `XIX` |
 | `election_date` | string | `nominal` | `structural_key` | — | — | Election date | — | 0 | `1914-02-23`, `1919-08-17`, `1920-03-28` |
-| `okrug_bg` | string | `nominal` | `structural_key` | — | — | Okrug name (Bulgarian) | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
+| `okrug_bg` | string | `nominal` | `structural_key` | — | — | Okrug name (Bulgarian) | — | 0 | `Бургас`, `Варна`, `Видин` |
 | `okrug_en` | string | `nominal` | `structural_key` | — | — | Okrug name (English) | — | 0 | `Burgas`, `Varna`, `Vidin` |
 | `party_code` | string | `nominal` | `structural_key` | — | — | Harmonized party code | — | 0 | `LIB_COAL`, `NAT`, `PROGLIB` |
 | `party_bg` | string | `nominal` | `structural_key` | — | — | Party name (Bulgarian) | — | 0 | `Коалирани либерали`, `Народна`, `Прогресивно-либерална` |

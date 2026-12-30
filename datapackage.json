@@ -3136,8 +3136,8 @@
           ""
         ]
       },
-      "bytes": 295107,
-      "hash": "a898fa12f94d2a2bf8f0fcaf224e9f0320af03c9a8198986af18a23814c6c4d0"
+      "bytes": 294690,
+      "hash": "bd08ea111c4a344d2308a3909ff2dcb80d49c6913d5f91a78d3a0bf4ad6c4ae5"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
@@ -3747,8 +3747,8 @@
           ""
         ]
       },
-      "bytes": 11885,
-      "hash": "c363908911c47f12a056c6480e03a2d716e89864c0d7b87e72cbf701096574ed"
+      "bytes": 11837,
+      "hash": "cc1550304449d324f88819414e3c124ff06dba1636d279c3fdfcbf9a62d9c838"
     },
     {
       "name": "education_01_ottoman_macedonia_thrace_1893_1896",
@@ -3964,8 +3964,8 @@
           ""
         ]
       },
-      "bytes": 9981,
-      "hash": "1950fe38811d0d55bdef40ea222a39863c7071b40eac24b879f351dc757cac21"
+      "bytes": 9921,
+      "hash": "df3779b2b0994bc2f73c996420114be85821bb6a93c02be755d3d74a4848ba55"
     },
     {
       "name": "households_01_budgets_16_okruzi_1925",
@@ -4148,8 +4148,8 @@
           ""
         ]
       },
-      "bytes": 103597,
-      "hash": "b2feddeded603fc441b93edff6b5bcea021f8333c0082b68fbfee165198f3190"
+      "bytes": 102237,
+      "hash": "0d9ef38b1da4b8edd3457a3ebb3475502cdd34c2ccee7b767651949f56ef38e2"
     },
     {
       "name": "region_crosswalk_1880_1934",

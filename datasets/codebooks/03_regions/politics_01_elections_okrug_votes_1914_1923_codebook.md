@@ -13,7 +13,7 @@
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `assembly` | string | `nominal` | `structural_key` | [cover pages: XVII-о, XVIII-о И XIX-о; XX-о; XXI-о ОБИКНОВЕНИ НАРОДНИ СЪБРАНИЯ] | — | Ordinary National Assembly number | — | — | 0 | `XVII`, `XVIII`, `XIX` |
 | 2 | `election_date` | string | `nominal` | `structural_key` | — | — | Election date | — | — | 0 | `1914-02-23`, `1919-08-17`, `1920-03-28` |
-| 3 | `okrug_bg` | string | `nominal` | `structural_key` | — | — | Okrug name (Bulgarian) | — | — | 0 | `Бургазъ`, `Варна`, `Видинъ` |
+| 3 | `okrug_bg` | string | `nominal` | `structural_key` | — | — | Okrug name (Bulgarian) | — | — | 0 | `Бургас`, `Варна`, `Видин` |
 | 4 | `okrug_en` | string | `nominal` | `structural_key` | — | — | Okrug name (English) | — | — | 0 | `Burgas`, `Varna`, `Vidin` |
 | 5 | `party_code` | string | `nominal` | `structural_key` | — | — | Harmonized party code | — | — | 0 | `LIB_COAL`, `NAT`, `PROGLIB` |
 | 6 | `party_bg` | string | `nominal` | `structural_key` | — | — | Party name (Bulgarian) | — | — | 0 | `Коалирани либерали`, `Народна`, `Прогресивно-либерална` |
