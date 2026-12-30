@@ -754,8 +754,8 @@
           ""
         ]
       },
-      "bytes": 3662,
-      "hash": "294991c71264341ce637b8b6d2662f2186c0e881df8c806d1ab24f6cc6969670"
+      "bytes": 3664,
+      "hash": "a3f4137992d978766fdd4d28189fcf021621a5d6e47c5643eb9f28ab548a6389"
     },
     {
       "name": "health_01_urban_causes_of_death_1927_1944",
@@ -1310,8 +1310,8 @@
           ""
         ]
       },
-      "bytes": 43795,
-      "hash": "5e93938b1416b6ef83f2f8e6c9927e32b889f2a8c9877559b83b5311eef6cdc9"
+      "bytes": 43909,
+      "hash": "2685e5be898d0fe922d7ee848b38db204ff85ab5e449b0fded4bd542493d60d8"
     },
     {
       "name": "census_01_1934_religion_language_education",
@@ -1479,8 +1479,8 @@
           ""
         ]
       },
-      "bytes": 48573,
-      "hash": "f859778ee1410a999f2eea43c5e377b2248c49cc5e4b9661b8586ce8abca8651"
+      "bytes": 48589,
+      "hash": "f3a178d4400965c6ef69dd25a8bf64fa5aa9fa5182007a8e7a60ccd4df7b1937"
     },
     {
       "name": "census_03_households_religion_marital_1934",
@@ -2065,8 +2065,8 @@
           ""
         ]
       },
-      "bytes": 6093,
-      "hash": "56ca6b1a73121843b169f61dd8902712ff59e217153d135543f0d0d92dc8da01"
+      "bytes": 6095,
+      "hash": "e6a96900fc589491c868d302bafc9c9962cb7d62b0a2880d3762ee763da5c940"
     },
     {
       "name": "economy_03_land_ownership_1897_1908",
@@ -3136,8 +3136,8 @@
           ""
         ]
       },
-      "bytes": 295027,
-      "hash": "8cfc69fdc1e52ed2d1ed25dc770bb7da70541f9ee1663239c1519379ba1e7c32"
+      "bytes": 295107,
+      "hash": "a898fa12f94d2a2bf8f0fcaf224e9f0320af03c9a8198986af18a23814c6c4d0"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
@@ -3964,8 +3964,8 @@
           ""
         ]
       },
-      "bytes": 9977,
-      "hash": "f339e70f82c026ceb246c481990fd6db52d846acf23a2893d3b47f286e862dd7"
+      "bytes": 9981,
+      "hash": "1950fe38811d0d55bdef40ea222a39863c7071b40eac24b879f351dc757cac21"
     },
     {
       "name": "households_01_budgets_16_okruzi_1925",
