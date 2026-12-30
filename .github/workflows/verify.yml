@@ -59,6 +59,7 @@ jobs:
           assert os.path.exists("CHANGELOG.md")
           assert os.path.exists("datasets/ARCHIVAL_FOOTNOTES.md")
           assert os.path.exists("datasets/cell_derivation_manifest.csv")
+          assert os.path.exists("datasets/category_value_dictionary.csv")
 
           # 3. Enforce zero redistributed third-party NSI images/PDFs
           bad_ext = (".png", ".jpg", ".jpeg", ".gif", ".tif", ".tiff", ".bmp", ".pdf")
