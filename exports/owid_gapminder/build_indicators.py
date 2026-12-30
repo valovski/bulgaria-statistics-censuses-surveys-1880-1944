@@ -42,17 +42,17 @@ def pct(num, den):
 READABLE_TITLES = {
     "trade_export_import_coverage_pct": "Trade export-to-import coverage (%)",
     "imports_share_austria_hungary_pct": "Imports share: Austria-Hungary (%)",
-    "imports_share_uk_pct": "Imports share: United Kingdom (%)",
+    "imports_share_uk_pct": "Imports share: England (%)",
     "imports_share_germany_pct": "Imports share: Germany (%)",
     "imports_share_ottoman_turkey_pct": "Imports share: Ottoman Turkey (%)",
     "exports_share_ottoman_turkey_pct": "Exports share: Ottoman Turkey (%)",
-    "exports_share_uk_pct": "Exports share: United Kingdom (%)",
+    "exports_share_uk_pct": "Exports share: England (%)",
     "exports_share_germany_pct": "Exports share: Germany (%)",
     "exports_share_belgium_pct": "Exports share: Belgium (%)",
     "orthodox_divorces_urban_share_pct": "Orthodox divorces: urban share (%)",
     "orthodox_divorces_childless_share_pct": "Orthodox divorces: childless share (%)",
     "emigrants_female_share_pct": "Emigrants: female share (%)",
-    "emigrants_muslim_share_pct": "Emigrants: Muslim share (%)",
+    "emigrants_muslim_share_pct": "Emigrants: Mohammedan share (%)",
     "emigrants_dest_ottoman_turkey_pct": "Emigrants: Ottoman Turkey destination share (%)",
     "conscripts_literacy_all_pct": "Conscripts literacy: all nationalities (%)",
     "conscripts_literacy_bulgarians_pct": "Conscripts literacy: ethnic Bulgarians (%)",
@@ -78,7 +78,7 @@ READABLE_TITLES = {
     "literacy_rate_male_pct": "Literacy rate, male (%)",
     "literacy_rate_female_pct": "Literacy rate, female (%)",
     "orthodox_share_pct": "Eastern Orthodox population share (%)",
-    "muslim_share_pct": "Muslim population share (%)"
+    "muslim_share_pct": "Mohammedan population share (%)"
 }
 
 def build_national_owid():
@@ -89,11 +89,11 @@ def build_national_owid():
         imp, exp = ival(r, "imports_total_leva"), ival(r, "exports_total_leva")
         by_year[yr]["trade_export_import_coverage_pct"] = pct(exp, imp)
         by_year[yr]["imports_share_austria_hungary_pct"] = pct(ival(r, "imports_austria_hungary_leva"), imp)
-        by_year[yr]["imports_share_uk_pct"] = pct(ival(r, "imports_uk_leva"), imp)
+        by_year[yr]["imports_share_uk_pct"] = pct(ival(r, "imports_england_leva"), imp)
         by_year[yr]["imports_share_germany_pct"] = pct(ival(r, "imports_germany_leva"), imp)
         by_year[yr]["imports_share_ottoman_turkey_pct"] = pct(ival(r, "imports_turkey_leva"), imp)
         by_year[yr]["exports_share_ottoman_turkey_pct"] = pct(ival(r, "exports_turkey_leva"), exp)
-        by_year[yr]["exports_share_uk_pct"] = pct(ival(r, "exports_uk_leva"), exp)
+        by_year[yr]["exports_share_uk_pct"] = pct(ival(r, "exports_england_leva"), exp)
         by_year[yr]["exports_share_germany_pct"] = pct(ival(r, "exports_germany_leva"), exp)
         by_year[yr]["exports_share_belgium_pct"] = pct(ival(r, "exports_belgium_leva"), exp)
 
@@ -105,7 +105,7 @@ def build_national_owid():
     for r in load_dicts("01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv"):
         yr, tot = int(r["year"]), ival(r, "emigrants_total")
         by_year[yr]["emigrants_female_share_pct"] = pct(ival(r, "emigrants_female"), tot)
-        by_year[yr]["emigrants_muslim_share_pct"] = pct(ival(r, "rel_muslim"), tot)
+        by_year[yr]["emigrants_muslim_share_pct"] = pct(ival(r, "rel_mohammedan"), tot)
         by_year[yr]["emigrants_dest_ottoman_turkey_pct"] = pct(ival(r, "dest_turkey_male") + ival(r, "dest_turkey_female"), tot)
 
     for r in load_dicts("01_national_time_series/tables/military_01_conscription_cohorts_1897_1911.csv"):
@@ -206,7 +206,7 @@ def build_regional_gapminder_panels():
             pct(ival(r, "literate_male"), ival(r, "pop_male")),
             pct(ival(r, "literate_female"), ival(r, "pop_female")),
             pct(ival(r, "orthodox_male") + ival(r, "orthodox_female"), pop),
-            pct(ival(r, "muslim_male") + ival(r, "muslim_female"), pop),
+            pct(ival(r, "mohammedan_male") + ival(r, "mohammedan_female"), pop),
         ])
     cols12 = ["region", "time"] + [READABLE_TITLES[c] for c in ["pop_total", "pop_density_per_km2", "urban_share_pct", "literacy_rate_all_pct", "literacy_rate_male_pct", "literacy_rate_female_pct", "orthodox_share_pct", "muslim_share_pct"]]
     fp12 = os.path.join(HERE, "gapminder_12_okruzi_census_panel_1887_1900.csv")
@@ -309,17 +309,17 @@ def build_metadata():
         # National OWID (31)
         ("trade_export_import_coverage_pct", "indicators_national_owid.csv", "100 * exports_total_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Inflation-invariant trade balance coverage ratio (1886-1905, gold leva)."),
         ("imports_share_austria_hungary_pct", "indicators_national_owid.csv", "100 * imports_austria_hungary_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral import share from Austria-Hungary (1886-1905)."),
-        ("imports_share_uk_pct", "indicators_national_owid.csv", "100 * imports_uk_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral import share from United Kingdom (1886-1905)."),
+        ("imports_share_uk_pct", "indicators_national_owid.csv", "100 * imports_england_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral import share from England (1886-1905)."),
         ("imports_share_germany_pct", "indicators_national_owid.csv", "100 * imports_germany_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral import share from Germany (1886-1905)."),
         ("imports_share_ottoman_turkey_pct", "indicators_national_owid.csv", "100 * imports_turkey_leva / imports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral import share from Ottoman Turkey (1886-1905)."),
         ("exports_share_ottoman_turkey_pct", "indicators_national_owid.csv", "100 * exports_turkey_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to Ottoman Turkey (1886-1905)."),
-        ("exports_share_uk_pct", "indicators_national_owid.csv", "100 * exports_uk_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to United Kingdom (1886-1905)."),
+        ("exports_share_uk_pct", "indicators_national_owid.csv", "100 * exports_england_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to England (1886-1905)."),
         ("exports_share_germany_pct", "indicators_national_owid.csv", "100 * exports_germany_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to Germany (1886-1905)."),
         ("exports_share_belgium_pct", "indicators_national_owid.csv", "100 * exports_belgium_leva / exports_total_leva", "%", "economy_01_trade_partners_1886_1905.csv", "Bilateral export share to Belgium (1886-1905)."),
         ("orthodox_divorces_urban_share_pct", "indicators_national_owid.csv", "100 * orthodox_divorces_urban / orthodox_divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Urban share of Bulgarian Orthodox divorces (1886-1900)."),
         ("orthodox_divorces_childless_share_pct", "indicators_national_owid.csv", "100 * children_0 / orthodox_divorces_total", "%", "demography_01_orthodox_divorces_1886_1900.csv", "Childless share of Bulgarian Orthodox divorces (1886-1900)."),
         ("emigrants_female_share_pct", "indicators_national_owid.csv", "100 * emigrants_female / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Female share of recorded emigrants (1893-1902)."),
-        ("emigrants_muslim_share_pct", "indicators_national_owid.csv", "100 * rel_muslim / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Muslim share of recorded emigrants (1893-1902)."),
+        ("emigrants_muslim_share_pct", "indicators_national_owid.csv", "100 * rel_mohammedan / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Mohammedan share of recorded emigrants (1893-1902)."),
         ("emigrants_dest_ottoman_turkey_pct", "indicators_national_owid.csv", "100 * (dest_turkey_male + dest_turkey_female) / emigrants_total", "%", "demography_02_emigration_religion_dest_1893_1902.csv", "Ottoman Empire destination share among emigrants (1893-1902)."),
         ("conscripts_literacy_all_pct", "indicators_national_owid.csv", "100 * total_literate / conscripts_presented_total", "%", "military_01_conscription_cohorts_1897_1911.csv", "Male conscript literacy across all nationalities (1897-1911)."),
         ("conscripts_literacy_bulgarians_pct", "indicators_national_owid.csv", "100 * bg_literate / (bg_literate + bg_illiterate)", "%", "military_01_conscription_cohorts_1897_1911.csv", "Literacy among ethnic Bulgarian male conscripts (1897-1911)."),
@@ -346,7 +346,7 @@ def build_metadata():
         ("literacy_rate_male_pct", "gapminder_12_okruzi_census_panel_1887_1900.csv", "100 * literate_male / pop_male", "%", "census_01_okruzi_1888_1900_comparative.csv", "Male literacy rate (1887, 1892, 1900)."),
         ("literacy_rate_female_pct", "gapminder_12_okruzi_census_panel_1887_1900.csv", "100 * literate_female / pop_female", "%", "census_01_okruzi_1888_1900_comparative.csv", "Female literacy rate (1887, 1892, 1900)."),
         ("orthodox_share_pct", "gapminder_12_okruzi_census_panel_1887_1900.csv", "100 * (orthodox_male + orthodox_female) / pop_total", "%", "census_01_okruzi_1888_1900_comparative.csv", "Eastern Orthodox population share (1887, 1892, 1900)."),
-        ("muslim_share_pct", "gapminder_12_okruzi_census_panel_1887_1900.csv", "100 * (muslim_male + muslim_female) / pop_total", "%", "census_01_okruzi_1888_1900_comparative.csv", "Muslim population share (1887, 1892, 1900)."),
+        ("muslim_share_pct", "gapminder_12_okruzi_census_panel_1887_1900.csv", "100 * (mohammedan_male + mohammedan_female) / pop_total", "%", "census_01_okruzi_1888_1900_comparative.csv", "Mohammedan population share (1887, 1892, 1900)."),
         # 16-Okruzi Elections Panel (3)
         ("election_enp_votes", "gapminder_16_okruzi_elections_panel_1914_1923.csv", "1 / sum(okrug_party_vote_share_i^2)", "index", "politics_01_elections_okrug_votes_1914_1923.csv", "Okrug-level Laakso-Taagepera ENP (1914, 1919, 1920, Apr 1923)."),
         ("election_bzns_vote_share_pct", "gapminder_16_okruzi_elections_panel_1914_1923.csv", "100 * votes_BZNS / okrug_total_votes", "%", "politics_01_elections_okrug_votes_1914_1923.csv", "Okrug-level BZNS vote share (1914, 1919, 1920, Apr 1923)."),

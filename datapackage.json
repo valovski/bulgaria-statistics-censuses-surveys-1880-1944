@@ -166,14 +166,14 @@
             "description": "Permanent emigrants by religion, Greek-Orthodox, total persons"
           },
           {
-            "name": "rel_muslim",
+            "name": "rel_mohammedan",
             "type": "integer",
-            "description": "Permanent emigrants by religion, Mohammedan (Muslim), total persons"
+            "description": "Permanent emigrants by religion, Mohammedan, total persons"
           },
           {
-            "name": "rel_jewish",
+            "name": "rel_israelite",
             "type": "integer",
-            "description": "Permanent emigrants by religion, Israelite (Jewish), total persons"
+            "description": "Permanent emigrants by religion, Israelite, total persons"
           },
           {
             "name": "rel_armenian_gregorian",
@@ -255,8 +255,8 @@
           ""
         ]
       },
-      "bytes": 1676,
-      "hash": "37d41c7837a471ef012ef8451d112a49cd58b105e06b25e93478e6fda3d0e098"
+      "bytes": 1683,
+      "hash": "9accb7612569e2961e13328991606c24c6d4493ccae72d83c3bfd05ac62706ee"
     },
     {
       "name": "economy_01_trade_partners_1886_1905",
@@ -293,9 +293,9 @@
             "description": "Imports from Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
-            "name": "imports_uk_leva",
+            "name": "imports_england_leva",
             "type": "integer",
-            "description": "Imports from United Kingdom in gold leva (from NSI010000269/411 pp.10–15)"
+            "description": "Imports from England in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_germany_leva",
@@ -353,9 +353,9 @@
             "description": "Imports from United States in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
-            "name": "imports_netherlands_leva",
+            "name": "imports_holland_leva",
             "type": "integer",
-            "description": "Imports from Netherlands in gold leva (from NSI010000269/411 pp.10–15)"
+            "description": "Imports from Holland in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_sweden_norway_leva",
@@ -388,9 +388,9 @@
             "description": "Exports to Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
-            "name": "exports_uk_leva",
+            "name": "exports_england_leva",
             "type": "integer",
-            "description": "Exports to United Kingdom in gold leva (from NSI010000269/411 pp.10–15)"
+            "description": "Exports to England in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_germany_leva",
@@ -448,9 +448,9 @@
             "description": "Exports to United States in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
-            "name": "exports_netherlands_leva",
+            "name": "exports_holland_leva",
             "type": "integer",
-            "description": "Exports to Netherlands in gold leva (from NSI010000269/411 pp.10–15)"
+            "description": "Exports to Holland in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_sweden_norway_leva",
@@ -497,8 +497,8 @@
           ""
         ]
       },
-      "bytes": 9924,
-      "hash": "040705f5fe9cb6c6466fbe71fa96c08371c027fe20630b47d7b147cec8d602f1"
+      "bytes": 9926,
+      "hash": "eff78a3a48b7fcb43568fb1fd6b7e5b67afdb2d7a95c1f32b9f0a583ca31bd78"
     },
     {
       "name": "economy_02_industry_output_1939_1944",
@@ -1064,9 +1064,9 @@
             "description": "Young men by nationality: Armenians"
           },
           {
-            "name": "nat_roma",
+            "name": "nat_gypsies",
             "type": "integer",
-            "description": "Young men by nationality: Tziganes (Roma)"
+            "description": "Young men by nationality: Gypsies"
           },
           {
             "name": "nat_other_unknown",
@@ -1124,14 +1124,14 @@
             "description": "Armenian young men, literate"
           },
           {
-            "name": "roma_illiterate",
+            "name": "gypsy_illiterate",
             "type": "integer",
-            "description": "Tzigane (Roma) young men, illiterate"
+            "description": "Gypsy young men, illiterate"
           },
           {
-            "name": "roma_literate",
+            "name": "gypsy_literate",
             "type": "integer",
-            "description": "Tzigane (Roma) young men, literate"
+            "description": "Gypsy young men, literate"
           },
           {
             "name": "other_illiterate",
@@ -1218,8 +1218,8 @@
           ""
         ]
       },
-      "bytes": 5469,
-      "hash": "45d503a26c78743e05372552c36279e53b5d0fd1378a621c0967c81b6586bdfd"
+      "bytes": 5474,
+      "hash": "16fe3b86d561289451445d142d27750379db6bb4023c45b59318a38cf8dc58f3"
     },
     {
       "name": "politics_01_elections_national_parties_1908_1923",
@@ -3136,8 +3136,8 @@
           ""
         ]
       },
-      "bytes": 295011,
-      "hash": "71aa6f1308e8b7c807224f0fc32f67edab4384b18a2e77bd1de7675ae1d2fba7"
+      "bytes": 295027,
+      "hash": "8cfc69fdc1e52ed2d1ed25dc770bb7da70541f9ee1663239c1519379ba1e7c32"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
@@ -3229,24 +3229,24 @@
             "description": "Eastern Orthodox population, females"
           },
           {
-            "name": "muslim_male",
+            "name": "mohammedan_male",
             "type": "integer",
-            "description": "Muslim population, males"
+            "description": "Mohammedan population, males"
           },
           {
-            "name": "muslim_female",
+            "name": "mohammedan_female",
             "type": "integer",
-            "description": "Muslim population, females"
+            "description": "Mohammedan population, females"
           },
           {
-            "name": "jewish_male",
+            "name": "israelite_male",
             "type": "integer",
-            "description": "Jewish population, males"
+            "description": "Israelite population, males"
           },
           {
-            "name": "jewish_female",
+            "name": "israelite_female",
             "type": "integer",
-            "description": "Jewish population, females"
+            "description": "Israelite population, females"
           },
           {
             "name": "catholic_male",
@@ -3318,8 +3318,8 @@
           ""
         ]
       },
-      "bytes": 8670,
-      "hash": "8c3f4bc428346e59aa2fb274cde561cd3c0d7827633d246b9e0c77d1fd7ff83a"
+      "bytes": 8684,
+      "hash": "0b534c94b8ff9803c9b06158a85c3904c6f5df67b4d64d5a3e2a0be32964ef6c"
     },
     {
       "name": "demography_01_eastern_rumelia_okruzi_1880_1885",
@@ -3411,14 +3411,14 @@
             "description": "Nationality: Greeks, female"
           },
           {
-            "name": "romani_male",
+            "name": "gypsies_male",
             "type": "integer",
-            "description": "Nationality: Gypsies / Bohemians (printed 'Цигани / Bohémiens'), male"
+            "description": "Nationality: Gypsies, male"
           },
           {
-            "name": "romani_female",
+            "name": "gypsies_female",
             "type": "integer",
-            "description": "Nationality: Gypsies / Bohemians (printed 'Цигани / Bohémiens'), female"
+            "description": "Nationality: Gypsies, female"
           },
           {
             "name": "jews_male",
@@ -3505,8 +3505,8 @@
           ""
         ]
       },
-      "bytes": 10286,
-      "hash": "d1119886a6dc1b6007d417b14f7acc291f63d8c3df419903e5447ea45d956882"
+      "bytes": 10288,
+      "hash": "123d9eee67ab57c88fcca1c53df04e05855ceb85dda3287740441b45f1adc475"
     },
     {
       "name": "economy_01_farms_machinery_16_okruzi_1926",

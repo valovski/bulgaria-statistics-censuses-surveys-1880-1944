@@ -130,7 +130,7 @@ def main():
     # 1.2 Emigration 1893-1902
     _, d = load_csv("01_national_time_series/tables/demography_02_emigration_religion_dest_1893_1902.csv")
     check_eq(len(d), 10, "L01.2 emigration row count")
-    rel_cols = ["rel_orthodox", "rel_muslim", "rel_jewish", "rel_armenian_gregorian", "rel_catholic", "rel_protestant"]
+    rel_cols = ["rel_orthodox", "rel_mohammedan", "rel_israelite", "rel_armenian_gregorian", "rel_catholic", "rel_protestant"]
     dm_cols = ["dest_turkey_male", "dest_serbia_male", "dest_romania_male", "dest_austria_hungary_male", "dest_other_male"]
     df_cols = ["dest_turkey_female", "dest_serbia_female", "dest_romania_female", "dest_austria_hungary_female", "dest_other_female"]
     for r in d:
@@ -361,7 +361,7 @@ def main():
     for r in d:
         check_eq(ival(r, "pop_urban_total") + ival(r, "pop_rural_total"), ival(r, "pop_total"), f"L03.1 {r['year']} {r['okrug_en']} U+R")
         check_eq(ival(r, "pop_male") + ival(r, "pop_female"), ival(r, "pop_total"), f"L03.1 {r['year']} {r['okrug_en']} M+F")
-        rel_s = sum(ival(r, c) for c in ["orthodox_male","orthodox_female","muslim_male","muslim_female","jewish_male","jewish_female",
+        rel_s = sum(ival(r, c) for c in ["orthodox_male","orthodox_female","mohammedan_male","mohammedan_female","israelite_male","israelite_female",
                                          "catholic_male","catholic_female","protestant_male","protestant_female","other_religion_male","other_religion_female"])
         check_eq(rel_s, ival(r, "pop_total"), f"L03.1 {r['year']} {r['okrug_en']} religions")
         check_eq(ival(r, "literate_male") + ival(r, "literate_female") + ival(r, "illiterate_male") + ival(r, "illiterate_female"),

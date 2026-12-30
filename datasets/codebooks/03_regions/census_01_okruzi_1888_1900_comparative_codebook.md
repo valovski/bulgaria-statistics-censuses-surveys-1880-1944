@@ -27,10 +27,10 @@
 | 14 | `pop_density_per_km2` | numeric | `scale` | `curator_derived` | Гѫстота на населението -> На 1 □ килом. се падатъ жители | Densité de la population -> A 1 kilom. carré viennent habitants | Population density: inhabitants per 1 square kilometer | **D2:** Rule 4 ratio: pop_total / area_km2 rounded to 3 decimals across all 36 rows (NSI010000284 pp. 5-15 col. 24 prints rounded integer densities only) | — | 0 | `22.31`, `23.56`, `26.35` |
 | 15 | `orthodox_male` | integer | `scale` | `printed_primary` | Православни  /  Мѫже | Gr.-Orthodoxes  /  Hommes | Eastern Orthodox population, males | — | — | 0 | `104886`, `118142`, `134656` |
 | 16 | `orthodox_female` | integer | `scale` | `printed_primary` | Православни  /  Жени | Gr.-Orthodoxes  /  Femmes | Eastern Orthodox population, females | — | — | 0 | `102924`, `112430`, `128014` |
-| 17 | `muslim_male` | integer | `scale` | `printed_primary` | Мохамедани  /  Мѫже | Mahométans  /  Hommes | Muslim population, males | — | — | 0 | `27519`, `23010`, `22802` |
-| 18 | `muslim_female` | integer | `scale` | `printed_primary` | Мохамедани  /  Жени | Mahométans  /  Femmes | Muslim population, females | — | — | 0 | `26027`, `21644`, `21601` |
-| 19 | `jewish_male` | integer | `scale` | `printed_primary` | Израилтяни  /  Мѫже | Israélites  /  Hommes | Jewish population, males | — | — | 0 | `1012`, `1338`, `1524` |
-| 20 | `jewish_female` | integer | `scale` | `printed_primary` | Израилтяни  /  Жени | Israélites  /  Femmes | Jewish population, females | — | — | 0 | `1033`, `1418`, `1609` |
+| 17 | `mohammedan_male` | integer | `scale` | `printed_primary` | Мохамедани  /  Мѫже | Mahométans  /  Hommes | Mohammedan population, males | — | — | 0 | `27519`, `23010`, `22802` |
+| 18 | `mohammedan_female` | integer | `scale` | `printed_primary` | Мохамедани  /  Жени | Mahométans  /  Femmes | Mohammedan population, females | — | — | 0 | `26027`, `21644`, `21601` |
+| 19 | `israelite_male` | integer | `scale` | `printed_primary` | Израилтяни  /  Мѫже | Israélites  /  Hommes | Israelite population, males | — | — | 0 | `1012`, `1338`, `1524` |
+| 20 | `israelite_female` | integer | `scale` | `printed_primary` | Израилтяни  /  Жени | Israélites  /  Femmes | Israelite population, females | — | — | 0 | `1033`, `1418`, `1609` |
 | 21 | `catholic_male` | integer | `scale` | `printed_primary` | Католици  /  Мѫже | Catholiques  /  Hommes | Catholic population, males | — | — | 0 | `213`, `202`, `294` |
 | 22 | `catholic_female` | integer | `scale` | `printed_primary` | Католици  /  Жени | Catholiques  /  Femmes | Catholic population, females | — | — | 0 | `184`, `173`, `255` |
 | 23 | `protestant_male` | integer | `scale` | `printed_primary` | Протестанти  /  Мѫже | Protestants  /  Hommes | Protestant population, males | — | — | 0 | `80`, `60`, `143` |

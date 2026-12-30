@@ -27,8 +27,8 @@
 | 14 | `turks_female` | integer | `scale` | `printed_primary` | Народность — Турци — Женски | Nationalité — Turcs — Sexe Féminin | Nationality: Turks, female | — | — | 0 | `2776`, `1175`, `714` |
 | 15 | `greeks_male` | integer | `scale` | `printed_primary` | Народность — Гърци. — Мѫжки | Nationalité — Grécs — masculin | Nationality: Greeks, male | — | — | 0 | `2330`, `90`, `0` |
 | 16 | `greeks_female` | integer | `scale` | `printed_primary` | Народность — Гърци. — Женски | Nationalité — Grécs — Feminin | Nationality: Greeks, female | — | — | 0 | `2451`, `80`, `0` |
-| 17 | `romani_male` | integer | `scale` | `printed_primary` | Народность — Цигани — Мѫжки | Nationalité — Bohémiens — masculin | Nationality: Gypsies / Bohemians (printed 'Цигани / Bohémiens'), male | — | — | 0 | `445`, `309`, `261` |
-| 18 | `romani_female` | integer | `scale` | `printed_primary` | Народность — Цигани — Женски | Nationalité — Bohémiens — Feminin | Nationality: Gypsies / Bohemians (printed 'Цигани / Bohémiens'), female | — | — | 0 | `420`, `290`, `240` |
+| 17 | `gypsies_male` | integer | `scale` | `printed_primary` | Народность — Цигани — Мѫжки | Nationalité — Bohémiens — masculin | Nationality: Gypsies, male | — | — | 0 | `445`, `309`, `261` |
+| 18 | `gypsies_female` | integer | `scale` | `printed_primary` | Народность — Цигани — Женски | Nationalité — Bohémiens — Feminin | Nationality: Gypsies, female | — | — | 0 | `420`, `290`, `240` |
 | 19 | `jews_male` | integer | `scale` | `printed_primary` | Народность — Евреи — Мѫжки | Nationalité — Israélités — masculin | Nationality: Jews (French: Israelites), male | — | — | 0 | `577`, `0`, `27` |
 | 20 | `jews_female` | integer | `scale` | `printed_primary` | Народность — Евреи — Женски | Nationalité — Israélités — Feminin | Nationality: Jews (French: Israelites), female | — | — | 0 | `557`, `0`, `24` |
 | 21 | `armenians_male` | integer | `scale` | `printed_primary` | Народность  /  Арменци  /  Мѫжки | Nationalité  /  Arméniens  /  Masculin | Nationality: Armenians, male | — | — | 0 | `405`, `0`, `132` |
