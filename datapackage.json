@@ -1479,8 +1479,8 @@
           ""
         ]
       },
-      "bytes": 48585,
-      "hash": "c040783ae3d67a4e5c6baa87a8f5302479fc7c20148c5aee9de3453fda48aa09"
+      "bytes": 48573,
+      "hash": "f859778ee1410a999f2eea43c5e377b2248c49cc5e4b9661b8586ce8abca8651"
     },
     {
       "name": "census_03_households_religion_marital_1934",
@@ -2065,8 +2065,8 @@
           ""
         ]
       },
-      "bytes": 6091,
-      "hash": "c2e8946373bad17374de7e85bd4738cbbcab0cb7dd96abb991c09d8f89caf7e1"
+      "bytes": 6093,
+      "hash": "56ca6b1a73121843b169f61dd8902712ff59e217153d135543f0d0d92dc8da01"
     },
     {
       "name": "economy_03_land_ownership_1897_1908",
@@ -3074,8 +3074,8 @@
           ""
         ]
       },
-      "bytes": 13175,
-      "hash": "429b79a754848a4e82ed6c4ad0eb577d76331c5582103adbc803307aa6569919"
+      "bytes": 13167,
+      "hash": "23dd3151c1249ac17a71b7b8195ad78242ab9a8e7b5ffdde0fe4c5002c97b4cf"
     },
     {
       "name": "military_02_conscript_cohorts_detail_1897_1911",
