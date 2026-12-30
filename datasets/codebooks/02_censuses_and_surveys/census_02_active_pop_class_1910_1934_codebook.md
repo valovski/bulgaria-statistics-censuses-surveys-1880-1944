@@ -21,7 +21,7 @@
 | 8 | `social_position_en` | string | `nominal` | `structural_key` | Самостоятелни / Помощници и служащи / Работници | Personnes indépendantes / Aidés et employés / Ouvriers | Position in occupation in English | — | — | 0 | `Independent / self-employed`, `Assisting family members and...`, `Workers` |
 | 9 | `males` | integer | `scale` | `printed_primary` | мѫже / м | hommes / h | Population, males | — | — | 0 | `465827`, `357031`, `106092` |
 | 10 | `females` | integer | `scale` | `printed_primary` | жени / ж | femmes / f | Population, females | — | — | 0 | `9623`, `827300`, `54928` |
-| 11 | `total` | integer | `scale` | `curator_derived` | общо / изобщо (Панели B–C; Панел A = сума мѫже + жени) | total / en génér. (Panneaux B–C; Panneau A = somme hommes + femmes) | Population, total (both sexes) | **D1:** Panel A (1910, 1920, 1926; NSI010000989 Tabl. I, 54 rows): males + females (source prints sex-specific columns only); Panels B & C (1920, 1926 Tabl. II; 1934 NSI010001322): directly printed 1:1 | — | 0 | `475450`, `1184331`, `161020` |
+| 11 | `total` | integer | `scale` | `curator_derived` | общо / изобщо (Панели B–C; Панел A = сума мѫже + жени) | total / en génér. (Panneaux B–C; Panneau A = somme hommes + femmes) | Population, total (both sexes) | **D1:** Panel A (1910, 1920, 1926; NSI010000989 Tabl. I, 54 rows): males + females (source prints sex-specific columns only); Panels B and C (1920, 1926 Tabl. II; 1934 NSI010001322): directly printed 1:1 | — | 0 | `475450`, `1184331`, `161020` |
 | 12 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | Source NSI volume identifier | — | — | 0 | `NSI010000989`, `NSI010001322` |
 | 13 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page range | — | — | 0 | `pp. 2-3`, `pp. 2-10` |
 
@@ -29,4 +29,4 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
-- **`total` (`D1`):** Panel A (1910, 1920, 1926; NSI010000989 Tabl. I, 54 rows): males + females (source prints sex-specific columns only); Panels B & C (1920, 1926 Tabl. II; 1934 NSI010001322): directly printed 1:1
+- **`total` (`D1`):** Panel A (1910, 1920, 1926; NSI010000989 Tabl. I, 54 rows): males + females (source prints sex-specific columns only); Panels B and C (1920, 1926 Tabl. II; 1934 NSI010001322): directly printed 1:1
