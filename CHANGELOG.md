@@ -6,6 +6,10 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ## [v0.9.1-alpha] (2026-12-28)
 
+### Blind-Audit Expansion (`n = 370 / DOI`), Exact Sampling Frame Publication and Metadata Purge (2026-12-30)
+- **Stratified Blind-Audit Upgrade to `n = 370` (`1,110` pooled; `< 1%` two-sided 95% CI) and Exact Sampling Frame (`2026-12-30`):** Upgraded `datasets/audit/sample_blind_audit.py` to `n = 370` (`[99.01%, 100.00%]` two-sided 95% Clopper–Pearson CI per DOI, `[99.67%, 100.00%]` pooled at 0 errors) and published exact sampling-frame counts (`N_frame = 21,203` eligible printed cells across `24/24` primary tables; `59,718` pooled across `130` tables).
+- **Codebook, `datapackage.json` and SPSS `.sav` Crop-Note Purge + Gate A Hardening (`2026-12-30`):** Cleaned `363` remaining internal crop/fallback strings in `codebook_master.csv` (replacing with verbatim/official NSI monograph titles), synced `39` field descriptions in `datapackage.json` and `39` variable labels in `economy_01_trade_partners_1886_1905.sav`, tightened Gate A in `datasets/audit_integrity.py`, and fixed broken `LF` table row plus stripped thousands-separator rule in `METHODOLOGY_EN/BG.md`.
+
 ### Complete Column-Origin PDF Verification, Cell-Level Manifest, 4-Rule Derivation Charter and 3-Decimal Ratio Standardization (2026-12-29)
 - **100% Verbatim Footnote and Column-Origin PDF Audit (`26/26` source tables, `497` printed columns):** Verified all archival footnotes against original NSI PDFs (fixing `9` misattributions and adding `10` omitted footnotes) and caught `7` remaining hybrid/derived columns (`health_01`: `memo_syphilis`, `memo_homicides`; `census_01_1934`: `total`; `justice_01`: `total`; `military_02`: `pct_of_panel`, `conscripts_count`; `census_01_okruzi`: `pop_density_per_km2`) plus `1` reconstructed erratum row in `education_01_ottoman_macedonia_thrace_1893_1896.csv` (`20/26` tables 100% clean).
 - **4-Rule Derivation Charter and Non-Conforming Column Removal:** Dropped `politics_01_elections_okrug_votes_1914_1923::party_family` (interpretive coding) cleanly across CSV, `.sav`, `.xlsx`, `codebook_master.csv`, `datapackage.json`, and docs.

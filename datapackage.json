@@ -270,7 +270,7 @@
           {
             "name": "year",
             "type": "integer",
-            "description": "Calendar year (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Calendar year (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_total_leva",
@@ -290,192 +290,192 @@
           {
             "name": "imports_austria_hungary_leva",
             "type": "integer",
-            "description": "Imports from Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_uk_leva",
             "type": "integer",
-            "description": "Imports from United Kingdom in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from United Kingdom in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_germany_leva",
             "type": "integer",
-            "description": "Imports from Germany in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Germany in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_turkey_leva",
             "type": "integer",
-            "description": "Imports from Turkey in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Turkey in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_france_leva",
             "type": "integer",
-            "description": "Imports from France in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from France in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_italy_leva",
             "type": "integer",
-            "description": "Imports from Italy in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Italy in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_russia_leva",
             "type": "integer",
-            "description": "Imports from Russia in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Russia in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_romania_leva",
             "type": "integer",
-            "description": "Imports from Romania in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Romania in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_belgium_leva",
             "type": "integer",
-            "description": "Imports from Belgium in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Belgium in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_serbia_leva",
             "type": "integer",
-            "description": "Imports from Serbia in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Serbia in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_switzerland_leva",
             "type": "integer",
-            "description": "Imports from Switzerland in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Switzerland in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_greece_leva",
             "type": "integer",
-            "description": "Imports from Greece in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Greece in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_usa_leva",
             "type": "integer",
-            "description": "Imports from United States in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from United States in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_netherlands_leva",
             "type": "integer",
-            "description": "Imports from Netherlands in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Netherlands in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_sweden_norway_leva",
             "type": "integer",
-            "description": "Imports from Sweden and Norway in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Sweden and Norway in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_spain_leva",
             "type": "integer",
-            "description": "Imports from Spain in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Spain in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_egypt_leva",
             "type": "integer",
-            "description": "Imports from Egypt in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Egypt in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_crete_leva",
             "type": "integer",
-            "description": "Imports from Crete in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from Crete in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "imports_other_countries_leva",
             "type": "integer",
-            "description": "Imports from other countries in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Imports from other countries in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_austria_hungary_leva",
             "type": "integer",
-            "description": "Exports to Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Austria-Hungary in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_uk_leva",
             "type": "integer",
-            "description": "Exports to United Kingdom in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to United Kingdom in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_germany_leva",
             "type": "integer",
-            "description": "Exports to Germany in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Germany in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_turkey_leva",
             "type": "integer",
-            "description": "Exports to Turkey in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Turkey in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_france_leva",
             "type": "integer",
-            "description": "Exports to France in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to France in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_italy_leva",
             "type": "integer",
-            "description": "Exports to Italy in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Italy in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_russia_leva",
             "type": "integer",
-            "description": "Exports to Russia in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Russia in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_romania_leva",
             "type": "integer",
-            "description": "Exports to Romania in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Romania in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_belgium_leva",
             "type": "integer",
-            "description": "Exports to Belgium in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Belgium in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_serbia_leva",
             "type": "integer",
-            "description": "Exports to Serbia in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Serbia in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_switzerland_leva",
             "type": "integer",
-            "description": "Exports to Switzerland in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Switzerland in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_greece_leva",
             "type": "integer",
-            "description": "Exports to Greece in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Greece in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_usa_leva",
             "type": "integer",
-            "description": "Exports to United States in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to United States in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_netherlands_leva",
             "type": "integer",
-            "description": "Exports to Netherlands in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Netherlands in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_sweden_norway_leva",
             "type": "integer",
-            "description": "Exports to Sweden and Norway in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Sweden and Norway in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_spain_leva",
             "type": "integer",
-            "description": "Exports to Spain in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Spain in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_egypt_leva",
             "type": "integer",
-            "description": "Exports to Egypt in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Egypt in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_crete_leva",
             "type": "integer",
-            "description": "Exports to Crete in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to Crete in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_other_countries_leva",
             "type": "integer",
-            "description": "Exports to other countries in gold leva (from NSI010000269/411 pp.10–15; provided crops show analytical review pp.XXX–XXXIII)"
+            "description": "Exports to other countries in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_indeterminate_leva",
