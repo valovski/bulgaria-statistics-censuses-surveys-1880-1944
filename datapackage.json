@@ -275,12 +275,12 @@
           {
             "name": "imports_total_leva",
             "type": "integer",
-            "description": "Total imports value in gold leva (from NSI010000269/411 pp.10–15; not on p.XXX–XXXIII crops)"
+            "description": "Total imports value in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "exports_total_leva",
             "type": "integer",
-            "description": "Total exports value in gold leva (from NSI010000269/411 pp.10–15; not on p.XXX–XXXIII crops)"
+            "description": "Total exports value in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "trade_balance_leva",
@@ -480,7 +480,7 @@
           {
             "name": "exports_indeterminate_leva",
             "type": "integer",
-            "description": "Exports to indeterminate destination in gold leva (from NSI010000269/411 pp.10–15; not on p.XXX–XXXIII crops)"
+            "description": "Exports to indeterminate destination in gold leva (from NSI010000269/411 pp.10–15)"
           },
           {
             "name": "source_volume",
@@ -1218,8 +1218,8 @@
           ""
         ]
       },
-      "bytes": 5474,
-      "hash": "16fe3b86d561289451445d142d27750379db6bb4023c45b59318a38cf8dc58f3"
+      "bytes": 5549,
+      "hash": "418f48757d90bc7f8504080db88b2da995a026bc5f1f1fea8e74fb1e9dd851fb"
     },
     {
       "name": "politics_01_elections_national_parties_1908_1923",
@@ -1913,7 +1913,7 @@
           {
             "name": "division_en",
             "type": "string",
-            "description": "Economic division name in English. See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "Economic division name in English"
           },
           {
             "name": "class_code",
@@ -2327,7 +2327,7 @@
           {
             "name": "mach_subsoilers",
             "type": "integer",
-            "description": "Cultivators, count"
+            "description": "Subsoilers / trenching plows (Okopvachi / Defonceuses; 1926 only)"
           },
           {
             "name": "mach_harrows",
@@ -2733,7 +2733,7 @@
           {
             "name": "attribute_domain",
             "type": "string",
-            "description": "Building attribute domain. See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "Building attribute domain"
           },
           {
             "name": "category_bg",
@@ -2840,7 +2840,7 @@
           {
             "name": "source_note",
             "type": "string",
-            "description": "Curator errata and diplomatic note"
+            "description": "Curator errata and verbatim note"
           }
         ],
         "missingValues": [
@@ -3271,12 +3271,12 @@
           {
             "name": "other_religion_male",
             "type": "integer",
-            "description": "Other religion population, males"
+            "description": "Armenian-Gregorians, other religions, and unknown religion: males (derived sum)"
           },
           {
             "name": "other_religion_female",
             "type": "integer",
-            "description": "Other religion population, females"
+            "description": "Armenian-Gregorians, other religions, and unknown religion: females (derived sum)"
           },
           {
             "name": "literate_male",
@@ -3338,7 +3338,7 @@
           {
             "name": "department_en",
             "type": "string",
-            "description": "Department / okrug (English name). See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "Department / okrug (English name)"
           },
           {
             "name": "okolia_bg",
@@ -3655,7 +3655,7 @@
           {
             "name": "mach_subsoilers",
             "type": "integer",
-            "description": "Cultivators, number"
+            "description": "Subsoilers / trenching plows (Okopvachi / Defonceuses; 1926 only)"
           },
           {
             "name": "mach_harrows",

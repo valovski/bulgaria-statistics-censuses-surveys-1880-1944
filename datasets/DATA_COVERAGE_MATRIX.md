@@ -30,6 +30,6 @@ Summary of thematic, temporal, and geographic coverage across all **`27` primary
 | **L03** | `education_01_ottoman_macedonia_thrace_1893_1896.csv` | Trans-Border Education | 1893/94–1895/96 | 5 Ottoman Vilayets (Prim/Sec) | 30 | 40 | `NSI010000130`, `139`, `145` |
 | **L03** | `households_01_budgets_16_okruzi_1925.csv` | Regional Living Standards | Mar 1925 | 15 Regions + Kingdom Total | 1,232 | 14 | `NSI010014065` |
 | **L03** | `economy_01_farms_machinery_16_okruzi_1926.csv` | Regional Agriculture | 1926 | 16 Interwar Okruzi (U/R/Total) | 48 | 45 | `NSI010001058` |
-| **L03** | `politics_01_elections_okrug_votes_1914_1923.csv` | Electoral Geography | 1914, 1919, 1920, Apr/Nov 1923 | 14–16 Okruzi × Parties | 547 | 17 | `NSI010000744`, `702`, `745` |
+| **L03** | `politics_01_elections_okrug_votes_1914_1923.csv` | Electoral Geography | 1914, 1919, 1920, Apr/Nov 1923 | 14–16 Okruzi × Parties | 547 | 16 | `NSI010000744`, `702`, `745` |
 
 **Total:** `27` primary CSVs · `7,120` data rows · `102,329` cells · `61` distinct NSI source volumes.
