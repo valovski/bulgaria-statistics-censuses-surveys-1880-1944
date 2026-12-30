@@ -1397,8 +1397,8 @@
           ""
         ]
       },
-      "bytes": 104255,
-      "hash": "f7150befb8a108d5bc7a89e3028760674afff034650b0a54b7ecb128e8df3eb7"
+      "bytes": 103346,
+      "hash": "02aa8aea8dba26b128f0773b3dc6050ecea2097ebdbda7fa982cdcd971cf4fe6"
     },
     {
       "name": "census_02_active_pop_class_1910_1934",
@@ -1696,8 +1696,8 @@
           ""
         ]
       },
-      "bytes": 12210,
-      "hash": "fdb4137aec57fb0f3b70c517c7277bd7c7d10140d107e55630ca4b76ae1f0b0a"
+      "bytes": 12300,
+      "hash": "9c46eee720c79e586511b9161f1d0144805aa0b26f73800c599e4240586daf53"
     },
     {
       "name": "economy_01_industry_encouraged_1904",
@@ -2847,8 +2847,8 @@
           ""
         ]
       },
-      "bytes": 106078,
-      "hash": "25171b59f4fd0e265e6174728b8b4f9907bc25a63c50b4cf12065a1e2197ef90"
+      "bytes": 106258,
+      "hash": "716e15341265d69c16df2ad7acc205b28a16a706b9e5b5b441eca60e47cd0665"
     },
     {
       "name": "labor_01_industrial_workers_wages_1904_1909",
@@ -3136,8 +3136,8 @@
           ""
         ]
       },
-      "bytes": 295013,
-      "hash": "48523553e02493c539fdb8ab37344ef45c85d8e40f061187291923b04568daaf"
+      "bytes": 295011,
+      "hash": "71aa6f1308e8b7c807224f0fc32f67edab4384b18a2e77bd1de7675ae1d2fba7"
     },
     {
       "name": "census_01_okruzi_1888_1900_comparative",
