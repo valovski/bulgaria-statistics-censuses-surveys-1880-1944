@@ -45,3 +45,17 @@
 | 32 | `greek_refugees_female` | integer | `scale` | `printed_primary` | Гърци бѣжанци  /  Жени | — | Greek refugees, female | — | — | 28 | `0`, `33`, `50` |
 | 33 | `source_nsi_id` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | NSI digital archive identifier | — | — | 0 | `NSI010000002`, `NSI010000033` |
 | 34 | `source_pages` | string | `nominal` | `structural_key` | — | [non imprimé — métadonnée de provenance] | Source page numbers | — | — | 0 | `p. 88`, `pp. 4-9` |
+
+
+## Category Value Dictionary (Verbatim Archival BG / FR -> EN)
+
+Every English-only category slug in this table maps 1:1 to its visually verified printed archival label in [`category_value_dictionary.csv`](../../category_value_dictionary.csv):
+
+| Column | Dimension | CSV Value | Verbatim Printed BG | Verbatim Printed FR | Literal EN Translation | Source Page | Archival Note |
+|---|---|---|---|---|---|---|---|
+| `department_en` | — | `Burgas` | БУРГАШКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Бургазский Окрѫгъ (1885) | Total pour le district de Bourgas (p. 5) / Burgaz (p. 7) / Bourgaz (p. 9) (1885; 1880 BG-only) | Burgas Department (1880) / Total for Burgas Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |
+| `department_en` | — | `Haskovo` | ХАСКОВСКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Хасковский Окр. (1885) | Total pour le district de Hascovo (1885; 1880 BG-only) | Haskovo Department (1880) / Total for Haskovo Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |
+| `department_en` | — | `Plovdiv` | ПЛОВДИВСКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Пловдивский Окр. (1885) | Total pour le district de Plovdiv (1885; 1880 BG-only) | Plovdiv Department (1880) / Total for Plovdiv Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |
+| `department_en` | — | `Sliven` | СЛИВНЕНСКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Сливенский Окр. (1885) | Total pour le district de Sliven (1885; 1880 BG-only) | Sliven Department (1880) / Total for Sliven Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |
+| `department_en` | — | `Stara Zagora` | СТАРО-ЗАГОРСКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Ст.-Загорский Окр. (1885) | Total pour le district de St.-Zagora (1885; 1880 BG-only) | Stara Zagora Department (1880) / Total for Stara Zagora Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |
+| `department_en` | — | `Tatar-Pazardzhik` | Т.-ПАЗАРДЖИКСКИЙ ДЕПАРТАМЕНТЪ. (1880) / Всичко за Т.-Пазард. Окрѫгъ (1885) | Total pour le district de T.-Bazar (1885; 1880 BG-only) | Tatar-Pazardzhik Department (1880) / Total for Tatar-Pazardzhik Okrug [District] (1885) | NSI010000002 p. 88 (PDF p. 86); NSI010000033 pp. 4-9 (PDF pp. 4-9) | — |

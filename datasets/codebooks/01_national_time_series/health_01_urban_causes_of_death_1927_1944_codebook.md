@@ -13,7 +13,7 @@
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | Mouvement de la population en 1927 | Year of observation | — | — | 0 | `1927`, `1928`, `1929` |
 | 2 | `icd_revision` | string | `nominal` | `structural_key` | — | № selon la nomenclature internationale abrégée 1920 | International abridged nomenclature revision | — | — | 0 | `ICD-3 (1920)`, `ICD-4 (1929)`, `ICD-5 (1938)` |
-| 3 | `cities_covered` | integer | `scale` | `structural_key` | — | Causes de décès dans les villes | Number of cities/towns covered | — | — | 0 | `80`, `97`, `104` |
+| 3 | `cities_covered` | integer | `scale` | `printed_primary` | — | Causes de décès dans les villes | Number of cities/towns covered | — | — | 0 | `80`, `97`, `104` |
 | 4 | `deaths_total` | integer | `scale` | `curator_derived` | Всичко умрѣли | Total des décédés | Total deceased (both sexes, all causes) | **D1:** Printed Male + printed Female deceased for this ICD cause of death in urban statistical reports | — | 0 | `19094`, `18373`, `18865` |
 | 5 | `deaths_male` | integer | `scale` | `printed_agg_rate` | Всичко умрѣли -> м. | Total des décédés -> h. | Total deceased, males (all causes) | — | — | 0 | `9938`, `9733`, `9909` |
 | 6 | `deaths_female` | integer | `scale` | `printed_agg_rate` | Всичко умрѣли -> ж. | Total des décédés -> f. | Total deceased, females (all causes) | — | — | 0 | `9156`, `8640`, `8956` |
