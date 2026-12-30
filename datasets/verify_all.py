@@ -15,7 +15,7 @@ Standards enforced:
   2. Exact horizontal, vertical, and 3D orthogonal arithmetic checksums on every table.
   3. Cross-layer consistency checks (Layer 03 16-Okruzi farms/machinery == Layer 02 Kingdom 1926;
      Layer 03 Okrug elections 1914-1923 == Layer 01 National election totals).
-  4. Diplomatic preservation of confirmed NSI source printing typos, logged explicitly as [QUIRK].
+  4. Verbatim preservation of confirmed NSI source printing typos, logged explicitly as [QUIRK].
 """
 
 import csv
