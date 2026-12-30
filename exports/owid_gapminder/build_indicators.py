@@ -368,7 +368,7 @@ def build_metadata():
         # Cooperatives Survival (3)
         ("coops_founded", "indicators_cooperatives_survival_1890_1942.csv", "founded_<cohort>", "societies", "economy_05_cooperatives_1890_1942.csv", "Cooperative societies founded in each 5-year cohort (1890-1942)."),
         ("coops_active_1942", "indicators_cooperatives_survival_1890_1942.csv", "active_founded_<cohort>", "societies", "economy_05_cooperatives_1890_1942.csv", "Cooperative societies from each cohort still active in 1942."),
-        ("survival_rate_1942_pct", "indicators_cooperatives_survival_1890_1942.csv", "100 * active_founded_<cohort> / founded_<cohort>", "%", "economy_05_cooperatives_1890_1942.csv", "52-year institutional survival rate in 1942 by cohort, sector & urban/rural."),
+        ("survival_rate_1942_pct", "indicators_cooperatives_survival_1890_1942.csv", "100 * active_founded_<cohort> / founded_<cohort>", "%", "economy_05_cooperatives_1890_1942.csv", "52-year institutional survival rate in 1942 by cohort, sector and urban/rural."),
     ]
     out_fp = os.path.join(HERE, "indicators_metadata.csv")
     with open(out_fp, "w", newline="", encoding="utf-8") as f:
